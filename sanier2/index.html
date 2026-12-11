@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#002458">
+  <meta name="description" content="Sanier Fix – Komplettsanierungen und Renovierungen aus einer Hand in Landau in der Pfalz, Karlsruhe und Mannheim.">
+  <title>Sanier Fix | Aus Alt wird Zuhause</title>
+  <meta name="color-scheme" content="light">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#05a5e3;--navy:#002458;--ink:#101b2b;--muted:#657386;--paper:#f4f7fa;--white:#fff;--line:#dce5ed;--ease:cubic-bezier(.22,.75,.2,1)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:var(--ink);font-family:'IBM Plex Sans',sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .topbar{position:absolute;z-index:20;top:0;left:0;width:100%;padding:20px clamp(20px,5vw,76px);display:flex;align-items:center;justify-content:space-between;color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+    .brand{display:flex;align-items:center;width:142px;height:64px;overflow:hidden}
+    .brand img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 3px 10px rgba(0,0,0,.25))}
+    .nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px);font-size:13px;font-weight:600;letter-spacing:.01em}
+    .nav a:not(.nav-cta){opacity:.9;transition:opacity .2s}.nav a:hover{opacity:1;color:var(--blue)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;background:var(--blue);color:#fff;font-weight:700;font-size:13px;border:0;transition:transform .25s var(--ease),background .25s;border-radius:2px}
+    .nav-cta:hover,.btn:hover{transform:translateY(-3px);background:#078dc4}
+    .menu-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;width:44px;height:44px;border-radius:2px;font-size:22px}
+    .hero-scroll{height:1400vh;position:relative;background:#06172b;color:#fff}
+    .hero-sticky{height:100vh;min-height:620px;position:sticky;top:0;overflow:hidden;isolation:isolate;background:#06172b}
+    .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;z-index:0;background:#06172b;transform:scale(1.015)}
+    .hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,23,48,.72),rgba(0,28,57,.36) 55%,rgba(0,18,39,.5)),linear-gradient(0deg,rgba(0,15,35,.52),rgba(0,16,35,.12) 48%,rgba(0,12,28,.4))}
+    .topbar{position:absolute;z-index:20;top:0;left:0;width:100%;padding:20px clamp(20px,5vw,76px);display:flex;align-items:center;justify-content:space-between;color:#fff;border-bottom:1px solid rgba(255,255,255,.22);background:linear-gradient(180deg,rgba(0,17,38,.25),transparent)}
+    .brand{display:flex;align-items:center;width:142px;height:64px;overflow:hidden}
+    .brand img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 3px 10px rgba(0,0,0,.25))}
+    .nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px);font-size:13px;font-weight:600;letter-spacing:.01em}
+    .nav a:not(.nav-cta){opacity:.9;transition:opacity .2s}.nav a:hover{opacity:1;color:var(--blue)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;background:var(--blue);color:#fff;font-weight:700;font-size:13px;border:0;transition:transform .25s var(--ease),background .25s;border-radius:2px}
+    .nav-cta:hover,.btn:hover{transform:translateY(-3px);background:#078dc4}
+    .menu-toggle{display:none;background:rgba(0,25,55,.25);border:1px solid rgba(255,255,255,.55);color:#fff;width:44px;height:44px;border-radius:2px;font-size:22px}
+    .hero-inner{position:absolute;z-index:2;left:50%;top:51%;transform:translate(-50%,-50%);width:min(1120px,90%);margin:0 auto;text-align:center;padding-top:54px}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--blue);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";height:2px;width:34px;background:var(--blue)}
+    .hero-sticky .eyebrow{color:#b8edff;justify-content:center}
+    h1{font-size:clamp(42px,6.4vw,82px);line-height:.99;letter-spacing:-.055em;max-width:1000px;margin:25px auto 24px;font-weight:700;text-shadow:0 4px 28px rgba(0,0,0,.2)}
+    .hero-sticky p{max-width:690px;margin:0 auto 32px;color:rgba(255,255,255,.9);font-size:clamp(15px,1.4vw,18px);line-height:1.7;text-shadow:0 2px 16px rgba(0,0,0,.25)}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+    .btn.outline{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.72);backdrop-filter:blur(8px)}
+    .hero-foot{position:absolute;z-index:2;bottom:29px;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between;color:rgba(255,255,255,.88);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+    .hero-line{width:80px;height:1px;background:rgba(255,255,255,.65);display:inline-block;vertical-align:middle;margin-right:12px}
+    .scroll-cue{display:flex;align-items:center;gap:12px}
+    .scroll-cue i{width:20px;height:32px;border:1px solid rgba(255,255,255,.8);border-radius:20px;position:relative}
+    .scroll-cue i:after{content:"";position:absolute;top:6px;left:8px;width:2px;height:6px;background:var(--blue);animation:scrollDot 1.5s infinite}
+    @keyframes scrollDot{0%{transform:translateY(0);opacity:0}30%{opacity:1}100%{transform:translateY(12px);opacity:0}}
+    .hero-progress{position:absolute;z-index:4;bottom:0;left:0;right:0;height:4px;background:rgba(255,255,255,.22)}
+    .hero-progress-fill{height:100%;width:0;background:var(--blue);box-shadow:0 0 16px rgba(5,165,227,.7);will-change:width}
+    .hero-progress-label{position:absolute;z-index:4;right:5%;bottom:48px;padding:7px 10px;background:rgba(0,30,65,.42);border:1px solid rgba(255,255,255,.24);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;backdrop-filter:blur(8px)}
+
+    .intro{padding:120px max(5vw,24px) 105px;display:grid;grid-template-columns:1.1fr .9fr;gap:9vw;align-items:start;max-width:1440px;margin:auto}
+    .intro h2,.section-heading h2,.about-copy h2{font-size:clamp(34px,4.5vw,58px);line-height:1.03;letter-spacing:-.045em;margin:16px 0 22px;color:var(--navy)}
+    .intro-copy p,.section-heading p,.about-copy p{font-size:15px;line-height:1.8;color:var(--muted);margin:0}
+    .intro-aside{padding-top:26px}
+    .intro-aside p{font-size:18px;line-height:1.7;color:#33445a;margin:0 0 26px}
+    .arrow-link{display:inline-flex;align-items:center;gap:14px;color:var(--navy);font-size:13px;font-weight:700;border-bottom:1px solid var(--blue);padding-bottom:9px}
+    .arrow-link span{color:var(--blue);font-size:20px;transition:transform .2s}.arrow-link:hover span{transform:translateX(5px)}
+
+    .why{padding:115px max(5vw,24px);background:var(--paper)}
+    .section-heading{max-width:730px;margin:0 auto 58px;text-align:center}
+    .section-heading .eyebrow{justify-content:center}
+    .section-heading h2{font-size:clamp(34px,4vw,52px)}
+    .section-heading p{font-size:14px;max-width:680px;margin:auto}
+    .benefits{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .benefit{padding:34px 26px;background:#fff;min-height:230px;border:1px solid #e9eef3;transition:transform .3s var(--ease),box-shadow .3s}
+    .benefit:hover{transform:translateY(-7px);box-shadow:0 20px 40px rgba(0,36,88,.08)}
+    .benefit-icon{width:48px;height:48px;border:1px solid #cfeaf6;color:var(--blue);display:grid;place-items:center;margin-bottom:25px;border-radius:50%;font-size:20px}
+    .benefit h3{font-size:17px;color:var(--navy);margin:0 0 10px;line-height:1.25}
+    .benefit p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+
+    .services{padding:120px max(5vw,24px);background:#fff}
+    .service-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service-card{min-height:380px;background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:32px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+    .service-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,36,88,.05),rgba(0,20,51,.94));z-index:-1}
+    .service-card:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 15%,rgba(5,165,227,.32),transparent 38%);z-index:-2}
+    .service-card svg{position:absolute;top:44px;right:34px;width:110px;height:110px;opacity:.9}
+    .service-index{font-size:11px;letter-spacing:.18em;color:#7bdcff;margin-bottom:14px}
+    .service-card h3{font-size:27px;line-height:1.05;letter-spacing:-.03em;margin:0 0 12px}
+    .service-card p{font-size:13px;line-height:1.65;color:rgba(255,255,255,.68);margin:0 0 24px;max-width:260px}
+    .service-card a{font-size:12px;font-weight:700;color:#fff;display:flex;align-items:center;gap:12px}
+    .service-card a span{color:#65d2ff;font-size:20px}
+
+    .about{padding:105px max(5vw,24px) 115px;background:var(--paper)}
+    .about-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}
+    .about-copy h2{margin-bottom:20px}
+    .about-copy p{font-size:14px}
+    .about-points{list-style:none;margin:26px 0 30px;padding:0;display:grid;gap:12px}
+    .about-points li{display:flex;align-items:flex-start;gap:12px;font-size:13px;color:#36465a}
+    .about-points li:before{content:"✓";width:20px;height:20px;flex:0 0 20px;background:#dff5ff;color:#078fc5;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700}
+    .about-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative}
+    .about-photos img{width:100%;height:490px;object-fit:cover;display:block}
+    .about-photos img:nth-child(2){margin-top:55px;height:435px}
+    .about-photos:before{content:"SANIER FIX";position:absolute;top:-23px;right:-12px;color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.24em;writing-mode:vertical-rl}
+    .stats{max-width:1180px;margin:90px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .stat{background:var(--navy);padding:27px 20px;color:#fff;position:relative;overflow:hidden}
+    .stat:before{content:"";position:absolute;left:0;top:0;width:0;height:0;border-top:26px solid var(--blue);border-right:26px solid transparent}
+    .stat strong{display:block;font-size:clamp(32px,4vw,50px);line-height:1;letter-spacing:-.05em;margin-bottom:10px}
+    .stat span{font-size:11px;color:rgba(255,255,255,.65)}
+
+    .contact-band{display:grid;grid-template-columns:1fr 1fr;min-height:530px;background:#eef2f5}
+    .contact-photo{position:relative;overflow:hidden;min-height:480px}
+    .contact-photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+    .contact-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,22,49,.38),transparent 60%)}
+    .contact-copy{padding:75px clamp(30px,6vw,90px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .contact-copy .brand{width:150px;height:76px;margin-bottom:26px}
+    .contact-copy h2{font-size:clamp(34px,4vw,52px);line-height:1;letter-spacing:-.045em;color:var(--navy);margin:0 0 18px}
+    .contact-copy p{font-size:14px;line-height:1.75;color:var(--muted);max-width:490px;margin:0 0 25px}
+    .contact-details{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:38px;width:100%;max-width:520px;padding-top:26px;border-top:1px solid #d4dfe7}
+    .contact-details h3{font-size:14px;color:var(--navy);margin:0 0 12px}
+    .contact-details p,.contact-details a{font-size:12px;color:#657386;line-height:1.75;margin:0}
+    footer{padding:26px max(5vw,24px);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#061a35;color:rgba(255,255,255,.55);font-size:11px}
+    footer a{color:rgba(255,255,255,.78)}
+    .fade-up{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+    .fade-up.in-view{opacity:1;transform:translateY(0)}
+
+    @media(max-width:900px){
+      .nav{gap:16px;font-size:12px}.brand{width:116px}.benefits{grid-template-columns:repeat(2,1fr)}.about-inner{gap:5vw}.about-photos img{height:390px}.about-photos img:nth-child(2){height:350px}
+    }
+    @media(max-width:680px){
+      .topbar{padding:12px 18px}.brand{width:112px;height:54px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:78px;left:14px;right:14px;background:#002458;padding:22px;flex-direction:column;align-items:stretch;gap:18px;box-shadow:0 14px 35px rgba(0,0,0,.22)}.nav.open{display:flex}.nav-cta{text-align:center}.hero-scroll{height:1100vh}.hero-sticky{height:100svh;min-height:600px}.hero-inner{top:52%;width:90%;padding-top:48px}.hero-sticky h1{font-size:clamp(39px,11vw,61px);line-height:1.02;margin:19px auto}.hero-sticky p{font-size:14px;line-height:1.6;margin-bottom:24px}.hero-sticky .eyebrow{font-size:10px}.hero-foot{bottom:24px;font-size:8px;letter-spacing:.1em}.hero-foot .hero-line{width:22px;margin-right:7px}.hero-progress-label{bottom:55px;right:18px;font-size:9px}.intro{padding-top:78px;padding-bottom:75px;grid-template-columns:1fr;gap:28px}.intro-aside{padding-top:0}.why,.services,.about{padding:78px 20px}.section-heading{margin-bottom:35px}.benefits{grid-template-columns:1fr 1fr;gap:9px}.benefit{padding:22px 17px;min-height:205px}.benefit h3{font-size:15px}.benefit p{font-size:12px}.service-grid{grid-template-columns:1fr;gap:12px}.service-card{min-height:310px}.about-inner{grid-template-columns:1fr;gap:44px}.about-photos img{height:330px}.about-photos img:nth-child(2){height:300px;margin-top:35px}.stats{grid-template-columns:1fr 1fr;margin-top:58px}.stat{padding:22px 17px}.contact-band{grid-template-columns:1fr}.contact-photo{min-height:340px}.contact-copy{padding:56px 24px}.contact-details{gap:16px}.contact-details p,.contact-details a{font-size:11px}
+    }
+    @media(max-width:390px){.benefits{grid-template-columns:1fr}.benefit{min-height:0}.about-photos{gap:8px}.about-photos img{height:270px}.about-photos img:nth-child(2){height:245px}.contact-details{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade-up{opacity:1;transform:none;transition:none}.scroll-cue i:after{animation:none}.hero-scroll{height:100svh}.hero-sticky{position:relative;height:100svh}.hero-progress-fill{width:100%!important}}
+
+
+    /* Premium motion layer: staggered entrances and tactile hover feedback */
+    .topbar{animation:navDrop .85s .08s var(--ease) both}
+    .hero-inner .eyebrow{animation:heroCopyIn .8s .22s var(--ease) both}
+    .hero-inner h1{animation:heroCopyIn .9s .36s var(--ease) both}
+    .hero-inner p{animation:heroCopyIn .9s .52s var(--ease) both}
+    .hero-actions{animation:heroCopyIn .9s .68s var(--ease) both}
+    .hero-foot,.hero-progress-label{animation:softAppear .9s .9s ease both}
+    @keyframes navDrop{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes heroCopyIn{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+    @keyframes softAppear{from{opacity:0}to{opacity:1}}
+
+    .nav a:not(.nav-cta){position:relative;transition:color .25s ease,opacity .25s ease}
+    .nav a:not(.nav-cta):after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+    .nav a:not(.nav-cta):hover:after,.nav a:not(.nav-cta):focus-visible:after{transform:scaleX(1)}
+    .brand img{transition:transform .4s var(--ease),filter .4s ease}
+    .brand:hover img{transform:scale(1.06);filter:drop-shadow(0 5px 14px rgba(5,165,227,.32))}
+
+    .btn,.nav-cta{position:relative;overflow:hidden;box-shadow:0 8px 22px rgba(5,165,227,.13);transition:transform .32s var(--ease),background .28s,box-shadow .32s}
+    .btn:before,.nav-cta:before{content:"";position:absolute;top:-60%;left:-130%;width:70%;height:220%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);transition:left .65s var(--ease);pointer-events:none}
+    .btn:hover:before,.nav-cta:hover:before{left:150%}
+    .btn:hover,.nav-cta:hover{transform:translateY(-4px);background:#078fc8;box-shadow:0 14px 30px rgba(5,165,227,.28)}
+    .btn span,.service-card a span{display:inline-block;transition:transform .3s var(--ease)}
+    .btn:hover span{transform:translate(3px,-2px)}
+    .btn.outline:hover{background:rgba(5,165,227,.22);border-color:#fff}
+    a:focus-visible,button:focus-visible{outline:3px solid #73d9ff;outline-offset:4px}
+
+    .fade-up{opacity:0;transform:translate3d(0,38px,0) scale(.985);filter:blur(5px);transition:opacity .82s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+    .fade-up.in-view{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0)}
+    .benefits .fade-up:nth-child(2),.service-grid .fade-up:nth-child(2){transition-delay:.09s}
+    .benefits .fade-up:nth-child(3),.service-grid .fade-up:nth-child(3){transition-delay:.18s}
+    .benefits .fade-up:nth-child(4){transition-delay:.27s}
+    .contact-photo.fade-up{transform:translate3d(-34px,0,0);}
+    .contact-copy.fade-up{transform:translate3d(34px,0,0);}
+    .contact-photo.fade-up.in-view,.contact-copy.fade-up.in-view{transform:translate3d(0,0,0)}
+
+    .benefit{position:relative;overflow:hidden;border-radius:3px;transition:transform .38s var(--ease),box-shadow .38s,border-color .38s}
+    .benefit:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 100% 0%,rgba(5,165,227,.12),transparent 48%);transition:opacity .38s}
+    .benefit:hover{transform:translateY(-9px);border-color:rgba(5,165,227,.38);box-shadow:0 22px 48px rgba(0,36,88,.11)}
+    .benefit:hover:after{opacity:1}
+    .benefit-icon{position:relative;z-index:1;transition:transform .45s var(--ease),background .3s,color .3s,box-shadow .3s}
+    .benefit:hover .benefit-icon{transform:translateY(-3px) rotate(-8deg) scale(1.09);background:#eaf9ff;box-shadow:0 7px 18px rgba(5,165,227,.16)}
+
+    .service-card{border-radius:3px;box-shadow:0 8px 24px rgba(0,22,52,.08);transition:transform .48s var(--ease),box-shadow .48s}
+    .service-card:after{transition:transform .65s var(--ease),opacity .4s}
+    .service-card:hover{transform:translateY(-10px);box-shadow:0 25px 55px rgba(0,25,59,.2)}
+    .service-card:hover:after{transform:scale(1.28);opacity:1}
+    .service-card svg{transition:transform .55s var(--ease),opacity .35s}
+    .service-card:hover svg{transform:translate(-8px,-7px) rotate(5deg) scale(1.1);opacity:1}
+    .service-card h3{transition:transform .35s var(--ease)}
+    .service-card:hover h3{transform:translateX(4px)}
+    .service-card a span{font-size:20px}
+    .service-card a:hover span{transform:translate(5px,-3px)}
+
+    .about-photos{perspective:900px}
+    .about-photos img{border-radius:3px;box-shadow:0 12px 30px rgba(0,36,88,.09);transition:transform .6s var(--ease),box-shadow .6s}
+    .about-photos img:hover{transform:translateY(-7px) scale(1.025);box-shadow:0 24px 45px rgba(0,36,88,.17)}
+    .about-copy.in-view .about-points li{animation:listCheckIn .55s var(--ease) both}
+    .about-copy.in-view .about-points li:nth-child(2){animation-delay:.1s}
+    .about-copy.in-view .about-points li:nth-child(3){animation-delay:.2s}
+    @keyframes listCheckIn{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+
+    .stat{border-radius:3px;transition:transform .35s var(--ease),box-shadow .35s}
+    .stat:after{content:"";position:absolute;inset:0;transform:translateX(-110%);background:linear-gradient(110deg,transparent,rgba(255,255,255,.09),transparent);transition:transform .65s var(--ease);pointer-events:none}
+    .stat:hover{transform:translateY(-7px);box-shadow:0 18px 35px rgba(0,36,88,.2)}
+    .stat:hover:after{transform:translateX(110%)}
+    .stats.in-view .stat{animation:statPop .65s var(--ease) both}
+    .stats.in-view .stat:nth-child(2){animation-delay:.08s}
+    .stats.in-view .stat:nth-child(3){animation-delay:.16s}
+    .stats.in-view .stat:nth-child(4){animation-delay:.24s}
+    @keyframes statPop{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+    .contact-photo{overflow:hidden}
+    .contact-photo img{transition:transform 1.1s var(--ease),filter .8s}
+    .contact-photo:hover img{transform:scale(1.055);filter:saturate(1.08)}
+    .contact-details a{transition:color .22s ease}
+    .contact-details a:hover{color:var(--blue)}
+    footer a{transition:color .22s ease}
+    footer a:hover{color:#fff}
+
+    @media(max-width:680px){
+      .hero-scroll{height:1100vh}
+      .hero-inner{padding-top:42px}
+      .hero-foot{gap:14px}
+      .scroll-cue{white-space:nowrap}
+      .service-card:hover,.benefit:hover,.stat:hover{transform:translateY(-4px)}
+      .about-photos img:hover{transform:none}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .topbar,.hero-inner .eyebrow,.hero-inner h1,.hero-inner p,.hero-actions,.hero-foot,.hero-progress-label{animation:none!important}
+      .fade-up,.fade-up.in-view{opacity:1;transform:none;filter:none;transition:none}
+      .about-copy.in-view .about-points li,.stats.in-view .stat{animation:none}
+      .btn,.nav-cta,.benefit,.service-card,.stat,.about-photos img,.contact-photo img{transition:none}
+      .btn:before,.nav-cta:before{display:none}
+      .hero-progress-fill{width:0!important}
+    }
+
+  </style>
+</head>
+<body>
+
+  <main>
+    <section class="hero-scroll" id="start" aria-label="Sanier Fix – Komplettsanierungen und Renovierungen">
+      <div class="hero-sticky">
+        <video class="hero-video" id="heroBackgroundVideo" muted playsinline webkit-playsinline preload="auto" poster="sanier-fix-hero-poster.jpg" aria-hidden="true" disablepictureinpicture>
+          <source src="sanier-fix-hero-renovation.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#start" aria-label="Sanier Fix Startseite"><img src="https://sanier-fix.com/wp-content/uploads/2026/03/Logo_breit_L_mit-brush-1-1-600x294.png" alt="Sanier Fix Logo"></a>
+    <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#start">Startseite</a><a href="#ueber-uns">Über uns</a><a href="#leistungen">Leistungen</a><a href="#kontakt">Kontakt</a><a class="nav-cta" href="https://sanier-fix.com/kontakt/">Jetzt anfragen ↗</a>
+    </nav>
+  </header>
+        <div class="hero-inner">
+          <div class="eyebrow">Dein Bauprojekt. Unsere Leidenschaft.</div>
+          <h1>Komplettsanierungen &amp;<br>Renovierungen aus einer Hand.</h1>
+          <p>Ihr professioneller Partner für Gebäudesanierung in Landau in der Pfalz, Karlsruhe und Mannheim. Von der ersten Idee bis zum fertigen Zuhause.</p>
+          <div class="hero-actions"><a class="btn" href="https://sanier-fix.com/kontakt/">Termin vereinbaren <span>↗</span></a><a class="btn outline" href="#leistungen">Leistungen entdecken <span>↓</span></a></div>
+        </div>
+        <div class="hero-foot"><span><span class="hero-line"></span>Sanierung. Neu gedacht.</span><span class="scroll-cue">Langsam scrollen – Umbau Schritt für Schritt <i></i></span></div>
+        <div class="hero-progress-label"><span id="heroProgressLabel">0%</span> UMBAU-FORTSCHRITT</div>
+        <div class="hero-progress" aria-hidden="true"><div class="hero-progress-fill" id="heroProgressFill"></div></div>
+      </div>
+    </section>
+
+    <section class="intro fade-up">
+      <div class="intro-copy"><div class="eyebrow">Ihr professioneller Partner für</div><h2>Gebäudesanierung in Landau, Karlsruhe & Mannheim.</h2></div>
+      <div class="intro-aside"><p>Sie möchten Ihre Immobilie sanieren, renovieren oder energetisch nach KfW respektive BAFA modernisieren? Sanier Fix ist Ihr kompetenter Partner für alle Bereiche der Sanierung oder Renovierung Ihrer Altbau- oder Neubau-Immobilie.</p><a class="arrow-link" href="https://sanier-fix.com/kontakt/">Termin vereinbaren <span>↗</span></a></div>
+    </section>
+
+    <section class="why">
+      <div class="section-heading fade-up"><div class="eyebrow">Kundenorientierte Sanierung</div><h2>Warum Sanier Fix?</h2><p>Bei der Sanierung oder Renovierung einer Immobilie zählen vor allem Vertrauen und Zuverlässigkeit. Wir begleiten Sie ab Tag 1 und bieten alle Dienstleistungen aus einer Hand.</p></div>
+      <div class="benefits">
+        <article class="benefit fade-up"><div class="benefit-icon">✦</div><h3>Ansprechpartner</h3><p>Ein Ansprechpartner für das gesamte Bauvorhaben.</p></article>
+        <article class="benefit fade-up"><div class="benefit-icon">⌂</div><h3>Qualität aus einer Hand</h3><p>Alle Schritte der Sanierung & Renovierung aus einer Hand.</p></article>
+        <article class="benefit fade-up"><div class="benefit-icon">⌁</div><h3>Hauseigener Energieberater & Bausachverständiger</h3><p>Enge Zusammenarbeit für optimale Lösungen.</p></article>
+        <article class="benefit fade-up"><div class="benefit-icon">◈</div><h3>Eingespieltes Team</h3><p>Ein Team mit über 300 erfolgreich umgesetzten Projekten.</p></article>
+      </div>
+    </section>
+
+    <section class="services" id="leistungen">
+      <div class="section-heading fade-up"><div class="eyebrow">Alles aus einer Hand</div><h2>Unsere Leistungen im Überblick</h2><p>Entdecken Sie unser umfassendes Leistungspaket für Ihre Sanierung – von der Gebäudehülle über Haustechnik bis zum Innenausbau. Alles aus einer Hand, professionell geplant und zuverlässig umgesetzt.</p></div>
+      <div class="service-grid">
+        <article class="service-card fade-up"><svg viewBox="0 0 120 120" fill="none" stroke="#a8e8ff" stroke-width="1.8"><path d="M60 104C22 78 31 34 87 14c8 48-8 75-27 90Z"/><path d="M60 104c-1-29 8-51 27-76M60 104L43 70M60 88l22-20"/></svg><span class="service-index">01 / ENERGIE</span><h3>Energetische<br>Sanierung</h3><p>Effiziente Dämmung für niedrigere Energiekosten.</p><a href="https://sanier-fix.com/energetische-sanierung">Mehr erfahren <span>↗</span></a></article>
+        <article class="service-card fade-up"><svg viewBox="0 0 120 120" fill="none" stroke="#a8e8ff" stroke-width="1.8"><path d="M22 104V29L60 10L98 29V104Z"/><path d="M22 49H98M22 73H98M42 31V104M60 19V104M78 31V104"/><path d="M51 104V85H69V104"/></svg><span class="service-index">02 / KOMPLETT</span><h3>Kernsanierung</h3><p>Umfassende Gebäudesanierung – Rückbau bis zur Struktur und Neuaufbau.</p><a href="https://sanier-fix.com/kernsanierung">Mehr erfahren <span>↗</span></a></article>
+        <article class="service-card fade-up"><svg viewBox="0 0 120 120" fill="none" stroke="#a8e8ff" stroke-width="1.8"><path d="M15 48L98 19L105 38L22 67Z"/><path d="M39 61L50 92Q52 101 62 98L75 94Q83 91 79 82L68 51"/><path d="M61 54L75 91M42 83L20 91"/></svg><span class="service-index">03 / GEZIELT</span><h3>Teilsanierung</h3><p>Gezielte Renovierung einzelner Gebäudeteile – ideal für schrittweise Verbesserungen.</p><a href="https://sanier-fix.com/unsere-leistungen/#teilsanierung">Mehr erfahren <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="about" id="ueber-uns">
+      <div class="about-inner">
+        <div class="about-copy fade-up"><div class="eyebrow">Deine Baustelle. Unsere Leidenschaft.</div><h2>Ein Familienbetrieb mit Anspruch.</h2><p>Wir sind ein inhabergeführter Familienbetrieb mit Sitz in Landau in der Pfalz und einem Ziel: Ihnen Ihren Wohntraum zu erfüllen. In über 10 Jahren Erfahrung in der Immobilienbranche konnten wir bereits hunderte Projekte erfolgreich umsetzen. Die Freude unserer Kunden ist dabei unsere größte Motivation. Gleichzeitig legen wir besonderen Wert auf eine ökologische Sanierung nach aktuellen Energiestandards und die Unterstützung der regionalen Wirtschaft durch Partnerschaften mit lokalen Fachmärkten.</p><ul class="about-points"><li>Über ein Jahrzehnt Erfahrung in der erfolgreichen Projektdurchführung</li><li>Familienbetrieb mit Engagement für ökologische Sanierung</li><li>Zuverlässige Partnerschaften in der Region</li></ul><a class="btn" href="https://sanier-fix.com/ueber-uns/">Mehr über Sanier Fix <span>↗</span></a></div>
+        <div class="about-photos fade-up"><img src="https://sanier-fix.com/wp-content/uploads/2024/07/MMM09705-600x900.jpg" alt="Sanier Fix Mitarbeiter bei der Arbeit" loading="lazy"><img src="https://sanier-fix.com/wp-content/uploads/2024/07/DSC02280-600x900.jpg" alt="Sanier Fix Teammitglied" loading="lazy"></div>
+      </div>
+      <div class="stats fade-up"><div class="stat"><strong data-count="28" data-suffix="+" data-decimals="0">28+</strong><span>Fachkräfte im Einsatz</span></div><div class="stat"><strong data-count="10" data-suffix="k+" data-decimals="0">10k+</strong><span>Sanierte Fläche m²</span></div><div class="stat"><strong data-count="500" data-suffix="+" data-decimals="0">500+</strong><span>Projekte abgeschlossen</span></div><div class="stat"><strong data-count="4.9" data-suffix="" data-decimals="1">4.9</strong><span>Google Bewertung</span></div></div>
+    </section>
+
+    <section class="contact-band" id="kontakt">
+      <div class="contact-photo fade-up"><img src="https://sanier-fix.com/wp-content/uploads/2024/07/DSC02463-scaled.jpg" alt="Das Sanier Fix Team auf der Baustelle" loading="lazy"></div>
+      <div class="contact-copy fade-up"><a class="brand" href="#start"><img src="https://sanier-fix.com/wp-content/uploads/2026/03/Logo_breit_L_mit-brush-1-1-600x294.png" alt="Sanier Fix Logo" loading="lazy"></a><div class="eyebrow">Lassen Sie uns starten</div><h2>Bereit für Ihr<br>nächstes Projekt?</h2><p>Sie planen ein neues Projekt oder möchten endlich mit Ihrer Sanierung beginnen? Füllen Sie das Kontaktformular aus oder rufen Sie uns an. Unser Team wird sich umgehend mit Ihnen in Verbindung setzen!</p><a class="btn" href="https://sanier-fix.com/kontakt/">Jetzt anfragen <span>↗</span></a>
+        <div class="contact-details"><div><h3>Kontakt</h3><p>Waffenstraße 14<br>76829 Landau in der Pfalz<br><a href="mailto:info@sanier-fix.com">info@sanier-fix.com</a><br><a href="tel:+4963419697717">+49 6341 9697717</a></p></div><div><h3>Direkt zu uns</h3><p><a href="https://sanier-fix.com/ueber-uns/">Über Sanier Fix</a><br><a href="https://sanier-fix.com/unsere-leistungen/">Unsere Leistungen</a><br><a href="https://sanier-fix.com/kontakt/">Kontaktformular</a></p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="fade-up"><span>© 2012 – 2026 Sanier Fix · Alle Rechte vorbehalten</span><span><a href="https://sanier-fix.com/impressum">Impressum</a>　|　<a href="https://sanier-fix.com/datenschutz">Datenschutz</a>　|　<a href="https://sanier-fix.com/barrierefreiheit">Barrierefreiheit</a></span><span>Konzept: Sanierung. Neu gedacht.</span></footer>
+
+  <script>
+    // The entire 76.9-second local MP4 is scrubbed by the hero's scroll progress.
+    // Long scroll runway (1400vh desktop / 1100vh mobile) makes small scrolls move only a few frames.
+    const heroSection=document.querySelector('.hero-scroll');
+    const heroVideo=document.getElementById('heroBackgroundVideo');
+    const heroProgressFill=document.getElementById('heroProgressFill');
+    const heroProgressLabel=document.getElementById('heroProgressLabel');
+    const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
+    const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let heroDuration=0;
+    let heroProgress=0;
+    // Keep the target in the scroll domain; no autoplay is used.
+    let heroRafPending=false;
+    let lastHeroTime=-1;
+
+    function renderHeroScroll(){
+      heroRafPending=false;
+      const percent=Math.round(heroProgress*100);
+      if(heroProgressFill)heroProgressFill.style.width=percent+'%';
+      if(heroProgressLabel)heroProgressLabel.textContent=percent+'%';
+      if(heroVideo){
+        // A subtle push-in makes the hero feel cinematic without fighting the video scrub.
+        heroVideo.style.transform='scale('+(1.015+heroProgress*.035)+')';
+        if(!reduceMotion && heroDuration>0 && heroVideo.readyState>=1){
+          const targetTime=clamp(heroProgress*heroDuration,0,Math.max(0,heroDuration-.04));
+          // Only seek when the timeline has meaningfully changed. The longer scroll runway
+          // spreads the 76.9s clip over many more pixels, preventing large jumps on light scrolls.
+          if(!heroVideo.seeking && Math.abs(targetTime-lastHeroTime)>.025){
+            try{heroVideo.currentTime=targetTime;lastHeroTime=targetTime;}catch(error){/* Retry on the next scroll/seek event. */}
+          }
+        }
+      }
+    }
+
+    function measureHeroScroll(){
+      if(!heroSection)return;
+      if(reduceMotion){heroProgress=0;}
+      else{
+        const rect=heroSection.getBoundingClientRect();
+        const scrollRange=heroSection.offsetHeight-window.innerHeight;
+        heroProgress=clamp(-rect.top/Math.max(1,scrollRange),0,1);
+      }
+      if(!heroRafPending){heroRafPending=true;requestAnimationFrame(renderHeroScroll);}
+    }
+
+    if(heroVideo){
+      heroVideo.pause();
+      heroVideo.addEventListener('loadedmetadata',()=>{
+        heroDuration=Number.isFinite(heroVideo.duration)?heroVideo.duration:0;
+        // Ensure the replacement clip starts at frame zero, then map the current scroll position.
+        try{heroVideo.currentTime=0;lastHeroTime=0;}catch(error){}
+        heroVideo.pause();
+        measureHeroScroll();
+      },{once:true});
+      heroVideo.addEventListener('seeked',()=>{
+        // If the visitor scrolled again while a seek was in progress, catch up to the latest frame.
+        if(!reduceMotion && heroDuration>0){
+          const desired=heroProgress*heroDuration;
+          if(Math.abs(heroVideo.currentTime-desired)>.12)measureHeroScroll();
+        }
+      });
+      heroVideo.addEventListener('error',()=>{
+        console.warn('Hero video unavailable. Keep sanier-fix-hero-renovation.mp4 beside this HTML file.');
+      });
+    }
+    window.addEventListener('scroll',measureHeroScroll,{passive:true});
+    window.addEventListener('resize',measureHeroScroll);
+    measureHeroScroll();
+
+    // Reveal each content block once as it enters the viewport.
+    const revealItems=document.querySelectorAll('.fade-up');
+    if('IntersectionObserver' in window){
+      const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+        if(entry.isIntersecting){entry.target.classList.add('in-view');revealObserver.unobserve(entry.target);}
+      }),{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+      revealItems.forEach(el=>revealObserver.observe(el));
+    }else{revealItems.forEach(el=>el.classList.add('in-view'));}
+
+    // Count-up stats animate once when the statistics row becomes visible.
+    const counters=document.querySelectorAll('.stat strong[data-count]');
+    function runCounter(el){
+      const target=Number(el.dataset.count||0);
+      const decimals=Number(el.dataset.decimals||0);
+      const suffix=el.dataset.suffix||'';
+      if(reduceMotion){el.textContent=target.toFixed(decimals)+suffix;return;}
+      const duration=1250;
+      const started=performance.now();
+      function tick(now){
+        const p=clamp((now-started)/duration,0,1);
+        const eased=1-Math.pow(1-p,3);
+        el.textContent=(target*eased).toFixed(decimals)+suffix;
+        if(p<1)requestAnimationFrame(tick);else el.textContent=target.toFixed(decimals)+suffix;
+      }
+      requestAnimationFrame(tick);
+    }
+    const stats=document.querySelector('.stats');
+    if(stats && 'IntersectionObserver' in window){
+      const statsObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+        if(entry.isIntersecting){counters.forEach(runCounter);statsObserver.disconnect();}
+      }),{threshold:.35});
+      statsObserver.observe(stats);
+    }else{counters.forEach(runCounter);}
+
+    // Mobile navigation.
+    const menuButton=document.querySelector('.menu-toggle');
+    const nav=document.querySelector('.nav');
+    if(menuButton && nav){
+      menuButton.addEventListener('click',()=>{
+        const isOpen=nav.classList.toggle('open');
+        menuButton.setAttribute('aria-expanded',String(isOpen));
+        menuButton.setAttribute('aria-label',isOpen?'Menü schließen':'Menü öffnen');
+        menuButton.textContent=isOpen?'×':'☰';
+      });
+      nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+        nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');
+        menuButton.setAttribute('aria-label','Menü öffnen');menuButton.textContent='☰';
+      }));
+    }
+  </script>
+</body>
+</html>

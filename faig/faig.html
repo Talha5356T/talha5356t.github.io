@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steinmetzbetrieb – Faig GmbH – Steinmetz seit 1860</title>
+<meta name="description" content="Steinmetzbetrieb Karl Faig GmbH in Rain am Lech - Lassen Sie sich begeistern von der Vielfalt der Natur und vertrauen Sie unserem Familienbetrieb in der Ausführung Ihrer Natursteinarbeiten.">
+<!-- Startseite — Naturstein in Bewegung — Schrift: Titillium Web / Lato / Caveat / Rock Salt · Akzent: #C9BFA8 · Primär: #333333 · Dunkel: #222222 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;300;400;600;700;900&family=Lato:wght@300;400;700&family=Caveat:wght@500;600;700&family=Rock+Salt&display=swap">
+<style>
+body{margin:0;background:#FFFFFF;font-family:Lato,system-ui,sans-serif;color:#666666;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#333333;text-decoration:none}
+a:hover{color:#000000}
+h1,h2,h3,h4{font-family:"Titillium Web",system-ui,sans-serif;margin:0;color:#333333;font-weight:600;letter-spacing:-0.01em}
+p{margin:0}
+img{display:block;background:#EEEEEE}
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+.hand{font-family:Caveat,cursive}
+.rock{font-family:"Rock Salt",cursive}
+.kick{font-family:"Titillium Web",sans-serif;font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#8A8A8A}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.2) translate(-1.5%,-1%)}}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes fl2{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-18px) rotate(2deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(10px);opacity:1}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%{box-shadow:0 0 0 32px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.kb{animation:kb 24s ease-in-out infinite alternate}
+.fl{animation:fl 6.5s ease-in-out infinite}
+.fl2{animation:fl2 9s ease-in-out infinite}
+.hin{opacity:0;animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.12s}.d2{animation-delay:.26s}.d3{animation-delay:.4s}.d4{animation-delay:.56s}.d5{animation-delay:.72s}
+.mq{display:flex;width:200%;animation:mq 36s linear infinite}
+.cue{animation:cue 2.2s ease-in-out infinite}
+.ring{animation:ring 2.8s ease-out infinite}
+.nav-a{position:relative;padding:6px 0}
+.nav-a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:#333333;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.nav-a:hover::after{width:100%}
+.svc{position:relative;display:block;overflow:hidden}
+.svc img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.svc:hover img{transform:scale(1.09)}
+.svc-ov{position:absolute;inset:0;background:rgba(0,0,0,.42);opacity:0;transition:opacity .45s ease;display:flex;align-items:flex-end;padding:28px}
+.svc:hover .svc-ov{opacity:1}
+.tile{display:block;overflow:hidden}
+.tile img{filter:grayscale(1) contrast(1.04);transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .6s ease}
+.tile:hover img{filter:none;transform:scale(1.12)}
+.lift{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease,border-color .45s ease}
+.lift:hover{transform:translateY(-8px);box-shadow:0 18px 48px rgba(0,0,0,.13);border-color:#333333}
+.btn{position:relative;overflow:hidden;display:inline-block;transition:color .4s ease,border-color .4s ease}
+.btn em{position:relative;z-index:1;font-style:normal}
+.btn::before{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background:#333333;transform:translateY(101%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.btn:hover::before{transform:translateY(0)}
+.btn:hover{border-color:#333333 !important}
+.btn:hover em{color:#FFFFFF}
+.btn-w::before{background:#FFFFFF}
+.btn-w:hover{border-color:#FFFFFF !important}
+.btn-w:hover em{color:#222222}
+.ul{position:relative}
+.ul::after{content:"";position:absolute;left:0;bottom:-3px;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.ul:hover::after{transform:scaleX(1)}
+.fld{border:none;border-bottom:1px solid #DDDDDD;padding:13px 0;font-size:16px;color:#333333;background:transparent;font-family:Lato,sans-serif;transition:border-color .35s ease}
+.fld:focus{outline:none;border-color:#333333}
+@supports (animation-timeline:view()){.rv{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.hin,.rv{opacity:1 !important}}
+</style>
+</head>
+<body>
+  <div style="width:100%;overflow:hidden">
+
+    <!-- Topbar -->
+    <div style="background:#222222;color:#A8A8A8;font-size:12px">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;min-height:42px;padding-top:8px;padding-bottom:8px">
+        <span class="kick" style="color:#C9BFA8">Meisterbetrieb seit 1860</span>
+        <div style="display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center">
+          <span>Mo–Do 08:00–12:00 &amp; 13:00–17:30 · Fr 08:00–14:00</span>
+          <a class="ul" href="#kontakt" style="color:#FFFFFF">+49 (0) 9090 2450</a>
+          <a class="ul" href="#kontakt" style="color:#FFFFFF">info@faig.de</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header style="background:#FFFFFF;border-bottom:1px solid #EEEEEE">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;min-height:96px;padding-top:14px;padding-bottom:14px">
+        <a href="#" aria-label="Faig GmbH — Startseite">
+          <img src="https://faig.de/wp-content/uploads/faig-logo.jpg" alt="Faig GmbH — Steinmetz seit 1860" style="height:62px;width:auto;background:none">
+        </a>
+        <nav style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-family:'Titillium Web',sans-serif;font-size:14px;font-weight:600">
+          <a class="nav-a" href="#" style="color:#000000">Startseite</a>
+          <a class="nav-a" href="#unternehmen" style="color:#555555">Unternehmen</a>
+          <a class="nav-a" href="#manufaktur" style="color:#555555">Manufaktur</a>
+          <a class="nav-a" href="#leistungen" style="color:#555555">Leistungen</a>
+          <a class="nav-a" href="#leistungen" style="color:#555555">Natursteinpflege</a>
+          <a class="nav-a" href="#unternehmen" style="color:#555555">Karriere</a>
+          <a class="nav-a" href="#referenzen" style="color:#555555">Referenzen</a>
+          <a class="nav-a" href="#kontakt" style="color:#555555">Kontakt</a>
+        </nav>
+        <a class="btn" href="#kontakt" style="border:1px solid #333333;color:#333333;padding:15px 24px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Termin vereinbaren</em></a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section style="position:relative;overflow:hidden;background:#222222;min-height:740px;display:flex;align-items:center">
+      <img class="kb" src="https://faig.de/wp-content/uploads/startbild-1.jpg" alt="" aria-hidden="true" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;background:#222222">
+      <div style="position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(90deg,rgba(0,0,0,0.78) 0%,rgba(0,0,0,0.5) 48%,rgba(0,0,0,0.22) 100%)"></div>
+
+      <!-- floating stone chips -->
+      <div class="fl2" style="position:absolute;right:92px;top:120px;width:112px;height:112px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.4)">
+        <img src="https://faig.de/wp-content/uploads/drossel_faig_naturstein_patagonia_nero_assolutto_9915-225x225.jpg" alt="Naturstein Patagonia" style="width:100%;height:100%;object-fit:cover">
+      </div>
+      <div class="fl2 d3" style="position:absolute;right:232px;top:296px;width:92px;height:92px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.4)">
+        <img src="https://faig.de/wp-content/uploads/faig_bad_3196_1-225x225.jpg" alt="Naturstein im Bad" style="width:100%;height:100%;object-fit:cover">
+      </div>
+      <div class="fl d2" style="position:absolute;right:124px;bottom:148px;width:78px;height:78px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.4)">
+        <img src="https://faig.de/wp-content/uploads/IMG_5760-225x225.jpg" alt="Natursteinarbeit" style="width:100%;height:100%;object-fit:cover">
+      </div>
+
+      <!-- floating seal -->
+      <div class="fl" style="position:absolute;right:300px;top:96px;width:148px;height:148px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;backdrop-filter:blur(2px)">
+        <span class="rock" style="font-size:19px;color:#C9BFA8;line-height:1">1860</span>
+        <span class="kick" style="color:#FFFFFF;font-size:9px;margin-top:10px">5. Generation</span>
+        <span class="kick" style="color:rgba(255,255,255,.6);font-size:9px;margin-top:3px">Rain am Lech</span>
+      </div>
+
+      <div style="position:relative;width:100%;max-width:1180px;margin:0;padding:120px 48px 140px 64px">
+        <div style="max-width:730px">
+          <p class="hand hin" style="font-size:34px;color:#C9BFA8;line-height:1">Naturstein seit 1860</p>
+          <h1 class="hin d1" style="font-size:66px;line-height:1.04;color:#FFFFFF;font-weight:600;margin-top:14px">Wir sind genauso beständig wie unser Material</h1>
+          <p class="hin d2" style="font-size:19px;line-height:1.72;color:#D8D8D8;margin-top:28px;max-width:570px;font-weight:300">Lassen Sie sich begeistern von der Vielfalt der Natur und vertrauen Sie unserem Familienbetrieb in der Ausführung Ihrer Natursteinarbeiten — von der Fensterbank bis zum Großprojekt.</p>
+          <div class="hin d3" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px">
+            <a class="btn btn-w" href="#leistungen" style="border:1px solid rgba(255,255,255,.7);color:#FFFFFF;padding:19px 34px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Leistungen entdecken</em></a>
+            <a class="btn btn-w" href="#referenzen" style="border:1px solid rgba(255,255,255,.35);color:#FFFFFF;padding:19px 34px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Referenzen ansehen</em></a>
+          </div>
+          <div class="hin d4" style="display:flex;flex-wrap:wrap;gap:36px;margin-top:52px;border-top:1px solid rgba(255,255,255,.2);padding-top:24px">
+            <div><p style="font-size:26px;color:#FFFFFF;font-family:'Titillium Web',sans-serif;font-weight:600">280</p><p class="kick" style="color:rgba(255,255,255,.65);margin-top:4px">Natursteinsorten</p></div>
+            <div><p style="font-size:26px;color:#FFFFFF;font-family:'Titillium Web',sans-serif;font-weight:600">5.000 m²</p><p class="kick" style="color:rgba(255,255,255,.65);margin-top:4px">Rohsteinplatten</p></div>
+            <div><p style="font-size:26px;color:#FFFFFF;font-family:'Titillium Web',sans-serif;font-weight:600">1.000 m²</p><p class="kick" style="color:rgba(255,255,255,.65);margin-top:4px">Ausstellung</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cue" style="position:absolute;left:50%;bottom:30px;display:flex;flex-direction:column;align-items:center;gap:8px">
+        <span class="kick" style="color:rgba(255,255,255,.8);font-size:9px">Scrollen</span>
+        <svg width="14" height="22" viewBox="0 0 14 22" fill="none" aria-hidden="true"><path d="M7 1v19M1 14l6 6 6-6" stroke="#FFFFFF" stroke-width="1.3"/></svg>
+      </div>
+    </section>
+
+    <!-- Marquee: Natursteinsorten -->
+    <div style="background:#222222;overflow:hidden;padding:20px 0">
+      <div class="mq">
+        <div style="flex:0 0 50%;display:flex;align-items:center;gap:52px;padding-right:52px">
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Irish Green</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">San Sebastian</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Patagonia</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Nero Assoluto</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Sequoia Brown</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Avorio</span>
+          <span style="color:#C9BFA8">◆</span>
+        </div>
+        <div aria-hidden="true" style="flex:0 0 50%;display:flex;align-items:center;gap:52px;padding-right:52px">
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Irish Green</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">San Sebastian</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Patagonia</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Nero Assoluto</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Sequoia Brown</span>
+          <span style="color:#C9BFA8">◆</span>
+          <span class="rock" style="font-size:20px;color:#FFFFFF;white-space:nowrap">Avorio</span>
+          <span style="color:#C9BFA8">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Auswahl / Warum Naturstein -->
+    <section style="padding:116px 0">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;gap:80px;align-items:flex-start">
+        <div class="rv" style="flex:1 1 460px;min-width:0;position:relative;padding-bottom:86px">
+          <img src="https://faig.de/wp-content/uploads/Rohplattenhalle-final-012_ret.jpg" alt="Rohplattenhalle mit Natursteinplatten bei Faig in Rain am Lech" style="width:100%;height:480px;object-fit:cover">
+          <div class="fl" style="position:absolute;right:-28px;bottom:0;width:228px;height:176px;overflow:hidden;box-shadow:0 22px 56px rgba(0,0,0,.22);border:6px solid #FFFFFF">
+            <img src="https://faig.de/wp-content/uploads/startbild-3.jpg" alt="Naturstein im Innenausbau" style="width:100%;height:100%;object-fit:cover">
+          </div>
+        </div>
+        <div class="rv" style="flex:999 1 460px;min-width:0">
+          <p class="kick">Bei uns erwartet Sie eine große Auswahl</p>
+          <h2 style="font-size:46px;line-height:1.08;margin-top:18px">Warum wir das natürliche Material Naturstein so lieben</h2>
+          <p style="font-size:17px;line-height:1.8;margin-top:26px">Im modernen Innenausbau punktet Naturstein jederzeit: natürliche Materialien sorgen für ein angenehmes und gesünderes Raumklima. Zudem schätzen wir Stein als Baustoff, weil er durch seine Vielfalt und Einzigartigkeit überzeugt und Ihnen als Unikat Ihr ganzes Leben lang Freude bereiten wird.</p>
+          <p style="font-size:17px;line-height:1.8;margin-top:18px">An unserem Firmenstandort in Rain am Lech wählen Sie Ihr Material aus rund 5.000 Quadratmetern Rohsteinplatten, zu besichtigen auf circa 1.000 Quadratmetern Ausstellungsfläche — selbstverständlich immer inklusive individueller Beratung.</p>
+          <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:20px;margin-top:38px">
+            <div class="lift" style="border:1px solid #EEEEEE;padding:26px">
+              <p style="font-family:'Titillium Web',sans-serif;font-size:32px;font-weight:600;color:#333333;line-height:1">280</p>
+              <p style="font-size:14px;margin-top:8px">verschiedene Natursteinsorten</p>
+            </div>
+            <div class="lift" style="border:1px solid #EEEEEE;padding:26px">
+              <p style="font-family:'Titillium Web',sans-serif;font-size:32px;font-weight:600;color:#333333;line-height:1">1860</p>
+              <p style="font-size:14px;margin-top:8px">gegründet — 5. Generation</p>
+            </div>
+          </div>
+          <p style="margin-top:32px"><a class="btn" href="#kontakt" style="border:1px solid #333333;color:#333333;padding:18px 32px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Ausstellung besuchen</em></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leistungen -->
+    <section id="leistungen" style="background:#F7F6F4;padding:116px 0">
+      <div class="wrap">
+        <div class="rv" style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-end;justify-content:space-between">
+          <div style="max-width:660px">
+            <p class="kick">Leistungen</p>
+            <h2 style="font-size:46px;line-height:1.08;margin-top:18px">Arbeiten aus Naturstein — jeder Art und jeder Größe</h2>
+          </div>
+          <p style="font-size:16px;line-height:1.75;max-width:330px">Von der Fensterbank bis zum Großprojekt, von der neuen Küche bis zu Treppenbelägen im Mehrfamilienhaus.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:28px;margin-top:52px">
+
+          <a class="svc rv" href="#leistungen">
+            <img src="https://faig.de/wp-content/uploads/faig-steinmetzbetrieb-referenezen-04.jpg" alt="Küchenarbeitsplatten aus Naturstein" style="width:100%;height:300px;object-fit:cover">
+            <div class="svc-ov"><span class="kick" style="color:#FFFFFF;font-size:11px">Mehr erfahren →</span></div>
+            <div style="background:#FFFFFF;padding:26px 28px">
+              <h3 style="font-size:21px">Küchen &amp; Arbeitsplatten</h3>
+              <p style="font-size:15px;line-height:1.68;margin-top:10px">Arbeitsplatten, Rückwände und Tresen — millimetergenau nach Aufmaß gefertigt.</p>
+            </div>
+          </a>
+
+          <a class="svc rv" href="#leistungen">
+            <img src="https://faig.de/wp-content/uploads/faig-steinmetzbetrieb-referenezen-31.jpg" alt="Bad aus Naturstein" style="width:100%;height:300px;object-fit:cover">
+            <div class="svc-ov"><span class="kick" style="color:#FFFFFF;font-size:11px">Mehr erfahren →</span></div>
+            <div style="background:#FFFFFF;padding:26px 28px">
+              <h3 style="font-size:21px">Bäder &amp; Waschtische</h3>
+              <p style="font-size:15px;line-height:1.68;margin-top:10px">Waschtischplatten, Duschwände und Wannenverkleidungen aus einem Block.</p>
+            </div>
+          </a>
+
+          <a class="svc rv" href="#leistungen">
+            <img src="https://faig.de/wp-content/uploads/startbild-4.jpg" alt="Treppenbeläge aus Naturstein" style="width:100%;height:300px;object-fit:cover">
+            <div class="svc-ov"><span class="kick" style="color:#FFFFFF;font-size:11px">Mehr erfahren →</span></div>
+            <div style="background:#FFFFFF;padding:26px 28px">
+              <h3 style="font-size:21px">Treppen &amp; Böden</h3>
+              <p style="font-size:15px;line-height:1.68;margin-top:10px">Treppenbeläge und Bodenplatten für Einfamilien- wie Mehrfamilienhäuser.</p>
+            </div>
+          </a>
+
+          <a class="svc rv" href="#leistungen">
+            <img src="https://faig.de/wp-content/uploads/faig-steinmetzbetrieb-referenezen-50.jpg" alt="Fensterbänke aus Naturstein" style="width:100%;height:300px;object-fit:cover">
+            <div class="svc-ov"><span class="kick" style="color:#FFFFFF;font-size:11px">Mehr erfahren →</span></div>
+            <div style="background:#FFFFFF;padding:26px 28px">
+              <h3 style="font-size:21px">Fensterbänke</h3>
+              <p style="font-size:15px;line-height:1.68;margin-top:10px">Innen und außen, in jeder Stärke und Oberfläche — auch als Einzelstück.</p>
+            </div>
+          </a>
+
+          <a class="svc rv" href="#leistungen">
+            <img src="https://faig.de/wp-content/uploads/10.jpg" alt="Findlinge aus Naturstein" style="width:100%;height:300px;object-fit:cover">
+            <div class="svc-ov"><span class="kick" style="color:#FFFFFF;font-size:11px">Mehr erfahren →</span></div>
+            <div style="background:#FFFFFF;padding:26px 28px">
+              <h3 style="font-size:21px">Findlinge &amp; Garten</h3>
+              <p style="font-size:15px;line-height:1.68;margin-top:10px">Findlinge, Stelen und Gartengestaltung aus massivem Naturstein.</p>
+            </div>
+          </a>
+
+          <a class="svc rv" href="#leistungen">
+            <img src="https://faig.de/wp-content/uploads/faig-steinmetzbetrieb-referenezen-52.jpg" alt="Grabmale aus Naturstein" style="width:100%;height:300px;object-fit:cover">
+            <div class="svc-ov"><span class="kick" style="color:#FFFFFF;font-size:11px">Mehr erfahren →</span></div>
+            <div style="background:#FFFFFF;padding:26px 28px">
+              <h3 style="font-size:21px">Grabmale</h3>
+              <p style="font-size:15px;line-height:1.68;margin-top:10px">Womit unsere Vorfahren 1860 begonnen haben — Steinmetz- und Bildhauerarbeit.</p>
+            </div>
+          </a>
+
+        </div>
+
+        <p class="rv" style="margin-top:44px;text-align:center"><a class="ul" href="#leistungen" style="font-family:'Titillium Web',sans-serif;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#333333">Auch Natursteinpflege &amp; Restaurierung</a></p>
+      </div>
+    </section>
+
+    <!-- Manufaktur -->
+    <section id="manufaktur" style="background:#222222;padding:116px 0">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;gap:72px;align-items:center">
+        <div class="rv" style="flex:1 1 450px;min-width:0">
+          <p class="hand" style="font-size:30px;color:#C9BFA8;line-height:1">Echte Handarbeit</p>
+          <h2 style="font-size:46px;line-height:1.08;color:#FFFFFF;margin-top:12px">Unsere Manufaktur</h2>
+          <p style="font-size:18px;line-height:1.8;color:#D2D2D2;margin-top:24px;max-width:560px;font-weight:300">Schauen Sie hinter die Kulissen und begutachten Sie, wie wir in echter Handarbeit tolle Ergebnisse erzielen. Damit Ihr Projekt genau nach Ihren Vorstellungen umgesetzt wird, geben unsere Steinmetzmeister ihr Bestes — von der Planung über die Umsetzung bis zur Fertigstellung.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px">
+            <a class="btn btn-w" href="#manufaktur" style="border:1px solid rgba(255,255,255,.7);color:#FFFFFF;padding:18px 32px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Manufaktur ansehen</em></a>
+          </div>
+        </div>
+        <div class="rv" style="flex:999 1 500px;min-width:0;position:relative;padding-bottom:34px">
+          <div class="svc" style="position:relative">
+            <img src="https://faig.de/wp-content/uploads/Faig_0538-e1626261986229.jpg" alt="Steinmetz bei der Handarbeit in der Manufaktur der Faig GmbH" style="width:100%;height:480px;object-fit:cover;background:#2A2A2A">
+            <a href="#manufaktur" aria-label="Virtueller Rundgang starten" class="ring" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:104px;height:104px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center">
+              <svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M21 12L1 23.26V0.74L21 12z" fill="#222222"/></svg>
+            </a>
+          </div>
+          <div class="fl d2" style="position:absolute;left:-28px;bottom:0;background:#FFFFFF;padding:22px 26px;box-shadow:0 20px 48px rgba(0,0,0,.34)">
+            <h3 style="font-size:18px">Virtueller Rundgang</h3>
+            <p class="kick" style="margin-top:7px">Ausstellung &amp; Rohplattenhalle</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Referenzen -->
+    <section id="referenzen" style="padding:116px 0">
+      <div class="wrap">
+        <div class="rv" style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-end;justify-content:space-between">
+          <div>
+            <p class="kick">Referenzen</p>
+            <h2 style="font-size:46px;line-height:1.08;margin-top:18px">Überzeugen Sie sich selbst von unserer Arbeit</h2>
+          </div>
+          <a class="ul" href="#referenzen" style="font-family:'Titillium Web',sans-serif;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#333333">Zur Online-Galerie</a>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:16px;margin-top:48px">
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Hoteltresen in Sequoia Brown"><img src="https://faig.de/wp-content/uploads/drossel_faig_hotel_naturstein_sequoia_brown_tresen_9760-225x225.jpg" alt="Hoteltresen aus Sequoia Brown" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Bad in Naturstein"><img src="https://faig.de/wp-content/uploads/faig_bad_1293-225x225.jpg" alt="Bad aus Naturstein" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Patagonia und Nero Assoluto"><img src="https://faig.de/wp-content/uploads/drossel_faig_naturstein_patagonia_nero_assolutto_9916-225x225.jpg" alt="Naturstein Patagonia und Nero Assoluto" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Irish Green und Avorio"><img src="https://faig.de/wp-content/uploads/drossel_faig_bad_naturstein_irish_green_avorio_9794-225x225.jpg" alt="Bad in Irish Green und Avorio" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Küche"><img src="https://faig.de/wp-content/uploads/kuechen-1-225x225.jpg" alt="Küche mit Natursteinarbeitsplatte" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Bad"><img src="https://faig.de/wp-content/uploads/faig-steinmetzbetrieb-referenezen-29-225x225.jpg" alt="Badgestaltung aus Naturstein" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Innenausbau"><img src="https://faig.de/wp-content/uploads/faig-steinmetzbetrieb-referenezen-16-225x225.jpg" alt="Innenausbau mit Naturstein" style="width:100%;height:240px;object-fit:cover"></a>
+          <a class="tile rv" href="#referenzen" aria-label="Referenz: Wendeltreppe"><img src="https://faig.de/wp-content/uploads/startbild-wendeltreppe-225x225.jpg" alt="Wendeltreppe aus Naturstein" style="width:100%;height:240px;object-fit:cover"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unternehmen -->
+    <section id="unternehmen" style="background:#F7F6F4;padding:116px 0">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;gap:80px;align-items:center">
+        <div class="rv" style="flex:999 1 440px;min-width:0">
+          <p class="kick">Unternehmen</p>
+          <h2 style="font-size:46px;line-height:1.08;margin-top:18px">Setzen Sie auf langjährige Erfahrung</h2>
+          <p style="font-size:17px;line-height:1.8;margin-top:24px;max-width:560px">Seit dem Jahr 1860 sind wir mit unserem Steinmetzbetrieb in Rain am Lech nun schon in der fünften Generation tätig. Mit Grabmalen haben unsere Vorfahren ihre Tätigkeit als Steinmetze und Steinbildhauer begonnen — heute ist unser Tätigkeitsfeld wesentlich breiter.</p>
+          <p style="font-size:17px;line-height:1.8;margin-top:18px;max-width:560px">Alle unsere Mitarbeiter sind bestens ausgebildet und üben ihren Beruf mit größter Leidenschaft aus. Seit über 150 Jahren ist unser Unternehmen eine feste Größe in der Steinmetz-Branche.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px">
+            <a class="btn" href="#unternehmen" style="border:1px solid #333333;color:#333333;padding:18px 32px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Über uns</em></a>
+            <a class="btn" href="#unternehmen" style="border:1px solid #CCCCCC;color:#333333;padding:18px 32px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase"><em>Karriere bei Faig</em></a>
+          </div>
+        </div>
+        <div class="rv" style="flex:1 1 400px;min-width:0;position:relative;padding-bottom:70px">
+          <img src="https://faig.de/wp-content/uploads/Georg-Faig-und-Andreas-Wanninger-Unternehmen-760x570.jpg" alt="Georg Faig und Andreas Wanninger" style="width:100%;height:440px;object-fit:cover">
+          <div class="fl d2" style="position:absolute;left:-26px;bottom:0;background:#222222;padding:24px 28px;box-shadow:0 20px 48px rgba(0,0,0,.2)">
+            <p class="rock" style="font-size:17px;color:#C9BFA8;line-height:1">Seit 1860</p>
+            <p class="kick" style="color:#FFFFFF;margin-top:8px">Familienbetrieb · 5. Generation</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fuhrpark -->
+    <section style="padding:116px 0 0">
+      <div class="wrap">
+        <div class="rv lift" style="display:flex;flex-wrap:wrap;align-items:stretch;border:1px solid #EEEEEE;background:#FFFFFF">
+          <div class="svc" style="flex:999 1 540px;min-width:0;display:flex;align-self:stretch">
+            <img src="https://faig.de/wp-content/uploads/Fuhrpark.jpg" alt="Fuhrpark der Faig GmbH in Rain am Lech" style="width:100%;height:100%;min-height:396px;object-fit:cover">
+          </div>
+          <div style="flex:1 1 380px;min-width:0;padding:52px;display:flex;flex-direction:column;justify-content:center">
+            <p class="kick">Fuhrpark</p>
+            <h3 style="font-size:32px;line-height:1.14;margin-top:16px">Aufmaß und Montage vor Ort</h3>
+            <p style="font-size:16px;line-height:1.78;margin-top:18px">Mit unserem eigenen Fuhrpark sind wir in der Region unterwegs — von der Planung über das Aufmaß bis zur Umsetzung und Fertigstellung Ihrer Natursteinarbeiten.</p>
+            <p class="hand" style="font-size:26px;color:#8A8A8A;margin-top:22px;line-height:1">Wir kommen zu Ihnen</p>
+            <p style="margin-top:26px"><a class="ul" href="#kontakt" style="font-family:'Titillium Web',sans-serif;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#333333">Termin vereinbaren</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" style="padding:116px 0">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;gap:80px;align-items:flex-start">
+        <div class="rv" style="flex:1 1 400px;min-width:0">
+          <p class="kick">Kontakt</p>
+          <h2 style="font-size:46px;line-height:1.08;margin-top:18px">Nehmen Sie Kontakt zu uns auf</h2>
+          <p style="font-size:17px;line-height:1.8;margin-top:24px;max-width:480px">Haben Sie Fragen oder wünschen Sie sich eine durchdachte Lösung im Bereich Natursteinarbeiten? Dann freuen wir uns, wenn Sie sich an uns wenden.</p>
+          <div style="border-left:2px solid #C9BFA8;padding-left:20px;margin-top:30px">
+            <p style="font-size:15px;line-height:1.7;color:#333333">Wir bitten dringend darum, zur Beratung einen Termin zu vereinbaren. Außerhalb unserer Geschäftszeiten bieten wir Ihnen gerne Termine nach Vereinbarung an.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:28px;margin-top:40px;border-top:1px solid #EEEEEE;padding-top:30px">
+            <div>
+              <p class="kick">Steinmetzbetrieb</p>
+              <p style="font-size:17px;line-height:1.75;color:#333333;margin-top:10px"><a class="ul" href="#kontakt">+49 (0) 9090 2450</a><br><a class="ul" href="#kontakt">info@faig.de</a></p>
+            </div>
+            <div>
+              <p class="kick">Grabmale</p>
+              <p style="font-size:17px;line-height:1.75;color:#333333;margin-top:10px"><a class="ul" href="#kontakt">+49 (0) 9090 4704</a><br>Rain am Lech</p>
+            </div>
+            <div>
+              <p class="kick">Öffnungszeiten</p>
+              <p style="font-size:15px;line-height:1.75;margin-top:10px">Mo–Do 08:00–12:00<br>und 13:00–17:30 Uhr<br>Freitag 08:00–14:00 Uhr</p>
+            </div>
+            <div>
+              <p class="kick">Ausstellung</p>
+              <p style="font-size:15px;line-height:1.75;margin-top:10px">1.000 m² Ausstellungsfläche<br>5.000 m² Rohplattenhalle<br>Besuch nach Terminvereinbarung</p>
+            </div>
+          </div>
+        </div>
+        <div class="rv lift" style="flex:999 1 440px;min-width:0;border:1px solid #EEEEEE;padding:44px">
+          <h3 style="font-size:24px">Termin anfragen</h3>
+          <p style="font-size:15px;line-height:1.7;margin-top:10px">Wir melden uns innerhalb eines Werktags bei Ihnen.</p>
+          <div style="display:flex;flex-direction:column;gap:22px;margin-top:30px">
+            <div style="display:flex;flex-direction:column;gap:7px">
+              <label for="f-name" class="kick">Name</label>
+              <input id="f-name" class="fld" type="text" placeholder="Ihr Name">
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:22px">
+              <div style="flex:1 1 170px;min-width:0;display:flex;flex-direction:column;gap:7px">
+                <label for="f-mail" class="kick">E-Mail</label>
+                <input id="f-mail" class="fld" type="email" placeholder="name@beispiel.de">
+              </div>
+              <div style="flex:1 1 170px;min-width:0;display:flex;flex-direction:column;gap:7px">
+                <label for="f-tel" class="kick">Telefon</label>
+                <input id="f-tel" class="fld" type="tel" placeholder="+49 …">
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:7px">
+              <label for="f-msg" class="kick">Ihr Vorhaben</label>
+              <textarea id="f-msg" class="fld" rows="4" placeholder="Küche, Bad, Treppe, Fensterbank, Grabmal …" style="resize:vertical"></textarea>
+            </div>
+            <button class="btn" type="button" style="border:1px solid #333333;background:transparent;color:#333333;padding:19px 34px;font-family:'Titillium Web',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;align-self:flex-start"><em>Anfrage senden</em></button>
+            <p style="font-size:13px;line-height:1.6;color:#8A8A8A">Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background:#222222;color:#9A9A9A;padding:76px 0 0">
+      <div class="wrap">
+        <div style="display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+          <div style="flex:1 1 300px;min-width:0">
+            <div style="background:#FFFFFF;padding:14px 18px;display:inline-block">
+              <img src="https://faig.de/wp-content/uploads/faig-logo.jpg" alt="Faig GmbH" style="height:52px;width:auto;background:none">
+            </div>
+            <p style="font-size:15px;line-height:1.75;margin-top:22px;max-width:340px">Steinmetzbetrieb Karl Faig GmbH in Rain am Lech — Natursteinarbeiten in der fünften Generation. Lassen Sie sich begeistern von der Vielfalt der Natur.</p>
+          </div>
+          <div style="flex:0 1 170px;min-width:0">
+            <p class="kick" style="color:#FFFFFF">Navigation</p>
+            <p style="font-size:15px;line-height:2.15;margin-top:14px"><a class="ul" href="#" style="color:#9A9A9A">Startseite</a><br><a class="ul" href="#unternehmen" style="color:#9A9A9A">Unternehmen</a><br><a class="ul" href="#manufaktur" style="color:#9A9A9A">Manufaktur</a><br><a class="ul" href="#leistungen" style="color:#9A9A9A">Leistungen</a></p>
+          </div>
+          <div style="flex:0 1 170px;min-width:0">
+            <p class="kick" style="color:#FFFFFF">Mehr</p>
+            <p style="font-size:15px;line-height:2.15;margin-top:14px"><a class="ul" href="#leistungen" style="color:#9A9A9A">Natursteinpflege</a><br><a class="ul" href="#unternehmen" style="color:#9A9A9A">Karriere</a><br><a class="ul" href="#referenzen" style="color:#9A9A9A">Referenzen</a><br><a class="ul" href="#kontakt" style="color:#9A9A9A">Kontakt</a></p>
+          </div>
+          <div style="flex:0 1 220px;min-width:0">
+            <p class="kick" style="color:#FFFFFF">Kontakt</p>
+            <p style="font-size:15px;line-height:1.95;margin-top:14px">Rain am Lech<br><a class="ul" href="#kontakt" style="color:#9A9A9A">+49 (0) 9090 2450</a><br><a class="ul" href="#kontakt" style="color:#9A9A9A">info@faig.de</a></p>
+          </div>
+        </div>
+        <div style="border-top:1px solid rgba(255,255,255,.14);margin-top:52px;padding:26px 0 40px;display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:space-between;font-size:13px">
+          <span>©2026 Faig GmbH — Steinmetz seit 1860</span>
+          <span style="display:flex;flex-wrap:wrap;gap:22px"><a class="ul" href="#" style="color:#9A9A9A">Impressum</a><a class="ul" href="#" style="color:#9A9A9A">AGB</a><a class="ul" href="#" style="color:#9A9A9A">Datenschutzerklärung</a></span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

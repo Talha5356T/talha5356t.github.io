@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf2d9">
+  <meta name="description" content="Ambulante psychiatrische Pflege von AURA in Hannover – einfühlsame, kompetente und ganzheitliche Begleitung für mehr Würde und Stabilität im Leben.">
+  <title>Ambulante psychiatrische Pflege | AURA Hannover</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue:#174873;
+      --blue-deep:#123d64;
+      --green:#86a90b;
+      --green-bright:#9ac52e;
+      --green-dark:#4c842b;
+      --green-pale:#eff5e3;
+      --green-line:#dfe9cf;
+      --cream:#f7f5ee;
+      --ink:#17324a;
+      --text:#53657a;
+      --muted:#87939c;
+      --white:#fff;
+      --wrap:1200px;
+      --shadow:0 22px 55px rgba(18,61,100,.14);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:var(--ink);font-family:'Montserrat',Arial,sans-serif;font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    .container{width:min(var(--wrap),calc(100% - 64px));margin-inline:auto}
+    .eyebrow{display:flex;align-items:center;gap:11px;color:var(--green-dark);font-size:10px;line-height:1.4;letter-spacing:.19em;text-transform:uppercase;font-weight:800}
+    .eyebrow:before{content:"";display:block;width:25px;height:1px;background:currentColor;flex:none}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-weight:800;letter-spacing:-.045em}
+    h1{font-size:clamp(44px,5.5vw,72px);line-height:1.05;margin:22px 0 18px;max-width:680px;color:var(--blue)}
+    h1 span{color:var(--green-dark)}
+    h2{font-size:clamp(32px,3.6vw,47px);line-height:1.13;margin:15px 0 20px;color:var(--blue)}
+    h3{font-size:19px;line-height:1.3;margin:0 0 8px;color:var(--blue)}
+    p{color:var(--text);margin-bottom:15px}
+    .section{padding:96px 0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:47px;padding:0 20px;border-radius:3px;text-decoration:none;font-size:11px;letter-spacing:.015em;font-weight:800;transition:transform .2s,background .2s,border-color .2s,color .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn svg{width:14px;height:14px;flex:none}
+    .btn-green{background:var(--green);border:1px solid var(--green);color:#fff}
+    .btn-green:hover{background:var(--green-dark);border-color:var(--green-dark)}
+    .btn-outline{background:rgba(255,255,255,.3);border:1px solid rgba(23,72,115,.4);color:var(--blue)}
+    .btn-outline:hover{background:#fff;border-color:#fff}
+
+    /* Hero: supplied AURA therapy image blended with a soft green gradient */
+    .hero{
+      min-height:580px;
+      position:relative;
+      display:flex;
+      align-items:center;
+      overflow:hidden;
+      isolation:isolate;
+      background-color:#eaf2d9;
+      background-image:
+        linear-gradient(90deg,rgba(243,248,233,.99) 0%,rgba(236,245,218,.96) 36%,rgba(224,239,190,.76) 59%,rgba(129,166,14,.30) 100%),
+        url('https://aura-pflegedienst.com/wp-content/uploads/2026/11/psychotherapie-begleitung.jpg');
+      background-position:center,center right;
+      background-size:cover;
+      background-repeat:no-repeat;
+    }
+    .hero:before{content:"";position:absolute;z-index:-1;width:600px;height:600px;border:1px solid rgba(76,132,43,.18);border-radius:50%;right:-160px;bottom:-390px}
+    .hero:after{content:"";position:absolute;z-index:-1;width:360px;height:360px;border:1px solid rgba(255,255,255,.42);border-radius:50%;right:10%;top:-250px}
+    .hero-inner{padding:100px 0 86px;position:relative;z-index:1}
+    .hero-copy{max-width:650px}
+    .hero-copy .eyebrow{color:#648d20}
+    .hero-subline{font-size:17px;font-weight:600;color:var(--blue);line-height:1.65;margin:0 0 27px;max-width:540px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-traits{display:flex;gap:22px;flex-wrap:wrap;margin-top:27px;color:var(--blue);font-size:10px;font-weight:800}
+    .hero-traits span{position:relative}
+    .hero-traits span+span:before{content:"";position:absolute;width:4px;height:4px;left:-13px;top:50%;border-radius:50%;background:var(--green-dark)}
+    .hero-bottom{height:9px;background:linear-gradient(90deg,var(--green-dark),var(--green),#b5d46b)}
+
+    /* Values */
+    .values{background:var(--blue);color:#fff}
+    .values-inner{display:grid;grid-template-columns:repeat(3,1fr)}
+    .value{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 20px;color:#fff;font-size:11px;font-weight:800;border-right:1px solid rgba(255,255,255,.16)}
+    .value:last-child{border-right:0}
+    .value i{width:6px;height:6px;border-radius:50%;background:#b6da64;display:block}
+
+    /* Intro */
+    .intro{background:var(--blue);padding:82px 0 86px;color:#fff}
+    .intro-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:10%;align-items:start}
+    .intro .eyebrow{color:#c6e77a}
+    .intro h2{color:#fff;max-width:430px;margin-top:18px}
+    .intro-copy{border-left:2px solid #a7cb4d;padding-left:29px}
+    .intro-copy p{color:rgba(255,255,255,.84);font-size:13px;line-height:1.9;margin-bottom:14px}
+    .intro-quote{font-size:clamp(20px,2.2vw,27px);line-height:1.35;font-weight:800;color:#fff;margin:0 0 20px;letter-spacing:-.035em}
+
+    /* Added image/text feature 1: wellbeing */
+    .wellbeing{background:#fff;padding:100px 0}
+    .wellbeing-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:8%;align-items:center}
+    .feature-copy{max-width:510px}
+    .feature-copy h2{margin:17px 0 19px}
+    .feature-copy p{font-size:13px;line-height:1.95;color:#5f6e7b}
+    .feature-note{display:flex;align-items:flex-start;gap:13px;margin-top:25px;padding-top:19px;border-top:1px solid #e5ebdf;color:var(--blue);font-size:11px;font-weight:700;line-height:1.7}
+    .feature-note i{width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:var(--green-pale);color:var(--green-dark);font-style:normal;font-size:15px;flex:none;border-radius:50%}
+    .feature-visual{position:relative;padding:0 0 25px 25px}
+    .feature-visual:before{content:"";position:absolute;left:0;bottom:0;width:62%;height:76%;background:#eaf2d9;z-index:0}
+    .feature-visual img{position:relative;z-index:1;width:100%;height:440px;object-fit:cover;object-position:center;border-radius:2px 80px 2px 2px;box-shadow:var(--shadow)}
+    .visual-caption{position:absolute;z-index:2;left:-18px;bottom:52px;background:var(--green);color:#fff;padding:14px 19px;max-width:210px;box-shadow:0 12px 25px rgba(76,132,43,.2)}
+    .visual-caption strong{display:block;font-size:12px;line-height:1.45}
+    .visual-caption span{display:block;margin-top:4px;font-size:9px;opacity:.9}
+
+    /* Added image/text feature 2: personal consultation */
+    .consultation{background:var(--green-pale);padding:95px 0}
+    .consultation-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:8%;align-items:center}
+    .consultation-visual{position:relative;padding:24px 25px 0 0}
+    .consultation-visual:before{content:"";position:absolute;right:0;top:0;width:62%;height:80%;background:#d6e6b9;z-index:0}
+    .consultation-visual img{position:relative;z-index:1;width:100%;height:430px;object-fit:cover;object-position:center;border-radius:2px 2px 2px 76px;box-shadow:var(--shadow)}
+    .consultation-copy{max-width:510px}
+    .consultation-copy h2{margin:17px 0 18px}
+    .consultation-copy p{font-size:13px;line-height:1.95;color:#566977}
+    .consultation-points{list-style:none;padding:0;margin:25px 0 0;border-top:1px solid #d7e3c6}
+    .consultation-points li{display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-bottom:1px solid #d7e3c6;color:#274b60;font-size:11px;font-weight:700;line-height:1.65}
+    .consultation-points li:before{content:"✓";color:var(--green-dark);font-size:14px;font-weight:900;line-height:1.3}
+
+    /* Goals */
+    .goals{background:#fff;padding:94px 0 90px}
+    .split-heading{display:grid;grid-template-columns:.72fr 1.28fr;gap:8%;align-items:start}
+    .goals-title h2{max-width:390px;margin-bottom:10px}
+    .goals-title p{max-width:300px;font-size:12px;line-height:1.85;color:var(--muted)}
+    .goal-list{border-top:1px solid #e8edf0}
+    .goal-row{display:grid;grid-template-columns:52px 1fr;gap:17px;align-items:start;padding:19px 4px;border-bottom:1px solid #e8edf0}
+    .goal-no{font-size:10px;letter-spacing:.08em;color:var(--green-dark);font-weight:900;padding-top:3px}
+    .goal-text{font-size:13px;line-height:1.7;color:#263f57;font-weight:500}
+
+    /* Services */
+    .services{background:var(--cream);padding:88px 0 0}
+    .services-head{max-width:580px;margin-bottom:29px}
+    .services-head h2{max-width:540px;margin-bottom:0}
+    .services-grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:62px;border-top:1px solid #e8e5da}
+    .service-row{display:grid;grid-template-columns:34px 1fr;gap:17px;align-items:start;padding:19px 0;border-bottom:1px solid #deded3;min-height:75px}
+    .service-no{font-size:11px;font-weight:900;color:var(--green-dark);padding-top:1px}
+    .service-row p{font-size:12px;line-height:1.7;color:#27445e;font-weight:600;margin:0}
+    .info-band{margin-top:40px;padding:23px 0 26px;border-top:1px solid #e9e5db;display:grid;grid-template-columns:.42fr 1.58fr;gap:30px;align-items:center}
+    .info-label{font-size:9px;letter-spacing:.16em;color:#bd6a35;font-weight:900;text-transform:uppercase}
+    .info-band p{font-size:12px;line-height:1.75;color:var(--blue);font-weight:600;margin:0;max-width:800px}
+
+    /* Team: client portraits only appear here */
+    .team{background:#fff;padding:90px 0 100px}
+    .team-heading{margin-bottom:31px;display:flex;justify-content:space-between;align-items:end;gap:25px}
+    .team-heading h2{margin-bottom:0}
+    .team-intro{max-width:310px;font-size:11px;line-height:1.8;color:var(--muted);margin:0 0 5px}
+    .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+    .team-card{min-width:0;background:#f7f9f5;border-bottom:3px solid var(--green-line)}
+    .team-photo{height:315px;overflow:hidden;background:#edf0ed}
+    .team-photo img{width:100%;height:100%;object-fit:cover;object-position:center 15%;transition:transform .5s ease}
+    .team-card:hover .team-photo img{transform:scale(1.035)}
+    .team-body{padding:19px 20px 23px}
+    .team-body h3{font-size:17px;margin-bottom:4px}
+    .team-role{font-size:10px;line-height:1.5;color:var(--green-dark);font-weight:800;margin-bottom:10px}
+    .team-contact{display:flex;align-items:center;gap:7px;color:var(--blue);font-size:10px;line-height:1.5;font-weight:700;text-decoration:none;overflow-wrap:anywhere;padding-bottom:11px;border-bottom:1px solid #e2e9df}
+    .team-contact svg{width:13px;height:13px;flex:none;color:var(--green-dark)}
+    .team-quote{font-size:10px;line-height:1.8;color:#71818c;font-style:italic;margin:12px 0 0}
+
+    /* Contact */
+    .contact-section{background:#fff;padding:0 0 91px}
+    .contact-panel{display:grid;grid-template-columns:1fr 1fr;min-height:335px}
+    .contact-copy{padding:46px 49px;background:linear-gradient(120deg,#477e42 0%,#86a90b 74%);color:#fff;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+    .contact-copy .eyebrow{color:#e4f3c4}
+    .contact-copy .eyebrow:before{background:#e4f3c4}
+    .contact-copy h2{color:#fff;font-size:clamp(32px,3.3vw,43px);max-width:420px;margin:14px 0 13px}
+    .contact-copy p{color:rgba(255,255,255,.88);font-size:12px;max-width:400px;line-height:1.8;margin-bottom:17px}
+    .contact-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 21px}
+    .contact-tags span{font-size:9px;font-weight:700;padding:5px 9px;border:1px solid rgba(255,255,255,.4);color:#fff}
+    .contact-buttons{display:flex;flex-wrap:wrap;gap:9px}
+    .contact-buttons .btn-green{background:#fff;border-color:#fff;color:var(--blue)}
+    .contact-buttons .btn-green:hover{background:#edf5e3;border-color:#edf5e3}
+    .contact-buttons .btn-outline{border-color:rgba(255,255,255,.62);color:#fff;background:transparent}
+    .contact-buttons .btn-outline:hover{background:rgba(255,255,255,.13)}
+    .contact-details{background:#f2f6f7;padding:42px 45px;display:flex;flex-direction:column;justify-content:center}
+    .contact-details .eyebrow{margin-bottom:13px}
+    .contact-details h3{font-size:16px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+    .contact-line{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #dce5e8;font-size:11px;color:#38536a}
+    .contact-line:last-child{border:0}
+    .contact-line svg{width:15px;height:15px;color:var(--green-dark);flex:none;margin-top:1px}
+    .contact-line a{color:var(--blue);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+    .contact-line a:hover{text-decoration:underline}
+    .crisis{display:grid;grid-template-columns:180px 1fr;gap:22px;align-items:center;margin-top:19px;padding:19px 0;border-top:1px solid #e8ece8;border-bottom:1px solid #e8ece8}
+    .crisis-label{font-size:12px;line-height:1.5;color:#b75b29;font-weight:900}
+    .crisis p{font-size:10px;line-height:1.8;color:#7b8790;margin:0}
+
+    /* Motion */
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.is-visible{opacity:1;transform:none}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+    @media(max-width:920px){
+      .container{width:calc(100% - 48px)}
+      .hero{min-height:540px;background-position:center,right 42%}
+      .hero-inner{padding:84px 0 74px}
+      .intro-grid{gap:6%}
+      .wellbeing-grid,.consultation-grid{gap:6%}
+      .feature-visual img,.consultation-visual img{height:390px}
+      .team-photo{height:270px}
+      .team-body{padding:17px 16px 20px}
+      .contact-copy,.contact-details{padding:36px 32px}
+    }
+    @media(max-width:700px){
+      .container{width:calc(100% - 38px)}
+      .hero{min-height:unset;background-image:linear-gradient(180deg,rgba(241,247,230,.98) 0%,rgba(237,245,220,.94) 48%,rgba(224,239,190,.58) 100%),url('https://aura-pflegedienst.com/wp-content/uploads/2026/11/psychotherapie-begleitung.jpg');background-position:center,center;background-size:cover}
+      .hero-inner{padding:76px 0 68px}
+      .hero-copy{max-width:570px}
+      .hero-copy h1{font-size:clamp(43px,10vw,62px)}
+      .hero-subline{font-size:15px;max-width:440px}
+      .hero-traits{gap:18px;font-size:9px}
+      .values-inner{grid-template-columns:1fr}
+      .value{justify-content:flex-start;padding:12px 18px;border-right:0;border-bottom:1px solid rgba(255,255,255,.13)}
+      .value:last-child{border-bottom:0}
+      .intro{padding:67px 0 70px}
+      .intro-grid{grid-template-columns:1fr;gap:22px}
+      .intro h2{max-width:500px;margin-bottom:0}
+      .intro-copy{padding-left:20px}
+      .intro-copy p{font-size:12px}
+      .wellbeing,.consultation{padding:72px 0}
+      .wellbeing-grid,.consultation-grid{grid-template-columns:1fr;gap:34px}
+      .wellbeing .feature-visual{grid-row:1}
+      .feature-copy p,.consultation-copy p{font-size:12px}
+      .feature-visual img,.consultation-visual img{height:min(78vw,420px)}
+      .feature-visual{margin-left:13px}
+      .visual-caption{left:-13px;bottom:38px}
+      .consultation-visual{margin-right:13px}
+      .consultation-points li{font-size:10px}
+      .goals{padding:72px 0}
+      .split-heading{grid-template-columns:1fr;gap:24px}
+      .goals-title p{max-width:470px}
+      .goal-row{grid-template-columns:40px 1fr;gap:12px;padding:16px 0}
+      .goal-text{font-size:12px}
+      .services{padding:72px 0 0}
+      .services-grid{column-gap:25px}
+      .service-row{grid-template-columns:27px 1fr;gap:10px}
+      .service-row p{font-size:11px}
+      .info-band{grid-template-columns:1fr;gap:8px;margin-top:30px}
+      .team{padding:72px 0 78px}
+      .team-heading{display:block;margin-bottom:25px}
+      .team-intro{margin-top:12px;max-width:460px}
+      .team-grid{gap:17px}
+      .team-photo{height:230px}
+      .team-body{padding:15px 13px 18px}
+      .team-body h3{font-size:15px}
+      .team-contact{font-size:9px}
+      .contact-panel{grid-template-columns:1fr}
+      .contact-copy,.contact-details{padding:36px 28px}
+      .crisis{grid-template-columns:1fr;gap:8px}
+    }
+    @media(max-width:520px){
+      body{font-size:14px}
+      .container{width:calc(100% - 32px)}
+      .hero-inner{padding:64px 0 58px}
+      .hero-copy h1{font-size:43px;margin:18px 0 15px}
+      .hero-subline{font-size:14px}
+      .hero-actions{display:grid;grid-template-columns:1fr;gap:9px;max-width:330px}
+      .hero-actions .btn{width:100%}
+      .hero-traits{gap:15px;margin-top:20px}
+      .intro{padding:58px 0 62px}
+      .intro h2{font-size:34px}
+      .intro-copy{padding-left:16px}
+      .intro-quote{font-size:21px}
+      .wellbeing,.consultation{padding:63px 0}
+      .feature-copy h2,.consultation-copy h2,.goals-title h2,.services-head h2,.team-heading h2{font-size:34px}
+      .feature-visual img,.consultation-visual img{height:330px}
+      .visual-caption{max-width:185px;padding:12px 15px}
+      .goals{padding:62px 0}
+      .services{padding-top:62px}
+      .services-grid{grid-template-columns:1fr}
+      .service-row{grid-template-columns:30px 1fr;min-height:60px;padding:14px 0}
+      .service-row p{font-size:11px}
+      .info-band p{font-size:11px}
+      .team{padding:64px 0 70px}
+      .team-grid{grid-template-columns:1fr;gap:27px}
+      .team-photo{height:auto;aspect-ratio:1.2/1}
+      .team-body{padding:14px 16px 19px}
+      .team-body h3{font-size:17px}
+      .team-role,.team-contact{font-size:10px}
+      .team-quote{font-size:10px}
+      .contact-section{padding-bottom:65px}
+      .contact-copy h2{font-size:36px}
+      .contact-copy,.contact-details{padding:31px 22px}
+      .contact-buttons{width:100%}
+      .contact-buttons .btn{flex:1}
+      .crisis{padding:16px 0}
+      .crisis p{font-size:10px}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <!-- HERO: background uses the supplied AURA image, not team portraits -->
+  <section class="hero" id="start">
+    <div class="container hero-inner">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">Einfühlsam · Kompetent · Ganzheitlich</div>
+        <h1>Ambulante<br>psychiatrische<br><span>Pflege.</span></h1>
+        <p class="hero-subline">Für mehr Würde und Stabilität in Ihrem Leben.</p>
+        <div class="hero-actions">
+          <a class="btn btn-green" href="tel:+4915115343724">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg>
+            01511 5343724
+          </a>
+          <a class="btn btn-outline" href="mailto:app@aura-pflegedienst.com">Wir beraten Sie gerne <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-traits"><span>Einfühlsam</span><span>Kompetent</span><span>Ganzheitlich</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="hero-bottom"></div>
+
+  <section class="values" aria-label="Unsere Werte">
+    <div class="container values-inner">
+      <div class="value"><i></i>Einfühlsam</div>
+      <div class="value"><i></i>Kompetent</div>
+      <div class="value"><i></i>Ganzheitlich</div>
+    </div>
+  </section>
+
+  <section class="intro" id="ueber-uns">
+    <div class="container intro-grid">
+      <div class="intro-title reveal">
+        <div class="eyebrow">Wir sind für Sie da</div>
+        <h2>Innere Stärke<br>und Zuversicht.</h2>
+      </div>
+      <div class="intro-copy reveal">
+        <div class="intro-quote">In solchen schweren Zeiten sind wir für Sie da.</div>
+        <p>Die Menschenwürde beginnt mit der Akzeptanz und Anerkennung. Das bedeutet, mit den eigenen Bedürfnissen ernst genommen zu werden und sie gleichberechtigt und selbstbestimmt erfüllen zu können.</p>
+        <p>Für Menschen mit psychischen Erkrankungen ist das oft keine Selbstverständlichkeit. Gerade in Krisenzeiten, wenn Halt und Orientierung fehlen und die Zuversicht schwindet, kann das Gefühl entstehen, unverstanden und ausgeschlossen zu sein. Und das tut weh.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION 1: text left, wellness image right -->
+  <section class="wellbeing" id="begleitung">
+    <div class="container wellbeing-grid">
+      <div class="feature-copy reveal">
+        <div class="eyebrow">Schritt für Schritt</div>
+        <h2>Neue Kraft für Ihren Alltag.</h2>
+        <p>Aus der Erfahrung wissen wir, dass gemeinsam und mit etwas Zeit die Krisen überwunden werden können.</p>
+        <p>Wir unterstützen Sie dabei, neue Kraft zu schöpfen, Ihre Fähigkeiten zu stärken und Vertrauen in sich selbst zurückzugewinnen – damit Sie Ihren Lebensweg selbstbestimmt gestalten können.</p>
+        <div class="feature-note"><i>✓</i><span>Mit Verständnis, Zeit und einer fachkompetenten Bezugsperson an Ihrer Seite.</span></div>
+      </div>
+      <div class="feature-visual reveal">
+        <img src="images/imageee.png" alt="Ruhige Wellness- und Achtsamkeitsszene" loading="lazy">
+        <div class="visual-caption"><strong>Raum für Wohlbefinden und neue Perspektiven</strong><span>Bild: Unsplash</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION 2: doctor/patient image left, text right -->
+  <section class="consultation" id="persoenliche-begleitung">
+    <div class="container consultation-grid">
+      <div class="consultation-visual reveal">
+        <img src="https://images.unsplash.com/photo-1758691462863-9e1b8a863140?auto=format&fit=crop&w=1500&q=85" alt="Ärztin im persönlichen Gespräch mit einem Patienten" loading="lazy">
+      </div>
+      <div class="consultation-copy reveal">
+        <div class="eyebrow">Persönlich an Ihrer Seite</div>
+        <h2>Begleitung, die Ihre Lebenswelt versteht.</h2>
+        <p>Hand in Hand mit einer fachkompetenten Bezugsperson an Ihrer Seite begleiten wir Sie zu Ihren persönlichen Zielen. Ihre Bedürfnisse und Ihr eigener Weg stehen dabei im Mittelpunkt.</p>
+        <p>Ambulante psychiatrische Pflege (APP), auch psychiatrische häusliche Krankenpflege (pHKP) genannt, ist eine Kassenleistung und kann von Psychiatern und PsychotherapeutInnen verordnet werden.</p>
+        <ul class="consultation-points">
+          <li>Unterstützung in Ihrem persönlichen Lebensumfeld</li>
+          <li>Stärkung von Selbständigkeit und Eigenverantwortung</li>
+          <li>Abstimmung weiterer Hilfen und Behandlungstermine</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="goals" id="ziele">
+    <div class="container split-heading">
+      <div class="goals-title reveal">
+        <div class="eyebrow">Unsere Ziele</div>
+        <h2>Gemeinsam für<br>Ihre Ziele.</h2>
+        <p>Hand in Hand mit einer fachkompetenten Bezugsperson an Ihrer Seite begleiten wir Sie zu den Zielen wie:</p>
+      </div>
+      <div class="goal-list reveal">
+        <div class="goal-row"><span class="goal-no">01</span><div class="goal-text">Sicherung Ihrer Lebensqualität und Schaffung eines günstigen Behandlungsumfeldes</div></div>
+        <div class="goal-row"><span class="goal-no">02</span><div class="goal-text">Förderung Ihrer Selbständigkeit und Eigenverantwortlichkeit im Alltag</div></div>
+        <div class="goal-row"><span class="goal-no">03</span><div class="goal-text">Souveränität und Autonomie im Umgang mit krankheitsbedingten Schwierigkeiten</div></div>
+        <div class="goal-row"><span class="goal-no">04</span><div class="goal-text">Vermeidung von Klinikaufenthalten</div></div>
+        <div class="goal-row"><span class="goal-no">05</span><div class="goal-text">Akzeptanz und Entstigmatisierung psychischer Erkrankungen in Ihrem Lebensumfeld durch Einbeziehung und Beratung von Angehörigen.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="leistungen">
+    <div class="container">
+      <div class="services-head reveal">
+        <div class="eyebrow">Unsere Leistungen</div>
+        <h2>Wir bieten Ihnen auch<br>selbstverständlich an:</h2>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-row"><span class="service-no">01</span><p>Unterstützung in akuten Krisensituationen (inklusive Krisenrufbereitschaft)</p></div>
+        <div class="service-row"><span class="service-no">02</span><p>Training in Früherkennung, Umgang mit und Vorbeugung psychischer Krisen</p></div>
+        <div class="service-row"><span class="service-no">03</span><p>Unterstützung beim Aufbau einer sinnstiftenden Tagesstruktur</p></div>
+        <div class="service-row"><span class="service-no">04</span><p>Unterstützung im Umgang mit Medikamenten</p></div>
+        <div class="service-row"><span class="service-no">05</span><p>Begleitung zu Behandlungs- und Behördenterminen</p></div>
+        <div class="service-row"><span class="service-no">06</span><p>Koordination weiterer Hilfen</p></div>
+      </div>
+      <div class="info-band reveal">
+        <div class="info-label">Gut zu wissen</div>
+        <p><strong>Ambulante psychiatrische Pflege (APP)</strong>, auch psychiatrische häusliche Krankenpflege (pHKP) genannt, ist eine Kassenleistung und kann von Psychiatern und PsychotherapeutInnen verordnet werden.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="team" id="team">
+    <div class="container">
+      <div class="team-heading reveal">
+        <div>
+          <div class="eyebrow">Unser Team</div>
+          <h2>Ihre Ansprechpartner.</h2>
+        </div>
+        <p class="team-intro">Menschen, die zuhören, verstehen und Sie auf Ihrem persönlichen Weg begleiten.</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <div class="team-photo"><img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/Maxim-Janiszewski-%E2%80%93-Fachbereichsleitung-Psychiatrie.jpeg" alt="Maxim Janiszewski – Fachbereichsleitung Psychiatrie" loading="lazy"></div>
+          <div class="team-body">
+            <h3>Maxim Janiszewski</h3>
+            <div class="team-role">Fachbereichsleitung Psychiatrie</div>
+            <a class="team-contact" href="tel:+4915115343724"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg>01511 5343724</a>
+            <p class="team-quote">„Unsere Aufgabe ist nicht, Menschen zur Einsicht in unsere Vorstellungen zu bewegen, sondern Einsicht in ihre Lebenswelt zu gewinnen.“</p>
+          </div>
+        </article>
+        <article class="team-card reveal">
+          <div class="team-photo"><img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/Yasamin-Mehrabi-%E2%80%93-Leitung-Pflegemanagement.jpeg" alt="Yasamin Mehrabi – Leitung Pflegemanagement" loading="lazy"></div>
+          <div class="team-body">
+            <h3>Yasamin Mehrabi</h3>
+            <div class="team-role">Leitung Pflegemanagement</div>
+            <a class="team-contact" href="tel:+4915115328004"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg>01511 5328004</a>
+            <p class="team-quote">„Veränderung beginnt dort, wo Menschen sich angenommen fühlen. Ihr Weg verdient Verständnis. Ihr Tempo verdient Respekt.“</p>
+          </div>
+        </article>
+        <article class="team-card reveal">
+          <div class="team-photo"><img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/Dana-Leona-Sonkin-%E2%80%93-Diplom-Psychologin.jpeg" alt="Dana Leona Sonkin – Diplom-Psychologin" loading="lazy"></div>
+          <div class="team-body">
+            <h3>Dana Leona Sonkin</h3>
+            <div class="team-role">Diplom-Psychologin</div>
+            <a class="team-contact" href="mailto:danaleonasonkin.aura@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>danaleonasonkin.aura@gmail.com</a>
+            <p class="team-quote">„Ich möchte verstehen, was Sie bewegt und was Ihnen Halt gibt. Sie bringen Ihre Erfahrungen mit, ich meine Perspektive. Gemeinsam finden wir Schritte, die zu Ihnen passen.“</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="kontakt">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <div class="eyebrow">Kontakt</div>
+          <h2>Wir beraten Sie gerne.</h2>
+          <p>Ambulante psychiatrische Pflege – für mehr Würde und Stabilität in Ihrem Leben.</p>
+          <div class="contact-tags"><span>Einfühlsam</span><span>Kompetent</span><span>Ganzheitlich</span></div>
+          <div class="contact-buttons">
+            <a class="btn btn-green" href="tel:+4915115343724">Jetzt anrufen <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="mailto:app@aura-pflegedienst.com">E-Mail schreiben</a>
+          </div>
+        </div>
+        <div class="contact-details">
+          <div class="eyebrow">AURA Pflegedienst · Hannover</div>
+          <h3>So erreichen Sie uns</h3>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg><a href="tel:+4915115343724">01511 5343724</a></div>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg><a href="tel:+4915115328004">01511 5328004</a></div>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Sokelantstraße 5, 30165 Hannover</span></div>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:app@aura-pflegedienst.com">app@aura-pflegedienst.com</a></div>
+          <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><a href="https://aura-pflegedienst.com" target="_blank" rel="noopener">www.aura-pflegedienst.com</a></div>
+        </div>
+      </div>
+      <div class="crisis reveal">
+        <div class="crisis-label">In einer akuten Krise?</div>
+        <p>Bitte warten Sie nicht auf einen Termin. Wählen Sie im Notfall sofort den Notruf <strong>112</strong> oder wenden Sie sich an die TelefonSeelsorge – kostenfrei und rund um die Uhr unter <strong>0800 111 0 111</strong> oder <strong>0800 111 0 222</strong>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  const items=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    items.forEach(el=>el.classList.add('is-visible'));
+    return;
+  }
+  const observer=new IntersectionObserver((entries,obs)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target);}
+    });
+  },{threshold:.1,rootMargin:'0px 0px -25px 0px'});
+  items.forEach(el=>observer.observe(el));
+})();
+</script>
+</body>
+</html>

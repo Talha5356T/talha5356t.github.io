@@ -1,0 +1,197 @@
+<!-- AURA Pflegedienst | Design 03 | Elementor HTML widget -->
+<style>
+.aura-v3{--v3-green:#79ad45;--v3-green-deep:#54852d;--v3-pale:#edf6e6;--v3-pale2:#f7fbf3;--v3-ink:#171d17;--v3-muted:#596258;--v3-line:#dce8d4;--v3-white:#fff;--v3-shadow:0 22px 60px rgba(35,55,28,.11);font-family:inherit;color:var(--v3-ink);font-size:16px;line-height:1.72;overflow:hidden;background:#fff}
+.aura-v3 *{box-sizing:border-box}
+.aura-v3 img{display:block;width:100%;height:100%;object-fit:cover}
+.aura-v3 a{text-decoration:none!important}
+.aura-v3 .v3-wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+.aura-v3 .v3-section{padding:100px 0}
+.aura-v3 h1,.aura-v3 h2,.aura-v3 h3,.aura-v3 h4{color:var(--v3-ink);font-family:inherit;line-height:1.12;letter-spacing:-.035em;margin:0 0 18px;font-weight:750}
+.aura-v3 h1{font-size:clamp(42px,6vw,76px);max-width:720px}
+.aura-v3 h2{font-size:clamp(32px,4.2vw,52px)}
+.aura-v3 h3{font-size:21px;letter-spacing:-.02em}
+.aura-v3 p{margin:0 0 17px;color:var(--v3-muted)}
+.aura-v3 .v3-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--v3-green-deep);margin-bottom:19px}
+.aura-v3 .v3-kicker:before{content:"";width:26px;height:2px;background:currentColor}
+.aura-v3 .v3-btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:15px 23px;border-radius:4px;background:var(--v3-green);color:#fff!important;font-size:14px;font-weight:800;letter-spacing:.025em;transition:.2s ease}
+.aura-v3 .v3-btn:hover{background:var(--v3-green-deep);transform:translateY(-2px)}
+.aura-v3 .v3-btn-dark{background:var(--v3-ink);color:#fff!important}
+.aura-v3 .v3-btn-dark:hover{background:var(--v3-green-deep)}
+.aura-v3 .v3-btn svg{width:17px;height:17px;flex:none}
+/* HERO: editorial split + sculpted photo */
+.aura-v3 .v3-hero{position:relative;padding:68px 0 92px;background-image:linear-gradient(253deg,#eaf5e2 52%,#fff 109%)}
+.aura-v3 .v3-hero:after{content:"";position:absolute;right:-100px;bottom:-210px;width:440px;height:440px;border:1px solid rgba(84,133,45,.18);border-radius:50%;pointer-events:none}
+.aura-v3 .v3-hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.aura-v3 .v3-hero-copy{padding:22px 0}
+.aura-v3 .v3-hero-copy .v3-sub{font-size:19px;max-width:520px;margin:24px 0 0;color:#465044}
+.aura-v3 .v3-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.aura-v3 .v3-hero-photo{height:570px;position:relative;padding:0 24px 24px 0}
+.aura-v3 .v3-hero-photo:before{content:"";position:absolute;inset:28px 0 0 28px;border:1px solid rgba(84,133,45,.45);border-radius:48% 48% 8px 8px;transform:rotate(3deg)}
+.aura-v3 .v3-hero-photo img{position:relative;border-radius:48% 48% 8px 8px;box-shadow:var(--v3-shadow);object-position:center}
+.aura-v3 .v3-float-note{position:absolute;left:-38px;bottom:56px;background:#fff;padding:20px 24px;box-shadow:var(--v3-shadow);max-width:230px;border-left:4px solid var(--v3-green)}
+.aura-v3 .v3-float-note strong{display:block;font-size:15px;margin-bottom:5px}
+.aura-v3 .v3-float-note span{font-size:13px;color:var(--v3-muted)}
+.aura-v3 .v3-values{position:relative;z-index:2;margin-top:-1px;background:var(--v3-ink);color:#fff}
+.aura-v3 .v3-values-inner{display:grid;grid-template-columns:repeat(3,1fr)}
+.aura-v3 .v3-value{padding:23px 28px;display:flex;align-items:center;gap:14px;border-right:1px solid rgba(255,255,255,.16)}
+.aura-v3 .v3-value:last-child{border:0}
+.aura-v3 .v3-value i{width:9px;height:9px;background:#a8d47d;border-radius:50%;flex:none}
+.aura-v3 .v3-value span{font-weight:750;font-size:14px;letter-spacing:.04em}
+/* INTRO: split narrative */
+.aura-v3 .v3-intro{padding:110px 0 92px}
+.aura-v3 .v3-intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:start}
+.aura-v3 .v3-intro-side{position:sticky;top:35px}
+.aura-v3 .v3-intro-side h2{font-size:clamp(38px,4.6vw,58px)}
+.aura-v3 .v3-intro-body{padding-top:10px;max-width:680px}
+.aura-v3 .v3-intro-body p{font-size:17px}
+.aura-v3 .v3-quote{margin:30px 0;padding:26px 0 26px 28px;border-left:3px solid var(--v3-green);font-size:clamp(23px,3vw,32px);line-height:1.32;font-weight:700;letter-spacing:-.025em;color:var(--v3-ink)}
+.aura-v3 .v3-sign{font-weight:800;color:var(--v3-green-deep)!important;margin-top:20px}
+/* GOALS: timeline */
+.aura-v3 .v3-goals{background:var(--v3-pale2)}
+.aura-v3 .v3-heading-row{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:54px}
+.aura-v3 .v3-heading-row h2{max-width:520px;margin-bottom:0}
+.aura-v3 .v3-heading-row p{max-width:400px;margin:0}
+.aura-v3 .v3-timeline{max-width:930px;margin-left:auto;border-top:1px solid var(--v3-line)}
+.aura-v3 .v3-goal{display:grid;grid-template-columns:86px 1fr;gap:28px;padding:28px 4px;border-bottom:1px solid var(--v3-line);align-items:start}
+.aura-v3 .v3-goal-no{font-size:13px;font-weight:900;color:var(--v3-green-deep);letter-spacing:.1em;padding-top:4px}
+.aura-v3 .v3-goal p{margin:0;font-size:18px;color:#333d31;font-weight:600;max-width:760px}
+/* SERVICES: clear rows */
+.aura-v3 .v3-services{background:var(--v3-ink);color:#fff}
+.aura-v3 .v3-services h2{color:#fff;max-width:670px}
+.aura-v3 .v3-services .v3-kicker{color:#b4d891}
+.aura-v3 .v3-service-intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
+.aura-v3 .v3-service-intro p{color:#c7cec3;max-width:330px;margin:0}
+.aura-v3 .v3-service-list{border-top:1px solid rgba(255,255,255,.22)}
+.aura-v3 .v3-service{display:grid;grid-template-columns:90px 1fr 40px;gap:25px;align-items:center;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.aura-v3 .v3-service b{font-size:14px;color:#a8d47d;letter-spacing:.08em}
+.aura-v3 .v3-service p{color:#fff;font-size:18px;font-weight:600;margin:0}
+.aura-v3 .v3-service span{font-size:22px;color:#a8d47d;text-align:right}
+/* INFO */
+.aura-v3 .v3-insurance{padding:38px 0;background-image:linear-gradient(253deg,#eaf5e2 52%,#fff 109%)}
+.aura-v3 .v3-insurance-inner{display:flex;align-items:center;gap:25px;max-width:930px;margin:auto}
+.aura-v3 .v3-insurance-mark{width:56px;height:56px;border-radius:50%;background:var(--v3-green);color:#fff;display:grid;place-items:center;flex:none;font-size:25px;font-weight:800}
+.aura-v3 .v3-insurance p{margin:0;color:#303a2d;font-size:16px}
+/* TEAM: clean portrait rail */
+.aura-v3 .v3-team{padding:110px 0}
+.aura-v3 .v3-team-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}
+.aura-v3 .v3-team-head h2{margin:0}
+.aura-v3 .v3-team-head p{max-width:350px;margin:0}
+.aura-v3 .v3-team-list{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.aura-v3 .v3-person{min-width:0}
+.aura-v3 .v3-person-photo{height:330px;overflow:hidden;background:var(--v3-pale);margin-bottom:22px;position:relative}
+.aura-v3 .v3-person-photo img{transition:transform .5s ease;object-position:center top}
+.aura-v3 .v3-person:hover .v3-person-photo img{transform:scale(1.04)}
+.aura-v3 .v3-person h3{font-size:23px;margin-bottom:5px}
+.aura-v3 .v3-role{font-size:13px;color:var(--v3-green-deep);font-weight:800;letter-spacing:.04em;margin-bottom:12px}
+.aura-v3 .v3-person-contact{display:inline-flex;gap:8px;align-items:center;color:var(--v3-ink)!important;font-size:14px;font-weight:750;overflow-wrap:anywhere;margin-bottom:16px}
+.aura-v3 .v3-person-contact svg{width:15px;height:15px;flex:none;color:var(--v3-green-deep)}
+.aura-v3 .v3-person blockquote{margin:0;padding:16px 17px;background:var(--v3-pale2);border-left:2px solid var(--v3-green);font-size:14px;line-height:1.6;color:#4c5749;font-style:italic}
+/* CONTACT */
+.aura-v3 .v3-contact{padding:0 0 92px}
+.aura-v3 .v3-contact-shell{display:grid;grid-template-columns:.95fr 1.05fr;background-image:linear-gradient(253deg,#eaf5e2 52%,#fff 109%);min-height:390px}
+.aura-v3 .v3-contact-copy{padding:58px 55px}
+.aura-v3 .v3-contact-copy h2{font-size:clamp(34px,4vw,48px)}
+.aura-v3 .v3-contact-copy p{max-width:420px}
+.aura-v3 .v3-contact-tags{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}
+.aura-v3 .v3-contact-tags span{border:1px solid #c9ddbd;padding:6px 12px;border-radius:30px;font-size:12px;font-weight:800;color:var(--v3-green-deep)}
+.aura-v3 .v3-contact-panel{margin:20px;background:var(--v3-ink);padding:42px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.aura-v3 .v3-contact-panel h3{color:#fff;font-size:23px;margin-bottom:14px}
+.aura-v3 .v3-contact-line{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16);color:#fff;font-size:15px}
+.aura-v3 .v3-contact-line:last-child{border:0}
+.aura-v3 .v3-contact-line svg{width:18px;height:18px;flex:none;color:#a8d47d;margin-top:3px}
+.aura-v3 .v3-contact-line a{color:#fff!important;overflow-wrap:anywhere}
+.aura-v3 .v3-crisis{display:flex;gap:18px;align-items:flex-start;margin-top:24px;padding:22px 25px;border:1px solid #d4e5c9;background:#f8fcf5}
+.aura-v3 .v3-crisis strong{display:block;color:var(--v3-ink);margin-bottom:5px}
+.aura-v3 .v3-crisis p{margin:0;font-size:14px}
+@media(max-width:900px){.aura-v3 .v3-hero-grid{gap:40px}.aura-v3 .v3-hero-photo{height:480px}.aura-v3 .v3-intro-grid{gap:45px}.aura-v3 .v3-team-list{gap:18px}.aura-v3 .v3-person-photo{height:270px}.aura-v3 .v3-contact-copy{padding:42px 32px}.aura-v3 .v3-contact-panel{padding:30px}}
+@media(max-width:680px){.aura-v3 .v3-wrap{width:min(100% - 34px,560px)}.aura-v3 .v3-section{padding:70px 0}.aura-v3 .v3-hero{padding:48px 0 65px}.aura-v3 .v3-hero-grid{grid-template-columns:1fr;gap:35px}.aura-v3 h1{font-size:clamp(40px,12vw,60px)}.aura-v3 .v3-hero-copy .v3-sub{font-size:17px}.aura-v3 .v3-hero-photo{height:390px;margin:0 12px 0 30px;padding:0 15px 15px 0}.aura-v3 .v3-float-note{left:-24px;bottom:30px;padding:15px 17px;max-width:200px}.aura-v3 .v3-values-inner{grid-template-columns:1fr}.aura-v3 .v3-value{padding:15px 22px;border-right:0;border-bottom:1px solid rgba(255,255,255,.16)}.aura-v3 .v3-value:last-child{border-bottom:0}.aura-v3 .v3-intro{padding:75px 0}.aura-v3 .v3-intro-grid{grid-template-columns:1fr;gap:10px}.aura-v3 .v3-intro-side{position:static}.aura-v3 .v3-heading-row,.aura-v3 .v3-service-intro,.aura-v3 .v3-team-head{display:block}.aura-v3 .v3-heading-row p,.aura-v3 .v3-service-intro p,.aura-v3 .v3-team-head p{margin-top:18px}.aura-v3 .v3-goal{grid-template-columns:48px 1fr;gap:14px;padding:23px 0}.aura-v3 .v3-goal p,.aura-v3 .v3-service p{font-size:16px}.aura-v3 .v3-service{grid-template-columns:42px 1fr 20px;gap:12px;padding:20px 0}.aura-v3 .v3-insurance-inner{align-items:flex-start}.aura-v3 .v3-team-list{grid-template-columns:1fr;gap:38px}.aura-v3 .v3-person-photo{height:390px}.aura-v3 .v3-contact{padding-bottom:65px}.aura-v3 .v3-contact-shell{grid-template-columns:1fr}.aura-v3 .v3-contact-copy{padding:38px 25px}.aura-v3 .v3-contact-panel{margin:0 12px 12px;padding:28px 24px}.aura-v3 .v3-crisis{padding:18px;display:block}.aura-v3 .v3-crisis p{margin-top:7px}}
+</style>
+<div class="aura-v3">
+  <section class="v3-hero">
+    <div class="v3-wrap v3-hero-grid">
+      <div class="v3-hero-copy">
+        <span class="v3-kicker">AURA Pflegedienst · Hannover</span>
+        <h1>Für mehr Würde und Stabilität in Ihrem Leben.</h1>
+        <p class="v3-sub">Ambulante psychiatrische Pflege – einfühlsam, kompetent und ganzheitlich an Ihrer Seite.</p>
+        <div class="v3-hero-actions">
+          <a class="v3-btn" href="tel:+4915115343724"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>01511 5343724</a>
+          <a class="v3-btn v3-btn-dark" href="mailto:app@aura-pflegedienst.com">Wir beraten Sie gerne <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="v3-hero-photo">
+        <img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/psychotherapie-begleitung.jpg" alt="Einfühlsame psychotherapeutische Begleitung" loading="lazy">
+        <div class="v3-float-note"><strong>Wir sind für Sie da.</strong><span>Mit Erfahrung, Zeit und Verständnis.</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="v3-values"><div class="v3-wrap v3-values-inner"><div class="v3-value"><i></i><span>Einfühlsam</span></div><div class="v3-value"><i></i><span>Kompetent</span></div><div class="v3-value"><i></i><span>Ganzheitlich</span></div></div></div>
+
+  <section class="v3-intro">
+    <div class="v3-wrap v3-intro-grid">
+      <div class="v3-intro-side"><span class="v3-kicker">Wir sind für Sie da</span><h2>Innere Stärke und Zuversicht.</h2></div>
+      <div class="v3-intro-body">
+        <p>Die Menschenwürde beginnt mit der Akzeptanz und Anerkennung. Das bedeutet, mit den eigenen Bedürfnissen ernst genommen zu werden und sie gleichberechtigt und selbstbestimmt erfüllen zu können.</p>
+        <p>Für Menschen mit psychischen Erkrankungen ist das oft keine Selbstverständlichkeit. Gerade in Krisenzeiten, wenn Halt und Orientierung fehlen und die Zuversicht schwindet, kann das Gefühl entstehen, unverstanden und ausgeschlossen zu sein. Und das tut weh.</p>
+        <div class="v3-quote">In solchen schweren Zeiten sind wir für Sie da.</div>
+        <p>Aus der Erfahrung wissen wir, dass gemeinsam und mit etwas Zeit die Krisen überwunden werden können.</p>
+        <p>Wir unterstützen Sie dabei, neue Kraft zu schöpfen, Ihre Fähigkeiten zu stärken und Vertrauen in sich selbst zurückzugewinnen – damit Sie Ihren Lebensweg selbstbestimmt gestalten können.</p>
+        <p class="v3-sign">Wir sind für Sie da.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="v3-section v3-goals">
+    <div class="v3-wrap">
+      <div class="v3-heading-row"><div><span class="v3-kicker">Unsere Ziele</span><h2>Gemeinsam für Ihre Ziele.</h2></div><p>Hand in Hand mit einer fachkompetenten Bezugsperson an Ihrer Seite begleiten wir Sie zu den Zielen wie:</p></div>
+      <div class="v3-timeline">
+        <div class="v3-goal"><span class="v3-goal-no">01 /</span><p>Sicherung Ihrer Lebensqualität und Schaffung eines günstigen Behandlungsumfeldes</p></div>
+        <div class="v3-goal"><span class="v3-goal-no">02 /</span><p>Förderung Ihrer Selbständigkeit und Eigenverantwortlichkeit im Alltag</p></div>
+        <div class="v3-goal"><span class="v3-goal-no">03 /</span><p>Souveränität und Autonomie im Umgang mit krankheitsbedingten Schwierigkeiten</p></div>
+        <div class="v3-goal"><span class="v3-goal-no">04 /</span><p>Vermeidung von Klinikaufenthalten</p></div>
+        <div class="v3-goal"><span class="v3-goal-no">05 /</span><p>Akzeptanz und Entstigmatisierung psychischer Erkrankungen in Ihrem Lebensumfeld durch Einbeziehung und Beratung von Angehörigen.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="v3-section v3-services">
+    <div class="v3-wrap">
+      <div class="v3-service-intro"><div><span class="v3-kicker">Unsere Leistungen</span><h2>Unterstützung, die sich an Ihrem Alltag orientiert.</h2></div><p>Wir bieten Ihnen auch selbstverständlich an:</p></div>
+      <div class="v3-service-list">
+        <div class="v3-service"><b>01</b><p>Unterstützung in akuten Krisensituationen (inklusive Krisenrufbereitschaft)</p><span>↗</span></div>
+        <div class="v3-service"><b>02</b><p>Training in Früherkennung, Umgang mit und Vorbeugung psychischer Krisen</p><span>↗</span></div>
+        <div class="v3-service"><b>03</b><p>Unterstützung beim Aufbau einer sinnstiftenden Tagesstruktur</p><span>↗</span></div>
+        <div class="v3-service"><b>04</b><p>Unterstützung im Umgang mit Medikamenten</p><span>↗</span></div>
+        <div class="v3-service"><b>05</b><p>Begleitung zu Behandlungs- und Behördenterminen</p><span>↗</span></div>
+        <div class="v3-service"><b>06</b><p>Koordination weiterer Hilfen</p><span>↗</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="v3-insurance"><div class="v3-wrap v3-insurance-inner"><div class="v3-insurance-mark">i</div><p><strong>Ambulante psychiatrische Pflege (APP)</strong>, auch psychiatrische häusliche Krankenpflege (pHKP) genannt, ist eine Kassenleistung und kann von Psychiatern und PsychotherapeutInnen verordnet werden.</p></div></section>
+
+  <section class="v3-team">
+    <div class="v3-wrap">
+      <div class="v3-team-head"><div><span class="v3-kicker">Unser Team</span><h2>Ihre Ansprechpartner.</h2></div><p>Menschen, die zuhören, verstehen und Sie auf Ihrem persönlichen Weg begleiten.</p></div>
+      <div class="v3-team-list">
+        <article class="v3-person"><div class="v3-person-photo"><img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/Maxim-Janiszewski-%E2%80%93-Fachbereichsleitung-Psychiatrie.jpeg" alt="Maxim Janiszewski – Fachbereichsleitung Psychiatrie" loading="lazy"></div><h3>Maxim Janiszewski</h3><div class="v3-role">Fachbereichsleitung Psychiatrie</div><a class="v3-person-contact" href="tel:+4915115343724">01511 5343724</a><blockquote>„Unsere Aufgabe ist nicht, Menschen zur Einsicht in unsere Vorstellungen zu bewegen, sondern Einsicht in ihre Lebenswelt zu gewinnen.“</blockquote></article>
+        <article class="v3-person"><div class="v3-person-photo"><img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/Yasamin-Mehrabi-%E2%80%93-Leitung-Pflegemanagement.jpeg" alt="Yasamin Mehrabi – Leitung Pflegemanagement" loading="lazy"></div><h3>Yasamin Mehrabi</h3><div class="v3-role">Leitung Pflegemanagement</div><a class="v3-person-contact" href="tel:+4915115328004">01511 5328004</a><blockquote>„Veränderung beginnt dort, wo Menschen sich angenommen fühlen. Ihr Weg verdient Verständnis. Ihr Tempo verdient Respekt.“</blockquote></article>
+        <article class="v3-person"><div class="v3-person-photo"><img src="https://aura-pflegedienst.com/wp-content/uploads/2026/11/Dana-Leona-Sonkin-%E2%80%93-Diplom-Psychologin.jpeg" alt="Dana Leona Sonkin – Diplom-Psychologin" loading="lazy"></div><h3>Dana Leona Sonkin</h3><div class="v3-role">Diplom-Psychologin</div><a class="v3-person-contact" href="mailto:danaleonasonkin.aura@gmail.com">danaleonasonkin.aura@gmail.com</a><blockquote>„Ich möchte verstehen, was Sie bewegt und was Ihnen Halt gibt. Sie bringen Ihre Erfahrungen mit, ich meine Perspektive. Gemeinsam finden wir Schritte, die zu Ihnen passen.“</blockquote></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="v3-contact"><div class="v3-wrap">
+    <div class="v3-contact-shell">
+      <div class="v3-contact-copy"><span class="v3-kicker">Kontakt</span><h2>Wir beraten Sie gerne.</h2><p>Ambulante psychiatrische Pflege – für mehr Würde und Stabilität in Ihrem Leben.</p><div class="v3-contact-tags"><span>Einfühlsam</span><span>Kompetent</span><span>Ganzheitlich</span></div><a class="v3-btn" href="tel:+4915115343724">Jetzt anrufen <span aria-hidden="true">↗</span></a></div>
+      <div class="v3-contact-panel"><h3>So erreichen Sie uns</h3>
+        <div class="v3-contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 013 5.2 2 2 0 015 3h3a2 2 0 012 1.7l.4 2.8a2 2 0 01-.6 1.7L8 11a16 16 0 005 5l1.8-1.8a2 2 0 011.7-.6l2.8.4a2 2 0 011.7 1.9z"/></svg><a href="tel:+4915115343724">01511 5343724</a></div>
+        <div class="v3-contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 013 5.2 2 2 0 015 3h3a2 2 0 012 1.7l.4 2.8a2 2 0 01-.6 1.7L8 11a16 16 0 005 5l1.8-1.8a2 2 0 011.7-.6l2.8.4a2 2 0 011.7 1.9z"/></svg><a href="tel:+4915115328004">01511 5328004</a></div>
+        <div class="v3-contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Sokelantstraße 5, 30165 Hannover</span></div>
+        <div class="v3-contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:app@aura-pflegedienst.com">app@aura-pflegedienst.com</a></div>
+        <div class="v3-contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg><a href="https://aura-pflegedienst.com">www.aura-pflegedienst.com</a></div>
+      </div>
+    </div>
+    <div class="v3-crisis"><strong>In einer akuten Krise?</strong><p>Bitte warten Sie nicht auf einen Termin. Wählen Sie im Notfall sofort den Notruf 112 oder wenden Sie sich an die TelefonSeelsorge – kostenfrei und rund um die Uhr unter 0800 111 0 111 oder 0800 111 0 222.</p></div>
+  </div></section>
+</div>
+<!-- / AURA Design 03 -->

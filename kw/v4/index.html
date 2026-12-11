@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KW Home Design – Mit Hand ans Werk! | Renovierung & Innenausbau</title>
+<meta name="description" content="Malerarbeiten, Spachtelarbeiten, Trockenbau, Türeneinbau, Bodenbeläge, Fliesenarbeiten, Spanndecken und Fenstermontage – acht Gewerke aus einer Hand. KW Home Design in Empfingen, Lehrensteinsfeld und München.">
+<link rel="icon" href="https://kw-homedesign.de/files/kwhomedesign/icons/small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#DA1522;--black:#0A0A0A;--coal:#141414;--coal2:#1c1c1c;--lime:#F4F1EC;--sand:#D9D2C8;--white:#fff;
+  --muted:#6b665f;--mutedd:rgba(255,255,255,.58);--line:rgba(10,10,10,.1);--lined:rgba(255,255,255,.1);
+  --head:'Outfit',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif;--it:'Playfair Display',Georgia,serif;
+  --ease:cubic-bezier(.22,1,.36,1);--max:1360px;--r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--lime);color:var(--black);font-size:17px;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3,h4{font-family:var(--head);font-weight:300;line-height:1.04;letter-spacing:-.025em}
+h2{font-size:clamp(40px,5.4vw,78px)}
+.it{font-family:var(--it);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.red{color:var(--red)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.tag i{width:8px;height:8px;background:var(--red);border-radius:50%;box-shadow:0 0 0 4px rgba(218,21,34,.18)}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:14px;height:58px;padding:0 10px 0 28px;border-radius:100px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;transition:all .45s var(--ease)}
+.btn .c{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;transition:transform .45s var(--ease)}
+.btn:hover .c{transform:rotate(45deg)}
+.btn-red{background:var(--red);color:#fff}.btn-red .c{background:#fff;color:var(--red)}
+.btn-red:hover{background:#c0111d;box-shadow:0 18px 40px -16px rgba(218,21,34,.8)}
+.btn-light{background:#fff;color:var(--black)}.btn-light .c{background:var(--black);color:#fff}
+.btn-out{border:1px solid rgba(255,255,255,.35);color:#fff;padding-right:28px}
+.btn-out:hover{background:#fff;color:var(--black)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+.chars .ch{display:inline-block;opacity:0;transform:translateY(.5em) rotate(6deg);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.chars.in .ch{opacity:1;transform:none}
+
+/* ===== Floating pill nav ===== */
+.nav{position:fixed;top:20px;left:50%;transform:translateX(-50%);width:min(1240px,calc(100% - 32px));z-index:100;background:rgba(244,241,236,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:100px;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 26px;box-shadow:0 20px 50px -25px rgba(0,0,0,.45);transition:transform .5s var(--ease),top .5s var(--ease)}
+.nav.hide{transform:translate(-50%,-140%)}
+.nav .logo img{height:46px}
+.nav ul{display:flex;list-style:none;gap:6px;background:rgba(10,10,10,.05);padding:6px;border-radius:100px;position:relative}
+.nav ul a{display:block;padding:10px 18px;border-radius:100px;font-size:14px;font-weight:500;position:relative;z-index:1;transition:color .3s}
+.nav ul a.on{color:#fff}
+.nav .pill{position:absolute;top:6px;height:calc(100% - 12px);background:var(--black);border-radius:100px;transition:all .5s var(--ease);z-index:0}
+.nav-r{display:flex;gap:10px;align-items:center}
+.nav-tel{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;padding:0 14px}
+.nav-tel span{width:38px;height:38px;border-radius:50%;background:rgba(218,21,34,.1);color:var(--red);display:grid;place-items:center}
+.nav .btn{height:50px}
+.nav .btn .c{width:34px;height:34px}
+.burger{display:none;width:48px;height:48px;border-radius:50%;background:var(--black);color:#fff;place-items:center}
+.mob{position:fixed;inset:0;background:var(--black);z-index:99;display:flex;flex-direction:column;justify-content:center;padding:40px;gap:16px;opacity:0;pointer-events:none;transition:opacity .4s}
+.mob.open{opacity:1;pointer-events:auto}
+.mob a{color:#fff;font-family:var(--head);font-size:40px;font-weight:300}
+
+/* ===== HERO slider ===== */
+.hero{position:relative;height:100vh;min-height:720px;background:var(--black);color:#fff;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s var(--ease)}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 7s linear}
+.slide.on img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.85) 0%,rgba(10,10,10,.45) 55%,rgba(10,10,10,.15)),linear-gradient(0deg,rgba(10,10,10,.8),transparent 45%);z-index:1}
+.hero-in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:70px}
+.hero h1{font-size:clamp(54px,8.4vw,136px);max-width:1100px;margin:22px 0 30px}
+.hero h1 .it{color:var(--red)}
+.hero-row{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero-row p{max-width:520px;color:rgba(255,255,255,.78);font-size:18px}
+.hero-ctrl{display:flex;align-items:center;gap:22px}
+.hero-count{font-family:var(--head);font-size:15px;letter-spacing:.1em}
+.hero-count b{font-size:42px;font-weight:300}
+.hero-bars{display:flex;gap:8px}
+.hero-bars button{width:46px;height:3px;background:rgba(255,255,255,.25);position:relative;overflow:hidden;border-radius:3px}
+.hero-bars button span{position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:left}
+.hero-bars button.on span{animation:bar 6s linear forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+.hero-caption{position:absolute;right:32px;top:50%;z-index:2;writing-mode:vertical-rl;transform:rotate(180deg) translateY(50%);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.roof{position:absolute;z-index:2;right:12%;top:22%;width:220px;height:110px}
+.roof path{stroke:var(--red);stroke-width:3;fill:none;stroke-dasharray:500;stroke-dashoffset:500;animation:draw 2.2s .6s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* ===== Ticker (vertical words) ===== */
+.ticker{background:var(--red);color:#fff;overflow:hidden}
+.ticker .wrap{display:flex;align-items:center;gap:30px;height:84px}
+.ticker strong{font-family:var(--head);font-weight:500;font-size:22px;white-space:nowrap}
+.tick-win{height:34px;overflow:hidden;flex:1}
+.tick-list{animation:vt 12s var(--ease) infinite}
+.tick-list div{height:34px;font-family:var(--head);font-size:24px;font-weight:300;white-space:nowrap}
+@keyframes vt{0%,14%{transform:translateY(0)}20%,34%{transform:translateY(-34px)}40%,54%{transform:translateY(-68px)}60%,74%{transform:translateY(-102px)}80%,94%{transform:translateY(-136px)}100%{transform:translateY(-170px)}}
+.ticker a{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid #fff;white-space:nowrap}
+
+/* ===== Bento ===== */
+.bento-sec{padding:130px 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
+.sh p{max-width:520px;justify-self:end}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:18px}
+.b{border-radius:var(--r);background:#fff;padding:30px;position:relative;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.b:hover{transform:translateY(-6px);box-shadow:0 30px 60px -35px rgba(0,0,0,.35)}
+.b-img{grid-column:span 5;grid-row:span 4;padding:0;color:#fff}
+.b-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.b-img:hover img{transform:scale(1.06)}
+.b-img .ov{position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(10,10,10,.85));padding:32px;display:flex;flex-direction:column;justify-content:flex-end}
+.b-img h3{font-size:36px;margin-bottom:8px}
+.b-img p{color:rgba(255,255,255,.75);font-size:15px}
+.b-stat{grid-column:span 3;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
+.b-stat .n{font-family:var(--head);font-size:76px;font-weight:200;line-height:1}
+.b-stat .n small{font-size:.35em;color:var(--red);font-weight:500;margin-left:4px}
+.b-stat p{font-size:15px;color:var(--muted)}
+.b-dark{background:var(--black);color:#fff}
+.b-dark p{color:var(--mutedd)}
+.b-red{background:var(--red);color:#fff}
+.b-red p{color:rgba(255,255,255,.8)}
+.b-ring{grid-column:span 4;grid-row:span 2;display:flex;align-items:center;gap:26px}
+.ring{width:118px;height:118px;flex-shrink:0;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8}
+.ring .bg{stroke:rgba(255,255,255,.12)}
+.ring .fg{stroke:var(--red);stroke-linecap:round;stroke-dasharray:327;stroke-dashoffset:327;transition:stroke-dashoffset 2s var(--ease)}
+.in .ring .fg{stroke-dashoffset:0}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--head);font-size:34px;font-weight:300}
+.b-ring h4{font-size:26px;margin-bottom:6px;font-weight:400}
+.b-quote{grid-column:span 4;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
+.b-quote blockquote{font-family:var(--it);font-style:italic;font-size:27px;line-height:1.28}
+.b-quote small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.b-who{grid-column:span 3;grid-row:span 2}
+.b-who h4{font-size:24px;font-weight:400;margin-bottom:14px}
+.b-who ul{list-style:none;display:grid;gap:8px;font-size:14px;color:var(--muted)}
+.b-who li{display:flex;gap:10px;align-items:center}
+.b-who li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red)}
+.b-day{grid-column:span 4;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
+.clock{display:flex;gap:6px;margin-top:12px}
+.clock span{flex:1;height:44px;border-radius:8px;background:var(--lime);position:relative;overflow:hidden}
+.clock span::after{content:"";position:absolute;inset:0;background:var(--red);transform:scaleY(0);transform-origin:bottom;transition:transform .5s var(--ease)}
+.in .clock span::after{transform:scaleY(1)}
+.b-day h4{font-size:26px;font-weight:400}
+
+/* ===== Services tabs ===== */
+.svc{background:var(--black);color:#fff;padding:130px 0;border-radius:44px}
+.svc .sh p{color:var(--mutedd)}
+.tabs{display:grid;grid-template-columns:380px 1fr;gap:50px;align-items:stretch}
+.tab-list{display:flex;flex-direction:column;border-top:1px solid var(--lined)}
+.tab-btn{display:flex;align-items:center;gap:18px;padding:20px 6px;border-bottom:1px solid var(--lined);text-align:left;font-family:var(--head);font-size:24px;font-weight:300;color:rgba(255,255,255,.45);transition:all .4s var(--ease);position:relative}
+.tab-btn .num{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.1em;width:28px;color:rgba(255,255,255,.3)}
+.tab-btn::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--red);transition:width .6s var(--ease)}
+.tab-btn:hover{color:#fff;padding-left:14px}
+.tab-btn.on{color:#fff}
+.tab-btn.on .num{color:var(--red)}
+.tab-btn.on::after{width:100%}
+.tab-btn .ar{margin-left:auto;opacity:0;transform:translateX(-10px);transition:all .4s}
+.tab-btn.on .ar{opacity:1;transform:none;color:var(--red)}
+.tab-stage{position:relative;border-radius:var(--r);overflow:hidden;min-height:600px;background:var(--coal)}
+.panel{position:absolute;inset:0;display:grid;grid-template-rows:1fr auto;opacity:0;visibility:hidden;transition:opacity .6s var(--ease),visibility .6s}
+.panel.on{opacity:1;visibility:visible}
+.panel .pi{position:relative;overflow:hidden}
+.panel .pi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.panel.on .pi img{transform:scale(1)}
+.panel .pi .big{position:absolute;right:24px;bottom:-14px;font-family:var(--head);font-weight:200;font-size:170px;line-height:1;color:rgba(255,255,255,.88);mix-blend-mode:overlay}
+.panel .pc{padding:34px 36px;display:grid;grid-template-columns:1.2fr 1fr;gap:34px;background:var(--coal2)}
+.panel h3{font-size:38px;margin-bottom:10px}
+.panel p{color:var(--mutedd);font-size:15px}
+.panel ul{list-style:none;display:grid;gap:10px}
+.panel li{display:flex;gap:12px;align-items:center;font-size:15px;padding:10px 14px;background:rgba(255,255,255,.04);border-radius:10px}
+.panel li svg{color:var(--red);flex-shrink:0}
+
+/* ===== Configurator ===== */
+.cfg{padding:130px 0}
+.cfg-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start}
+.cfg-view{position:sticky;top:110px;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#efe9e1}
+.cfg-view svg.room{width:100%;height:100%;display:block}
+.room .ceil-fill{transition:fill .6s var(--ease)}
+.room .fx{transition:opacity .6s var(--ease);opacity:0}
+.room.fin-lack .sheen{opacity:.75}.room.fin-satin .sheen{opacity:.3}
+.room.fin-akustik .acoustic{opacity:1}
+.room.l-light .spots{opacity:1}.room.l-stars .stars{opacity:1}
+.room.l-light .walls-dim,.room.l-stars .walls-dim{opacity:.28}
+.room .stars circle{animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+.cfg-note{position:absolute;left:18px;bottom:18px;background:rgba(10,10,10,.7);color:#fff;font-size:12px;padding:8px 14px;border-radius:100px;backdrop-filter:blur(6px)}
+.cfg-sum{position:absolute;right:18px;top:18px;background:#fff;border-radius:14px;padding:14px 18px;font-size:13px;line-height:1.5;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.cfg-sum b{display:block;font-family:var(--head);font-size:18px;font-weight:500}
+.cfg-panel{background:#fff;border-radius:var(--r);padding:34px}
+.cfg-panel h4{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin:26px 0 14px;color:var(--muted)}
+.cfg-panel h4:first-of-type{margin-top:0}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--lime);padding:6px;border-radius:14px}
+.seg button{padding:12px 4px;border-radius:10px;font-size:14px;font-weight:500;transition:all .3s}
+.seg button.on{background:var(--black);color:#fff}
+.sw{display:flex;gap:12px;flex-wrap:wrap}
+.sw button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s,box-shadow .3s}
+.sw button.on{box-shadow:0 0 0 2px var(--red);transform:scale(1.1)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc label{font-size:13px;color:var(--muted)}
+.calc input{width:100%;margin-top:6px;padding:14px;border-radius:12px;border:1.5px solid var(--line);font:inherit;background:var(--lime)}
+.calc input:focus{outline:none;border-color:var(--red)}
+.area{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding:18px 20px;border-radius:14px;background:var(--black);color:#fff}
+.area b{font-family:var(--head);font-size:34px;font-weight:300}
+.area small{color:var(--mutedd);font-size:13px}
+.cfg-panel .btn{width:100%;justify-content:space-between;margin-top:22px}
+
+/* ===== Timeline ===== */
+.tl{background:var(--sand);padding:130px 0;border-radius:44px}
+.tl-track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding-top:60px}
+.tl-line{position:absolute;top:20px;left:0;right:0;height:2px;background:rgba(10,10,10,.15)}
+.tl-line span{position:absolute;left:0;top:0;height:100%;width:0;background:var(--red)}
+.tl-step{position:relative}
+.tl-step .dot{position:absolute;top:-48px;left:0;width:18px;height:18px;border-radius:50%;background:var(--sand);border:2px solid rgba(10,10,10,.25);transition:all .5s var(--ease)}
+.tl-step.on .dot{background:var(--red);border-color:var(--red);box-shadow:0 0 0 8px rgba(218,21,34,.18)}
+.tl-step small{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--red)}
+.tl-step h3{font-size:36px;margin:10px 0 12px;font-weight:400}
+.tl-step p{color:var(--muted);font-size:15px}
+.tl-step .tl-img{height:200px;border-radius:16px;overflow:hidden;margin-top:24px}
+.tl-step .tl-img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .8s}
+.tl-step.on .tl-img img{filter:none}
+
+/* ===== Gallery masonry + filter + lightbox ===== */
+.gal{padding:130px 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{padding:11px 22px;border-radius:100px;border:1px solid var(--line);font-size:14px;font-weight:500;transition:all .3s}
+.filters button.on,.filters button:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.masonry{columns:3;column-gap:18px;margin-top:40px}
+.gi{break-inside:avoid;margin-bottom:18px;border-radius:18px;overflow:hidden;position:relative;cursor:zoom-in;transition:opacity .5s,transform .5s var(--ease)}
+.gi.hide{display:none}
+.gi img{width:100%;transition:transform 1s var(--ease)}
+.gi:hover img{transform:scale(1.05)}
+.gi .gc{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);padding:12px 16px;border-radius:12px;transform:translateY(130%);transition:transform .5s var(--ease)}
+.gi:hover .gc{transform:none}
+.gi .gc b{font-family:var(--head);font-weight:500;font-size:17px}
+.gi .gc small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600}
+.lb{position:fixed;inset:0;background:rgba(10,10,10,.94);z-index:300;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .4s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:88vw;max-height:80vh;border-radius:14px;transform:scale(.94);transition:transform .5s var(--ease)}
+.lb.open img{transform:none}
+.lb .lbc{position:absolute;bottom:30px;color:#fff;font-family:var(--head);font-size:20px}
+.lb button{position:absolute;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;font-size:22px;transition:background .3s}
+.lb button:hover{background:var(--red)}
+.lb .x{top:24px;right:24px}.lb .pv{left:24px;top:50%}.lb .nx{right:24px;top:50%}
+
+/* ===== FAQ ===== */
+.faq{padding:40px 0 130px}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+.faq-l{position:sticky;top:120px;align-self:start}
+.faq-l .help{margin-top:34px;background:var(--black);color:#fff;border-radius:var(--r);padding:30px;display:flex;gap:18px;align-items:center}
+.faq-l .help img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.faq-l .help small{color:var(--mutedd)}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 0;text-align:left;font-family:var(--head);font-size:23px;font-weight:400}
+.qa .pm{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);flex-shrink:0;position:relative;transition:all .4s var(--ease)}
+.qa .pm::before,.qa .pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:currentColor;transform:translate(-50%,-50%);transition:transform .4s var(--ease)}
+.qa .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.qa.open .pm{background:var(--red);border-color:var(--red);color:#fff}
+.qa.open .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans > div{overflow:hidden}
+.qa .ans p{padding:0 60px 28px 0;color:var(--muted)}
+
+/* ===== Funnel (split, with summary) ===== */
+.fn{background:var(--black);color:#fff;padding:120px 0;border-radius:44px 44px 0 0}
+.fn-card{display:grid;grid-template-columns:330px 1fr;border-radius:30px;overflow:hidden;background:var(--coal);border:1px solid var(--lined);min-height:620px}
+.fn-side{background:var(--red);padding:40px 34px;display:flex;flex-direction:column}
+.fn-side h3{font-size:34px;font-weight:300;margin:16px 0 28px}
+.fn-steps{list-style:none;display:grid;gap:4px;counter-reset:s}
+.fn-steps li{display:flex;align-items:center;gap:14px;padding:12px 0;font-weight:500;color:rgba(255,255,255,.6);transition:color .3s}
+.fn-steps li span{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);display:grid;place-items:center;font-size:13px;transition:all .3s}
+.fn-steps li.on{color:#fff}
+.fn-steps li.on span{background:#fff;color:var(--red);border-color:#fff}
+.fn-steps li.done span{background:rgba(255,255,255,.2);border-color:transparent}
+.fn-steps li em{font-style:normal;font-size:12px;display:block;color:rgba(255,255,255,.85);font-weight:400;max-width:200px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fn-side .tel{margin-top:auto;padding-top:28px;border-top:1px solid rgba(255,255,255,.25);font-size:14px}
+.fn-side .tel b{display:block;font-family:var(--head);font-size:22px;font-weight:400}
+.fn-main{padding:48px 52px;display:flex;flex-direction:column}
+.fq{display:none;animation:up .6s var(--ease)}
+.fq.on{display:block}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.fq h3{font-size:clamp(30px,3vw,44px);margin-bottom:8px}
+.fq > p{color:var(--mutedd);margin-bottom:30px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tiles.t2{grid-template-columns:repeat(2,1fr)}
+.tile input{position:absolute;opacity:0}
+.tile label{display:flex;flex-direction:column;gap:14px;padding:20px;border-radius:16px;background:rgba(255,255,255,.04);border:1.5px solid var(--lined);cursor:pointer;transition:all .35s var(--ease);height:100%;font-weight:500;font-size:15px}
+.tile label:hover{border-color:rgba(255,255,255,.35);transform:translateY(-3px)}
+.tile svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:1.6}
+.tile input:checked + label{background:#fff;color:var(--black);border-color:#fff}
+.tile input:checked + label svg{stroke:var(--red)}
+.tile input:focus-visible + label{outline:2px solid var(--red)}
+.tile label small{color:var(--mutedd);font-weight:400;font-size:13px}
+.tile input:checked + label small{color:var(--muted)}
+.range-box{background:rgba(255,255,255,.04);border:1px solid var(--lined);border-radius:18px;padding:30px}
+.range-box output{font-family:var(--head);font-size:64px;font-weight:200}
+.range-box input[type=range]{width:100%;accent-color:var(--red);margin-top:18px}
+.range-box .scale{display:flex;justify-content:space-between;font-size:12px;color:var(--mutedd);margin-top:6px}
+.inp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.inp .full{grid-column:1/-1}
+.inp input,.inp textarea{width:100%;background:rgba(255,255,255,.05);border:1.5px solid var(--lined);border-radius:14px;padding:17px 18px;color:#fff;font:inherit}
+.inp input::placeholder,.inp textarea::placeholder{color:rgba(255,255,255,.4)}
+.inp input:focus,.inp textarea:focus{outline:none;border-color:var(--red)}
+.inp textarea{min-height:100px;resize:vertical}
+.ok{display:flex;gap:10px;font-size:13px;color:var(--mutedd);margin-top:14px;align-items:flex-start}
+.ok input{accent-color:var(--red);margin-top:4px}
+.fn-nav{margin-top:auto;padding-top:34px;display:flex;justify-content:space-between;align-items:center}
+.fn-nav .back{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mutedd)}
+.fn-nav .back:hover{color:#fff}
+.fn-err{color:#ff6b74;font-size:14px;min-height:20px;margin-top:16px}
+.thanks{text-align:center;margin:auto}
+.thanks .ck{width:96px;height:96px;margin:0 auto 26px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+
+/* ===== Footer ===== */
+footer{background:var(--black);color:var(--mutedd);padding:40px 0 30px}
+.loc-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;padding:40px 0 70px;border-bottom:1px solid var(--lined)}
+.loc{border:1px solid var(--lined);border-radius:var(--r);padding:30px;transition:all .4s var(--ease)}
+.loc:hover{background:var(--coal);border-color:rgba(218,21,34,.6)}
+.loc small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:600}
+.loc h4{color:#fff;font-size:32px;margin:10px 0 14px}
+.loc a{color:#fff;display:inline-block;margin-top:10px;font-weight:500}
+.cloud{padding:60px 0;border-bottom:1px solid var(--lined)}
+.cloud h5{color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px}
+.cloud div{display:flex;flex-wrap:wrap;gap:8px}
+.cloud span{padding:7px 14px;border-radius:100px;border:1px solid var(--lined);font-size:13px;transition:all .3s}
+.cloud span:hover{background:var(--red);border-color:var(--red);color:#fff}
+.fbig{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:60px 0;flex-wrap:wrap}
+.fbig .lg{background:var(--lime);padding:16px 20px;border-radius:16px}
+.fbig .lg img{height:56px}
+.fbig h2{color:#fff;font-size:clamp(36px,5vw,72px)}
+.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;font-size:13px;padding-top:26px;border-top:1px solid var(--lined)}
+.fbot nav{display:flex;gap:24px}
+.fbot a:hover{color:#fff}
+
+/* back to top progress */
+.totop{position:fixed;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:var(--black);color:#fff;display:grid;place-items:center;z-index:120;opacity:0;transform:scale(.6);transition:all .4s var(--ease)}
+.totop.show{opacity:1;transform:none}
+.totop svg.pr{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.pr circle{fill:none;stroke:var(--red);stroke-width:3;stroke-dasharray:170;stroke-dashoffset:170}
+.wa{position:fixed;right:24px;bottom:94px;z-index:120;background:var(--red);color:#fff;border-radius:100px;height:58px;display:flex;align-items:center;gap:0;padding:0 8px;font-weight:600;font-size:14px;box-shadow:0 18px 36px -14px rgba(218,21,34,.8);opacity:0;transform:translateX(120%);transition:all .5s var(--ease)}
+.wa.show{opacity:1;transform:none}
+.wa span{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.wa b{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .5s var(--ease),margin .5s var(--ease)}
+.wa:hover b{max-width:160px;margin:0 14px 0 10px}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.chars .ch{opacity:1;transform:none}}
+
+@media (max-width:1180px){
+  .nav ul,.nav-tel{display:none}
+  .burger{display:grid}
+  .nav .btn{display:none}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .b-img{grid-column:span 6;grid-row:span 3}
+  .b-stat,.b-who{grid-column:span 3}
+  .b-ring,.b-quote,.b-day{grid-column:span 6}
+  .tabs{grid-template-columns:1fr}
+  .tab-list{flex-direction:row;overflow-x:auto;border:none;gap:8px;padding-bottom:6px}
+  .tab-btn{border:1px solid var(--lined);border-radius:100px;font-size:16px;padding:12px 18px;white-space:nowrap}
+  .tab-btn .ar,.tab-btn::after{display:none}
+  .tab-btn.on{background:#fff;color:var(--black)}
+  .cfg-grid,.faq-grid,.sh{grid-template-columns:1fr}
+  .sh p{justify-self:start}
+  .cfg-view,.faq-l{position:relative;top:0}
+  .tl-track{grid-template-columns:1fr 1fr}
+  .tl-line{display:none}
+  .fn-card{grid-template-columns:1fr}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .loc-tabs{grid-template-columns:1fr}
+  .masonry{columns:2}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hero{min-height:640px}
+  .hero-caption,.roof{display:none}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto}
+  .b,.b-img,.b-stat,.b-who,.b-ring,.b-quote,.b-day{grid-column:span 1;grid-row:auto}
+  .b-img{height:420px}
+  .panel .pc{grid-template-columns:1fr}
+  .tab-stage{min-height:760px}
+  .tl-track{grid-template-columns:1fr}
+  .masonry{columns:1}
+  .fn-main{padding:30px 22px}
+  .tiles,.tiles.t2,.inp{grid-template-columns:1fr}
+  .seg{grid-template-columns:repeat(2,1fr)}
+  .bento-sec,.svc,.cfg,.tl,.gal,.fn{padding:90px 0}
+  .wa b{display:none}.wa{padding:0 8px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <a href="#top" class="logo"><img src="https://kw-homedesign.de/assets/images/5/Logo-a09532eb.png" alt="KW Home Design – Mit Hand ans Werk!"></a>
+  <ul id="navList">
+    <li><a href="#top" class="on">Start</a></li>
+    <li><a href="#leistungen">Leistungen</a></li>
+    <li><a href="#konfigurator">Spanndecken</a></li>
+    <li><a href="#ablauf">Ablauf</a></li>
+    <li><a href="#referenzen">Referenzen</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <span class="pill" id="pill"></span>
+  </ul>
+  <div class="nav-r">
+    <a class="nav-tel" href="tel:+4974852830609"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>07485 2830 609</a>
+    <a href="#anfrage" class="btn btn-red">Anfrage <span class="c"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+    <button class="burger" id="burger" aria-label="Menü"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<div class="mob" id="mob">
+  <a href="#top">Start</a><a href="#leistungen">Leistungen</a><a href="#konfigurator">Spanndecken</a><a href="#ablauf">Ablauf</a><a href="#referenzen">Referenzen</a><a href="#faq">FAQ</a><a href="#anfrage" style="color:var(--red)">Anfrage starten</a>
+</div>
+
+<main id="top">
+
+<!-- ===== 1 · HERO SLIDER ===== -->
+<section class="hero" id="hero">
+  <div class="slide on"><img src="https://kw-homedesign.de/assets/images/8/IMG_20191220_124021%5B2329%5D-375fea05.jpg" alt="Spanndecke von KW Home Design"></div>
+  <div class="slide"><img src="https://kw-homedesign.de/assets/images/c/IMG_0673%5B2315%5D-4aa00e5f.JPG" alt="Beleuchtete Spanndecke"></div>
+  <div class="slide"><img src="https://kw-homedesign.de/assets/images/3/IMG_20191216_203021%5B2342%5D-fbdc8567.jpg" alt="Spanndecke mit Lichtakzenten"></div>
+  <div class="slide"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg" alt="Wohnraum mit neuem Boden"></div>
+  <svg class="roof" viewBox="0 0 220 110"><path d="M2 108 L110 4 L218 108"/></svg>
+  <div class="hero-caption" id="heroCap">Deckendesign · Spanndecke</div>
+  <div class="wrap hero-in">
+    <span class="tag rv"><i></i>Renovierung · Innenausbau · Modernisierung</span>
+    <h1 class="chars" id="heroH">Renovieren aus <span class="it">einer Hand.</span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="rv d2">Acht Gewerke, ein Ansprechpartner, ein Termin. Sagen Sie uns, was Sie vorhaben – wir kümmern uns um den Rest.</p>
+        <div style="display:flex;gap:12px;margin-top:30px;flex-wrap:wrap" class="rv d3">
+          <a href="#anfrage" class="btn btn-red">Projekt starten <span class="c"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+          <a href="#leistungen" class="btn btn-out">Leistungen ansehen</a>
+        </div>
+      </div>
+      <div class="hero-ctrl rv d4">
+        <div class="hero-count"><b id="hNum">01</b> / 04</div>
+        <div class="hero-bars" id="hBars"><button class="on" aria-label="Bild 1"><span></span></button><button aria-label="Bild 2"><span></span></button><button aria-label="Bild 3"><span></span></button><button aria-label="Bild 4"><span></span></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2 · TICKER ===== -->
+<div class="ticker">
+  <div class="wrap">
+    <strong>Mit Hand ans Werk!</strong>
+    <div class="tick-win"><div class="tick-list">
+      <div>15 Jahre Herstellergarantie auf Spanndecken</div>
+      <div>Einbau Ihrer neuen Decke innerhalb eines Tages</div>
+      <div>Saubere Baustelle – die alte Decke bleibt unberührt</div>
+      <div>Einbau von Lampen und Rauchmeldern inklusive</div>
+      <div>Ein Ansprechpartner vom Spachteln bis zum Fenster</div>
+      <div>15 Jahre Herstellergarantie auf Spanndecken</div>
+    </div></div>
+    <a href="#anfrage">Jetzt anfragen →</a>
+  </div>
+</div>
+
+<!-- ===== 3 · BENTO ===== -->
+<section class="bento-sec">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag rv"><i></i>Warum KW Home Design</span><h2 class="rv d1" style="margin-top:18px">Handwerk, das man <span class="it red">sieht</span> und spürt.</h2></div>
+      <p class="muted rv d2">KW Home Design ist ein vielseitiger Handwerks- und Renovierungsbetrieb. Wir legen sehr viel Wert auf hochwertige Ausführung – Ihre Zufriedenheit steht dabei im Fokus. Handwerkliche Verlässlichkeit trifft auf moderne Raumgestaltung.</p>
+    </div>
+    <div class="bento" id="bento">
+      <div class="b b-img rv">
+        <img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg" alt="Neue Decke über der alten">
+        <div class="ov"><span class="tag" style="color:#fff;margin-bottom:12px"><i></i>Deckendesign</span><h3>Eine neue Decke über der alten.</h3><p>Kein Abriss, kein Staub – eine makellose Oberfläche in nur einem Tag.</p></div>
+      </div>
+      <div class="b b-stat rv d1"><div class="n"><span data-c="8">0</span></div><p>Gewerke unter einem Dach – Malen bis Fenstermontage.</p></div>
+      <div class="b b-stat b-dark rv d2"><div class="n"><span data-c="3">0</span></div><p>Standorte: Empfingen, Lehrensteinsfeld &amp; München.</p></div>
+      <div class="b b-ring b-dark rv d1">
+        <div class="ring"><svg width="118" height="118"><circle class="bg" cx="59" cy="59" r="52"/><circle class="fg" cx="59" cy="59" r="52"/></svg><b>15</b></div>
+        <div><h4>Jahre Garantie</h4><p>Herstellergarantie auf alle Spanndecken – feuchtigkeitsbeständig und pflegeleicht.</p></div>
+      </div>
+      <div class="b b-who rv d2"><h4>Für wen wir arbeiten</h4><ul><li>Eigenheimbesitzer</li><li>Wohnungsbesitzer</li><li>Vermieter</li><li>Hausverwaltungen</li><li>Geschäftspartner</li></ul></div>
+      <div class="b b-quote b-red rv d1"><blockquote>„Ein Anruf genügt, vom Spachteln bis zum Fenster.“</blockquote><small>Unser Versprechen</small></div>
+      <div class="b b-day rv d2"><div><h4>Einbau in 1 Tag</h4><p class="muted" style="font-size:15px">Morgens beginnen, abends genießen.</p></div><div class="clock"><span style="transition-delay:.1s"></span><span style="transition-delay:.2s"></span><span style="transition-delay:.3s"></span><span style="transition-delay:.4s"></span><span style="transition-delay:.5s"></span><span style="transition-delay:.6s"></span><span style="transition-delay:.7s"></span><span style="transition-delay:.8s"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4 · SERVICES TABS ===== -->
+<section class="svc" id="leistungen">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag rv" style="color:#fff"><i></i>Leistungen</span><h2 class="rv d1" style="margin-top:18px">Acht Gewerke. <span class="it red">Ein Ergebnis.</span></h2></div>
+      <p class="rv d2">Die Leistungen greifen ineinander: Wer spachtelt, bereitet das Streichen vor. Wer Trockenbau stellt, schafft Raum für Decke, Tür und Boden. Deshalb denken wir jedes Projekt als Ganzes.</p>
+    </div>
+    <div class="tabs rv">
+      <div class="tab-list" id="tabList" role="tablist"></div>
+      <div class="tab-stage" id="tabStage"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5 · CONFIGURATOR ===== -->
+<section class="cfg" id="konfigurator">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag rv"><i></i>Spanndecken-Konfigurator</span><h2 class="rv d1" style="margin-top:18px">Gestalten Sie Ihre <span class="it red">neue Decke.</span></h2></div>
+      <p class="muted rv d2">Matt, Satin oder Lack, in vielen Farben und auf Wunsch mit passender Beleuchtung. Probieren Sie es aus – Ihre Auswahl übernehmen wir direkt in Ihre Anfrage.</p>
+    </div>
+    <div class="cfg-grid">
+      <div class="cfg-view rv">
+        <svg class="room fin-satin" id="room" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-label="Illustration: Raum mit Spanndecke">
+          <defs>
+            <linearGradient id="sheenG" x1="0" y1="0" x2="1" y2="1"><stop offset=".2" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".9"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <radialGradient id="glow"><stop offset="0" stop-color="#fff3d1" stop-opacity=".9"/><stop offset="1" stop-color="#fff3d1" stop-opacity="0"/></radialGradient>
+            <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3d1" stop-opacity=".35"/><stop offset="1" stop-color="#fff3d1" stop-opacity="0"/></linearGradient>
+            <pattern id="ac" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.1" fill="#000" opacity=".22"/></pattern>
+            <linearGradient id="wallL" x1="0" x2="1"><stop offset="0" stop-color="#d8d0c5"/><stop offset="1" stop-color="#e7e0d6"/></linearGradient>
+            <linearGradient id="wallR" x1="1" x2="0"><stop offset="0" stop-color="#d8d0c5"/><stop offset="1" stop-color="#e7e0d6"/></linearGradient>
+            <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b89b7a"/><stop offset="1" stop-color="#9c7f5f"/></linearGradient>
+            <clipPath id="floorClip"><polygon points="0,600 800,600 600,400 200,400"/></clipPath><clipPath id="ceilClip"><polygon points="0,0 800,0 600,150 200,150"/></clipPath>
+          </defs>
+          <!-- walls & floor -->
+          <polygon points="0,0 200,150 200,400 0,600" fill="url(#wallL)"/>
+          <polygon points="800,0 600,150 600,400 800,600" fill="url(#wallR)"/>
+          <rect x="200" y="150" width="400" height="250" fill="#efe9e1"/>
+          <polygon points="0,600 800,600 600,400 200,400" fill="url(#floorG)"/>
+          <g stroke="#8b6f51" stroke-width="1" opacity=".45" clip-path="url(#floorClip)"><line x1="200" y1="400" x2="-200" y2="600"/><line x1="250" y1="400" x2="-50" y2="600"/><line x1="300" y1="400" x2="100" y2="600"/><line x1="350" y1="400" x2="250" y2="600"/><line x1="400" y1="400" x2="400" y2="600"/><line x1="450" y1="400" x2="550" y2="600"/><line x1="500" y1="400" x2="700" y2="600"/><line x1="550" y1="400" x2="850" y2="600"/><line x1="600" y1="400" x2="1000" y2="600"/></g>
+          <!-- window -->
+          <rect x="250" y="190" width="120" height="150" fill="#cfe0ea" stroke="#fff" stroke-width="8"/>
+          <line x1="310" y1="190" x2="310" y2="340" stroke="#fff" stroke-width="6"/>
+          <!-- picture + sofa + plant -->
+          <rect x="430" y="200" width="110" height="70" fill="#D9D2C8" stroke="#0A0A0A" stroke-width="3"/>
+          <polygon points="440,262 470,230 495,250 512,236 532,262" fill="#DA1522" opacity=".8"/>
+          <rect x="400" y="330" width="170" height="55" rx="10" fill="#3b3b3b"/>
+          <rect x="392" y="350" width="186" height="42" rx="10" fill="#2b2b2b"/>
+          <rect x="400" y="392" width="8" height="10" fill="#1a1a1a"/><rect x="562" y="392" width="8" height="10" fill="#1a1a1a"/>
+          <rect x="230" y="370" width="26" height="32" rx="4" fill="#DA1522"/>
+          <path d="M243 370 C225 330 238 320 243 300 C248 320 262 330 243 370" fill="#5b7a52"/>
+          <rect class="fx walls-dim" x="0" y="0" width="800" height="600" fill="#0a0a0a" style="pointer-events:none"/>
+          <!-- ceiling -->
+          <polygon class="ceil-fill" id="ceilFill" points="0,0 800,0 600,150 200,150" fill="#f7f6f2"/>
+          <polyline points="0,0 200,150 600,150 800,0" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="2"/>
+          <g clip-path="url(#ceilClip)">
+            <rect class="fx acoustic" width="800" height="150" fill="url(#ac)"/>
+            <polygon class="fx sheen" points="80,0 330,0 560,150 380,150" fill="url(#sheenG)"/>
+            <g class="fx stars"><circle cx="271" cy="85" r="2.2" fill="#fff" style="animation-delay:0.75s"/><circle cx="520" cy="47" r="1.2" fill="#fff" style="animation-delay:0.37s"/><circle cx="122" cy="25" r="2.2" fill="#fff" style="animation-delay:0.88s"/><circle cx="592" cy="82" r="1.6" fill="#fff" style="animation-delay:1.95s"/><circle cx="90" cy="64" r="1.2" fill="#fff" style="animation-delay:1.43s"/><circle cx="562" cy="100" r="1.2" fill="#fff" style="animation-delay:1.32s"/><circle cx="313" cy="52" r="1.6" fill="#fff" style="animation-delay:0.11s"/><circle cx="138" cy="75" r="1.6" fill="#fff" style="animation-delay:1.33s"/><circle cx="249" cy="14" r="2.2" fill="#fff" style="animation-delay:2.67s"/><circle cx="686" cy="74" r="1.2" fill="#fff" style="animation-delay:1.50s"/><circle cx="308" cy="57" r="1.2" fill="#fff" style="animation-delay:0.11s"/><circle cx="198" cy="87" r="1.6" fill="#fff" style="animation-delay:0.73s"/><circle cx="326" cy="103" r="1.2" fill="#fff" style="animation-delay:2.32s"/><circle cx="548" cy="71" r="1.6" fill="#fff" style="animation-delay:2.61s"/><circle cx="212" cy="71" r="1.2" fill="#fff" style="animation-delay:0.98s"/><circle cx="514" cy="79" r="1.6" fill="#fff" style="animation-delay:1.70s"/><circle cx="121" cy="84" r="2.2" fill="#fff" style="animation-delay:1.21s"/><circle cx="616" cy="87" r="2.2" fill="#fff" style="animation-delay:1.96s"/><circle cx="550" cy="57" r="2.2" fill="#fff" style="animation-delay:2.23s"/><circle cx="453" cy="116" r="1.6" fill="#fff" style="animation-delay:1.16s"/><circle cx="643" cy="81" r="1.6" fill="#fff" style="animation-delay:0.63s"/><circle cx="471" cy="123" r="2.2" fill="#fff" style="animation-delay:2.70s"/><circle cx="195" cy="67" r="1.2" fill="#fff" style="animation-delay:1.01s"/><circle cx="342" cy="74" r="2.2" fill="#fff" style="animation-delay:1.41s"/><circle cx="74" cy="28" r="2.2" fill="#fff" style="animation-delay:0.95s"/><circle cx="671" cy="79" r="1.6" fill="#fff" style="animation-delay:1.58s"/><circle cx="561" cy="128" r="2.2" fill="#fff" style="animation-delay:2.40s"/><circle cx="178" cy="58" r="1.6" fill="#fff" style="animation-delay:1.02s"/><circle cx="237" cy="120" r="1.6" fill="#fff" style="animation-delay:2.87s"/><circle cx="312" cy="55" r="1.2" fill="#fff" style="animation-delay:2.58s"/><circle cx="394" cy="119" r="1.6" fill="#fff" style="animation-delay:2.89s"/><circle cx="632" cy="90" r="2.2" fill="#fff" style="animation-delay:0.57s"/><circle cx="679" cy="58" r="1.6" fill="#fff" style="animation-delay:2.70s"/><circle cx="361" cy="33" r="1.2" fill="#fff" style="animation-delay:2.30s"/><circle cx="93" cy="66" r="1.6" fill="#fff" style="animation-delay:2.00s"/><circle cx="314" cy="68" r="1.2" fill="#fff" style="animation-delay:2.61s"/><circle cx="155" cy="92" r="2.2" fill="#fff" style="animation-delay:1.91s"/><circle cx="211" cy="82" r="2.2" fill="#fff" style="animation-delay:1.42s"/><circle cx="500" cy="14" r="1.6" fill="#fff" style="animation-delay:2.78s"/><circle cx="744" cy="29" r="1.2" fill="#fff" style="animation-delay:2.39s"/><circle cx="322" cy="91" r="1.2" fill="#fff" style="animation-delay:2.77s"/><circle cx="325" cy="90" r="1.2" fill="#fff" style="animation-delay:1.83s"/><circle cx="186" cy="113" r="1.6" fill="#fff" style="animation-delay:0.35s"/><circle cx="665" cy="27" r="1.6" fill="#fff" style="animation-delay:2.63s"/><circle cx="330" cy="57" r="2.2" fill="#fff" style="animation-delay:0.16s"/><circle cx="484" cy="82" r="1.2" fill="#fff" style="animation-delay:0.49s"/><circle cx="169" cy="72" r="2.2" fill="#fff" style="animation-delay:0.99s"/><circle cx="420" cy="48" r="2.2" fill="#fff" style="animation-delay:2.32s"/><circle cx="369" cy="10" r="1.6" fill="#fff" style="animation-delay:2.75s"/><circle cx="402" cy="19" r="1.6" fill="#fff" style="animation-delay:0.08s"/><circle cx="495" cy="51" r="1.2" fill="#fff" style="animation-delay:2.09s"/><circle cx="403" cy="100" r="1.2" fill="#fff" style="animation-delay:1.47s"/><circle cx="327" cy="32" r="1.6" fill="#fff" style="animation-delay:1.82s"/><circle cx="479" cy="61" r="1.2" fill="#fff" style="animation-delay:0.12s"/><circle cx="464" cy="61" r="1.2" fill="#fff" style="animation-delay:2.30s"/><circle cx="146" cy="23" r="2.2" fill="#fff" style="animation-delay:2.72s"/><circle cx="93" cy="22" r="1.6" fill="#fff" style="animation-delay:2.51s"/><circle cx="202" cy="46" r="1.2" fill="#fff" style="animation-delay:0.26s"/><circle cx="651" cy="18" r="2.2" fill="#fff" style="animation-delay:1.36s"/><circle cx="589" cy="133" r="1.2" fill="#fff" style="animation-delay:2.36s"/></g>
+          </g>
+          <g class="fx spots"><ellipse cx="260" cy="70" rx="9" ry="3.5" fill="#fff8e6"/><ellipse cx="260" cy="70" rx="38" ry="12" fill="url(#glow)"/><polygon points="252,70 268,70 330,370 190,370" fill="url(#cone)"/><ellipse cx="400" cy="70" rx="9" ry="3.5" fill="#fff8e6"/><ellipse cx="400" cy="70" rx="38" ry="12" fill="url(#glow)"/><polygon points="392,70 408,70 470,370 330,370" fill="url(#cone)"/><ellipse cx="540" cy="70" rx="9" ry="3.5" fill="#fff8e6"/><ellipse cx="540" cy="70" rx="38" ry="12" fill="url(#glow)"/><polygon points="532,70 548,70 610,370 470,370" fill="url(#cone)"/><ellipse cx="330" cy="125" rx="9" ry="3.5" fill="#fff8e6"/><ellipse cx="330" cy="125" rx="38" ry="12" fill="url(#glow)"/><polygon points="322,125 338,125 400,425 260,425" fill="url(#cone)"/><ellipse cx="470" cy="125" rx="9" ry="3.5" fill="#fff8e6"/><ellipse cx="470" cy="125" rx="38" ry="12" fill="url(#glow)"/><polygon points="462,125 478,125 540,425 400,425" fill="url(#cone)"/></g>
+        </svg>
+        <div class="cfg-sum" id="cfgSum"><small>Ihre Auswahl</small><b>Satin · Weiß</b></div>
+        <div class="cfg-note">Illustration zur Orientierung</div>
+      </div>
+      <div class="cfg-panel rv d2">
+        <h4>Oberfläche</h4>
+        <div class="seg" id="segFin"><button data-v="matt">Matt</button><button data-v="satin" class="on">Satin</button><button data-v="lack">Lack</button><button data-v="akustik">Akustik</button></div>
+        <h4>Farbe</h4>
+        <div class="sw" id="sw">
+          <button class="on" style="background:#f7f6f2" data-v="#f7f6f2" data-n="Weiß" aria-label="Weiß"></button>
+          <button style="background:#D9D2C8" data-v="#D9D2C8" data-n="Sand" aria-label="Sand"></button>
+          <button style="background:#a8a29a" data-v="#a8a29a" data-n="Grau" aria-label="Grau"></button>
+          <button style="background:#2b2b2b" data-v="#2b2b2b" data-n="Anthrazit" aria-label="Anthrazit"></button>
+          <button style="background:#0d1b3d" data-v="#0d1b3d" data-n="Nachtblau" aria-label="Nachtblau"></button>
+          <button style="background:#DA1522" data-v="#DA1522" data-n="Signalrot" aria-label="Signalrot"></button>
+        </div>
+        <h4>Beleuchtung</h4>
+        <div class="seg" id="segLight" style="grid-template-columns:repeat(3,1fr)"><button data-v="none" class="on">Ohne</button><button data-v="light">Spots</button><button data-v="stars">Sternenhimmel</button></div>
+        <h4>Raumgröße</h4>
+        <div class="calc"><label>Länge (m)<input type="number" id="cl" value="5" min="1" step="0.1"></label><label>Breite (m)<input type="number" id="cb" value="4" min="1" step="0.1"></label></div>
+        <div class="area"><div><small>Deckenfläche</small><br><b id="ca">20,0 m²</b></div><small style="text-align:right">Einbau in der Regel<br><strong style="color:#fff">innerhalb eines Tages</strong></small></div>
+        <a href="#anfrage" class="btn btn-red" id="cfgGo">Mit dieser Auswahl anfragen <span class="c"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6 · TIMELINE ===== -->
+<section class="tl" id="ablauf">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag rv"><i></i>Ablauf</span><h2 class="rv d1" style="margin-top:18px">Ein Projekt. Ein Team. <span class="it red">Kein Stückwerk.</span></h2></div>
+      <p class="muted rv d2">Klare Abläufe, klare Absprachen. So wissen Sie jederzeit, was als Nächstes passiert.</p>
+    </div>
+    <div class="tl-track" id="tl">
+      <div class="tl-line"><span id="tlLine"></span></div>
+      <div class="tl-step"><i class="dot"></i><small>01</small><h3>Beratung</h3><p>Wir hören zu, sehen uns den Raum an und klären Wünsche und Budget.</p><div class="tl-img"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png" alt="Beratung"></div></div>
+      <div class="tl-step"><i class="dot"></i><small>02</small><h3>Planung</h3><p>Reihenfolge der Gewerke, Material und Termine werden aufeinander abgestimmt.</p><div class="tl-img"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG" alt="Planung"></div></div>
+      <div class="tl-step"><i class="dot"></i><small>03</small><h3>Ausführung</h3><p>Unser Team arbeitet sauber, präzise und ohne unnötige Leerlaufzeiten.</p><div class="tl-img"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0633.JPG" alt="Ausführung"></div></div>
+      <div class="tl-step"><i class="dot"></i><small>04</small><h3>Übergabe</h3><p>Gemeinsame Abnahme. Sie erhalten ein Ergebnis, kein Stückwerk.</p><div class="tl-img"><img src="https://kw-homedesign.de/assets/images/9/IMG_0642-87e5d3d5.JPG" alt="Übergabe"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7 · GALLERY ===== -->
+<section class="gal" id="referenzen">
+  <div class="wrap">
+    <div class="sh" style="margin-bottom:0">
+      <div><span class="tag rv"><i></i>Referenzen</span><h2 class="rv d1" style="margin-top:18px">Echte Räume. <span class="it red">Echtes Handwerk.</span></h2></div>
+      <div class="filters rv d2" id="filters" style="justify-self:end"><button class="on" data-f="all">Alle</button><button data-f="decke">Decke</button><button data-f="boden">Boden</button><button data-f="wand">Wand</button></div>
+    </div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+<div class="lb" id="lb"><button class="x" aria-label="Schließen">✕</button><button class="pv" aria-label="Zurück">←</button><img src="" alt=""><button class="nx" aria-label="Weiter">→</button><div class="lbc"></div></div>
+
+<!-- ===== 8 · FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div class="faq-l">
+      <span class="tag rv"><i></i>Häufige Fragen</span>
+      <h2 class="rv d1" style="margin-top:18px">Gut zu <span class="it red">wissen.</span></h2>
+      <div class="help rv d2"><span style="width:64px;height:64px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><b>Noch Fragen?</b><br><small>Rufen Sie uns an: </small><a href="tel:+4971349069440" style="color:#fff">07134 9069 440</a></div></div>
+    </div>
+    <div id="qaList">
+      <div class="qa rv"><button>Muss die alte Decke für eine Spanndecke entfernt werden?<i class="pm"></i></button><div class="ans"><div><p>Nein. Die Spanndecke wird einfach unter der bestehenden Decke montiert. Die alte Decke bleibt unberührt – das spart Zeit, Schmutz und Kosten.</p></div></div></div>
+      <div class="qa rv"><button>Wie lange dauert der Einbau einer Spanndecke?<i class="pm"></i></button><div class="ans"><div><p>In den meisten Räumen ist die neue Decke innerhalb eines Tages eingebaut. Ihre Möbel können dabei weitgehend stehen bleiben.</p></div></div></div>
+      <div class="qa rv"><button>Welche Garantie erhalte ich?<i class="pm"></i></button><div class="ans"><div><p>Auf unsere Spanndecken gibt es 15 Jahre Herstellergarantie. Für alle anderen Arbeiten gilt: Zusagen, auf die Verlass ist.</p></div></div></div>
+      <div class="qa rv"><button>Können Lampen und Rauchmelder integriert werden?<i class="pm"></i></button><div class="ans"><div><p>Ja. Einbaustrahler, Lichtlinien, Lichtvouten und Rauchmelder planen und montieren wir direkt mit ein.</p></div></div></div>
+      <div class="qa rv"><button>Übernehmen Sie auch mehrere Gewerke in einem Projekt?<i class="pm"></i></button><div class="ans"><div><p>Genau das ist unsere Stärke: Malerarbeiten, Spachtelarbeiten, Trockenbau, Türeneinbau, Bodenbeläge, Fliesenarbeiten, Spanndecken und Fenstermontage – alles aus einer Hand, mit einem Ansprechpartner.</p></div></div></div>
+      <div class="qa rv"><button>In welchen Regionen sind Sie tätig?<i class="pm"></i></button><div class="ans"><div><p>Von unseren Standorten in Empfingen, Lehrensteinsfeld und München sind wir in weiten Teilen Baden-Württembergs unterwegs – von Stuttgart und Heilbronn bis Konstanz und in die Schweiz.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9 · FUNNEL ===== -->
+<section class="fn" id="anfrage">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag rv" style="color:#fff"><i></i>Kostenlose Anfrage</span><h2 class="rv d1" style="margin-top:18px">Ihr Projekt in <span class="it red">4 Schritten.</span></h2></div>
+      <p class="rv d2" style="color:var(--mutedd)">Kein langes Formular. Klicken Sie sich durch – wir melden uns schnellstmöglich mit einer unverbindlichen Einschätzung.</p>
+    </div>
+    <div class="fn-card rv">
+      <aside class="fn-side">
+        <span class="tag"><i style="background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)"></i>Anfrage</span>
+        <h3>Sagen Sie uns, was Sie vorhaben.</h3>
+        <ol class="fn-steps" id="fnSteps">
+          <li class="on"><span>1</span><div>Gewerke<em data-s="1">–</em></div></li>
+          <li><span>2</span><div>Objekt<em data-s="2">–</em></div></li>
+          <li><span>3</span><div>Fläche &amp; Termin<em data-s="3">–</em></div></li>
+          <li><span>4</span><div>Kontakt<em data-s="4">–</em></div></li>
+        </ol>
+        <div class="tel">Lieber persönlich?<b><a href="tel:+4974852830609">07485 2830 609</a></b></div>
+      </aside>
+      <form class="fn-main" id="fn" novalidate>
+        <div class="fq on" data-q="1">
+          <h3>Welche Gewerke benötigen Sie?</h3><p>Mehrfachauswahl möglich.</p>
+          <div class="tiles" id="tradeTiles"></div>
+        </div>
+        <div class="fq" data-q="2">
+          <h3>Um welches Objekt geht es?</h3><p>Damit wir Aufwand und Ablauf einschätzen können.</p>
+          <div class="tiles t2">
+            <div class="tile"><input type="radio" name="obj" id="ob1" value="Einfamilienhaus"><label for="ob1"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Einfamilienhaus<small>Eigenheim, Neubau oder Bestand</small></label></div>
+            <div class="tile"><input type="radio" name="obj" id="ob2" value="Wohnung"><label for="ob2"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg>Wohnung<small>Eigentum oder Miete</small></label></div>
+            <div class="tile"><input type="radio" name="obj" id="ob3" value="Vermietung / Hausverwaltung"><label for="ob3"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="8" height="14"/><rect x="13" y="3" width="8" height="18"/></svg>Vermietung / Hausverwaltung<small>Mehrere Einheiten</small></label></div>
+            <div class="tile"><input type="radio" name="obj" id="ob4" value="Gewerbe / Büro"><label for="ob4"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="1"/><path d="M8 8V5h8v3"/></svg>Gewerbe / Büro<small>Praxis, Laden, Büro</small></label></div>
+          </div>
+        </div>
+        <div class="fq" data-q="3">
+          <h3>Wie groß ist die Fläche – und wann soll es losgehen?</h3><p>Grobe Angaben genügen.</p>
+          <div class="range-box"><small style="color:var(--mutedd)">Ungefähre Fläche</small><br><output id="rOut">40 m²</output><input type="range" id="rng" min="5" max="300" step="5" value="40"><div class="scale"><span>5 m²</span><span>150 m²</span><span>300+ m²</span></div></div>
+          <div class="tiles" style="margin-top:14px">
+            <div class="tile"><input type="radio" name="when" id="w1" value="So schnell wie möglich"><label for="w1">So schnell wie möglich</label></div>
+            <div class="tile"><input type="radio" name="when" id="w2" value="In 1–3 Monaten"><label for="w2">In 1–3 Monaten</label></div>
+            <div class="tile"><input type="radio" name="when" id="w3" value="In 3–6 Monaten"><label for="w3">In 3–6 Monaten</label></div>
+            <div class="tile"><input type="radio" name="when" id="w4" value="Noch offen"><label for="w4">Noch offen</label></div>
+          </div>
+        </div>
+        <div class="fq" data-q="4">
+          <h3>Wie erreichen wir Sie?</h3><p>Ihre Daten nutzen wir ausschließlich für Ihre Anfrage.</p>
+          <div class="inp">
+            <input id="fName" placeholder="Name *" autocomplete="name">
+            <input id="fPlz" placeholder="PLZ / Ort *" autocomplete="postal-code">
+            <input id="fTel" type="tel" placeholder="Telefon *" autocomplete="tel">
+            <input id="fMail" type="email" placeholder="E-Mail" autocomplete="email">
+            <textarea id="fMsg" class="full" placeholder="Ihre Nachricht (optional)"></textarea>
+          </div>
+          <label class="ok"><input type="checkbox" id="fOk"> Ich stimme der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage zu (<a href="https://kw-homedesign.de/datenschutz.html" style="text-decoration:underline">Datenschutz</a>).</label>
+        </div>
+        <div class="fq" data-q="5">
+          <div class="thanks"><div class="ck"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><h3>Vielen Dank!</h3><p style="color:var(--mutedd);max-width:400px;margin:10px auto 0">Ihre Anfrage ist unterwegs. Wir melden uns schnellstmöglich bei Ihnen. Mit Hand ans Werk!</p></div>
+        </div>
+        <div class="fn-err" id="fnErr"></div>
+        <div class="fn-nav" id="fnNav"><button type="button" class="back" id="fnBack" style="visibility:hidden">← Zurück</button><button type="button" class="btn btn-light" id="fnNext"><span>Weiter</span> <span class="c"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="loc-tabs">
+      <div class="loc rv"><small>Standort</small><h4>Empfingen</h4><p>Zollernring 12<br>72186 Empfingen</p><a href="tel:+4974852830609">+49 (0) 7485 2830 609</a></div>
+      <div class="loc rv d1"><small>Standort</small><h4>Lehrensteinsfeld</h4><p>Starenweg 3<br>74251 Lehrensteinsfeld</p><a href="tel:+4971349069440">+49 (0) 7134 9069 440</a></div>
+      <div class="loc rv d2"><small>Standort</small><h4>München</h4><p>Ihr Ansprechpartner<br>in Bayern</p><a href="mailto:info@kw-homedesign.de">info@kw-homedesign.de</a></div>
+    </div>
+    <div class="cloud"><h5>Für Kunden unterwegs in</h5><div id="cloud"></div></div>
+    <div class="fbig">
+      <div class="lg"><img src="https://kw-homedesign.de/assets/images/5/Logo-a09532eb.png" alt="KW Home Design"></div>
+      <h2>Mit Hand <span class="it red">ans Werk!</span></h2>
+    </div>
+    <div class="fbot"><span>© <span id="yr"></span> KW Home Design GmbH &amp; Co. KG</span><nav><a href="https://kw-homedesign.de/impressum.html">Impressum</a><a href="https://kw-homedesign.de/agb.html">AGB</a><a href="https://kw-homedesign.de/datenschutz.html">Datenschutz</a><a href="mailto:info@kw-homedesign.de">info@kw-homedesign.de</a></nav></div>
+  </div>
+</footer>
+
+<a href="tel:+4974852830609" class="wa" id="callBtn"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><b>Jetzt anrufen</b></a>
+<button class="totop" id="totop" aria-label="Nach oben"><svg class="pr" width="58" height="58"><circle cx="29" cy="29" r="27"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+(function(){
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const B='https://kw-homedesign.de/';
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- Data: 8 services from brand book ---------- */
+const S=[
+ {n:'Malerarbeiten',t:'Wände, Decken und Fassaden in sauber gezogener Linie. Gleichmäßige Flächen, deckende Farbe, haltbare Oberflächen.',l:['Innen- und Außenanstriche','Lackierarbeiten','Tapezieren und Wandgestaltung'],img:'files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png',ic:'<rect x="4" y="3" width="13" height="6" rx="1"/><path d="M17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/>'},
+ {n:'Spachtelarbeiten',t:'Die Basis jeder guten Oberfläche. Ebene Untergründe und glatte Übergänge, auch als dekorative Struktur.',l:['Glätten von Wänden und Decken','Untergrundvorbereitung','Dekorative Spachteltechniken'],img:'files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg',ic:'<path d="M4 6h16l-2 5H6z"/><path d="M12 11v4"/><rect x="10" y="15" width="4" height="6" rx="1"/>'},
+ {n:'Trockenbau',t:'Neue Räume, Nischen und Decken ohne Mauerwerk. Schnell gestellt, sauber verarbeitet, bereit zum Spachteln.',l:['Wände und Vorsatzschalen','Abgehängte Decken','Lichtvouten und Deckenversprünge'],img:'files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG',ic:'<rect x="3" y="4" width="18" height="16"/><path d="M7.5 4v16M12 4v16M16.5 4v16M3 12h18"/>'},
+ {n:'Türeneinbau',t:'Eine Tür muss leicht schließen und genau sitzen. Wir montieren Zarge und Türblatt passgenau.',l:['Innentüren und Zargen','Schiebe- und Funktionstüren','Einstellen und Nacharbeiten'],img:'files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg',ic:'<rect x="6" y="2" width="12" height="20" rx="1"/><rect x="8.5" y="5" width="7" height="6"/><rect x="8.5" y="13" width="7" height="6"/>'},
+ {n:'Bodenbeläge',t:'Böden, die gut aussehen und viel aushalten. Wir bereiten den Untergrund vor und verlegen sauber bis zur Sockelleiste.',l:['Laminat und Vinyl','Parkett','Sockelleisten und Übergänge'],img:'files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg',ic:'<rect x="3" y="5" width="18" height="14"/><path d="M3 9.7h18M3 14.3h18M9 5v4.7M15 9.7v4.6M7 14.3V19M17 14.3V19"/>'},
+ {n:'Fliesenarbeiten',t:'Gerade Fugen, ebene Flächen, dichte Anschlüsse. Fliesen für Bad, Küche, Flur und Terrasse.',l:['Wand- und Bodenfliesen','Bad- und Küchenrenovierung','Verfugen und Abdichten'],img:'files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg',ic:'<rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/>'},
+ {n:'Spanndecken',t:'Eine neue Decke über der alten. Matt, Satin oder Lack, in vielen Farben und auf Wunsch mit passender Beleuchtung.',l:['Satin, Lack, Matt, Akustik','Beleuchtung und Rauchmelder','Einbau innerhalb eines Tages'],img:'assets/images/c/IMG_0673%5B2315%5D-4aa00e5f.JPG',ic:'<path d="M2 6h20l-2 11H4z"/><path d="M2 6l2-2h16l2 2"/><circle cx="8" cy="11" r=".6"/><circle cx="12" cy="11" r=".6"/><circle cx="16" cy="11" r=".6"/>'},
+ {n:'Fenstermontage',t:'Der Einbau entscheidet über Dichtheit und Lebensdauer. Wir setzen Fenster lotrecht und dämmen die Anschlüsse sauber.',l:['Einbau und Austausch','Abdichtung der Anschlüsse','Einstellen und Nacharbeit'],img:'files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg',ic:'<rect x="4" y="3" width="16" height="18"/><path d="M12 3v18M4 12h16"/>'}
+];
+const chk='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>';
+
+/* ---------- Tabs ---------- */
+const tl=$('#tabList'), ts=$('#tabStage');
+S.forEach((s,i)=>{
+  tl.insertAdjacentHTML('beforeend',`<button class="tab-btn${i?'':' on'}" role="tab" data-i="${i}"><span class="num">0${i+1}</span>${s.n}<svg class="ar" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>`);
+  ts.insertAdjacentHTML('beforeend',`<div class="panel${i?'':' on'}" role="tabpanel"><div class="pi"><img src="${B+s.img}" alt="${s.n}" loading="lazy"><span class="big">0${i+1}</span></div><div class="pc"><div><h3>${s.n}</h3><p>${s.t}</p><a href="#anfrage" class="btn btn-red" data-pre="${s.n}" style="margin-top:22px;height:50px">Anfragen <span class="c" style="width:34px;height:34px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div><ul>${s.l.map(x=>`<li>${chk}${x}</li>`).join('')}</ul></div></div>`);
+});
+let ti=0, tTimer;
+function setTab(i){ti=i;$$('.tab-btn').forEach((b,k)=>b.classList.toggle('on',k===i));$$('.panel').forEach((p,k)=>p.classList.toggle('on',k===i));}
+$$('.tab-btn').forEach(b=>{b.addEventListener('click',()=>{setTab(+b.dataset.i);clearInterval(tTimer);});b.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches){setTab(+b.dataset.i);clearInterval(tTimer);}});});
+tTimer=setInterval(()=>setTab((ti+1)%S.length),5000);
+
+/* ---------- Funnel trade tiles ---------- */
+$('#tradeTiles').innerHTML=S.map((s,i)=>`<div class="tile"><input type="checkbox" name="trade" id="tr${i}" value="${s.n}"><label for="tr${i}"><svg viewBox="0 0 24 24">${s.ic}</svg>${s.n}</label></div>`).join('');
+$$('[data-pre]').forEach(a=>a.addEventListener('click',()=>{const c=$$('input[name=trade]').find(x=>x.value===a.dataset.pre);if(c){c.checked=true;sum();}}));
+
+/* ---------- Hero slider ---------- */
+const slides=$$('.slide'), bars=$$('#hBars button'), caps=['Deckendesign · Spanndecke','Deckendesign · Lichtdecke','Deckendesign · Akzentlicht','Bodendesign · Vinyl'];
+let si=0, sTimer;
+function go(i){si=i;slides.forEach((s,k)=>s.classList.toggle('on',k===i));bars.forEach((b,k)=>{b.classList.remove('on');void b.offsetWidth;if(k===i)b.classList.add('on');});$('#hNum').textContent='0'+(i+1);$('#heroCap').textContent=caps[i];clearTimeout(sTimer);sTimer=setTimeout(()=>go((si+1)%slides.length),6000);}
+bars.forEach((b,i)=>b.addEventListener('click',()=>go(i)));go(0);
+
+/* ---------- Char split headline ---------- */
+$$('.chars').forEach(h=>{let d=0;const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return;}const ws=document.createElement('span');ws.style.whiteSpace='nowrap';ws.style.display='inline-block';[...w].forEach(ch=>{const s=document.createElement('span');s.className='ch';s.textContent=ch;s.style.transitionDelay=(d++*0.035+.2)+'s';ws.append(s);});f.append(ws);});c.replaceWith(f);}else walk(c);});walk(h);});
+
+/* ---------- Reveal + counters ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+  $$('[data-c]',e.target).forEach(el=>{const end=+el.dataset.c,t0=performance.now();const f=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);};requestAnimationFrame(f);});}}),{threshold:.12});
+$$('.rv,.chars').forEach(el=>io.observe(el));
+
+/* ---------- Nav: hide on scroll down, sliding pill, active section ---------- */
+const nav=$('#nav'), pill=$('#pill'), links=$$('#navList a');
+function movePill(a){pill.style.left=a.offsetLeft+'px';pill.style.width=a.offsetWidth+'px';}
+let last=0;
+const secs=['top','leistungen','konfigurator','ablauf','referenzen','faq'];
+function onScroll(){
+  const y=scrollY;nav.classList.toggle('hide',y>last&&y>500);last=y;
+  let cur='top';secs.forEach(id=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<innerHeight*.4)cur=id;});
+  links.forEach(a=>{const on=a.getAttribute('href')==='#'+cur;a.classList.toggle('on',on);if(on)movePill(a);});
+  const h=document.documentElement.scrollHeight-innerHeight;
+  $('#totop').classList.toggle('show',y>600);$('#callBtn').classList.toggle('show',y>600);
+  $('#totop .pr circle').style.strokeDashoffset=170-170*(y/h);
+  // timeline progress
+  const tr=$('#tl').getBoundingClientRect();const p=Math.min(Math.max((innerHeight*.75-tr.top)/(tr.height),0),1);
+  $('#tlLine').style.width=p*100+'%';$$('.tl-step').forEach((s,i)=>s.classList.toggle('on',p>=i/4+.05));
+}
+addEventListener('scroll',()=>requestAnimationFrame(onScroll),{passive:true});addEventListener('resize',onScroll);
+window.addEventListener('load',onScroll);onScroll();
+$('#totop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+const mob=$('#mob');$('#burger').addEventListener('click',()=>mob.classList.toggle('open'));$$('#mob a').forEach(a=>a.addEventListener('click',()=>mob.classList.remove('open')));
+
+/* ---------- Configurator ---------- */
+const ceil=$('#room');let cfg={fin:'satin',col:'#f7f6f2',coln:'Weiß',light:'none'};
+const finN={matt:'Matt',satin:'Satin',lack:'Lack',akustik:'Akustik'},lN={none:'',light:' · Spots',stars:' · Sternenhimmel'};
+function paint(){ceil.setAttribute('class','room fin-'+cfg.fin+' l-'+cfg.light);$('#ceilFill').setAttribute('fill',cfg.col);$('#cfgSum').innerHTML=`<small>Ihre Auswahl</small><b>${finN[cfg.fin]} · ${cfg.coln}${lN[cfg.light]}</b>`;}
+$$('#segFin button').forEach(b=>b.onclick=()=>{$$('#segFin button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cfg.fin=b.dataset.v;paint();});
+$$('#segLight button').forEach(b=>b.onclick=()=>{$$('#segLight button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cfg.light=b.dataset.v;paint();});
+$$('#sw button').forEach(b=>b.onclick=()=>{$$('#sw button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cfg.col=b.dataset.v;cfg.coln=b.dataset.n;paint();});
+function area(){const a=Math.max(0,(+$('#cl').value||0)*(+$('#cb').value||0));$('#ca').textContent=a.toFixed(1).replace('.',',')+' m²';return a;}
+$('#cl').oninput=$('#cb').oninput=area;paint();area();
+$('#cfgGo').addEventListener('click',()=>{const c=$('#tr6');c.checked=true;const a=Math.round(area()/5)*5||5;$('#rng').value=Math.min(300,a);$('#rOut').textContent=$('#rng').value+' m²';cfgNote=`Konfigurator: Spanndecke ${finN[cfg.fin]}, ${cfg.coln}${lN[cfg.light]}, ca. ${area().toFixed(1).replace('.',',')} m²`;sum();});
+let cfgNote='';
+
+/* ---------- Gallery ---------- */
+const G=[
+ ['assets/images/8/IMG_20191220_124021%5B2329%5D-375fea05.jpg','Spanndecke','decke'],
+ ['files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg','Vinylboden','boden'],
+ ['assets/images/c/IMG_0673%5B2315%5D-4aa00e5f.JPG','Lichtdecke','decke'],
+ ['files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png','Tapetengestaltung','wand'],
+ ['files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG','Holzdecke','decke'],
+ ['files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg','Laminat','boden'],
+ ['assets/images/3/IMG_20191216_203021%5B2342%5D-fbdc8567.jpg','Akzentbeleuchtung','decke'],
+ ['files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg','Wandverklinkung','wand'],
+ ['files/kwhomedesign/layout/eigenebilder/IMG_0633.JPG','Satin-Spanndecke','decke'],
+ ['files/kwhomedesign/layout/eigenebilder/IMG_0642.JPG','Spanndecke','decke']
+];
+const cat={decke:'Deckendesign',boden:'Bodendesign',wand:'Wanddesign'};
+$('#masonry').innerHTML=G.map((g,i)=>`<figure class="gi rv" data-f="${g[2]}" data-i="${i}"><img src="${B+g[0]}" alt="${g[1]}" loading="lazy"><figcaption class="gc"><b>${g[1]}</b><small>${cat[g[2]]}</small></figcaption></figure>`).join('');
+$$('#masonry .gi').forEach(el=>io.observe(el));
+$$('#filters button').forEach(b=>b.onclick=()=>{$$('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$$('.gi').forEach(g=>g.classList.toggle('hide',b.dataset.f!=='all'&&g.dataset.f!==b.dataset.f));});
+const lb=$('#lb');let li=0;
+function vis(){return $$('.gi:not(.hide)').map(g=>+g.dataset.i);}
+function openLb(i){li=i;$('img',lb).src=B+G[i][0];$('.lbc',lb).textContent=G[i][1]+' · '+cat[G[i][2]];lb.classList.add('open');}
+function step(d){const v=vis();openLb(v[(v.indexOf(li)+d+v.length)%v.length]);}
+$$('.gi').forEach(g=>g.onclick=()=>openLb(+g.dataset.i));
+$('.x',lb).onclick=()=>lb.classList.remove('open');$('.pv',lb).onclick=()=>step(-1);$('.nx',lb).onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open');});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+
+/* ---------- FAQ ---------- */
+$$('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('open');$$('.qa').forEach(x=>x.classList.remove('open'));if(!o)q.classList.add('open');});
+$('.qa').classList.add('open');
+
+/* ---------- Cities ---------- */
+const cities='Böblingen,Sindelfingen,Stuttgart,Rottenburg am Neckar,Herrenberg,Tübingen,Reutlingen,Metzingen,Horb am Neckar,Rottweil,Sulz am Neckar,Oberndorf am Neckar,Trossingen,Villingen-Schwenningen,Konstanz bis in die Schweiz,Heilbronn,Neckarsulm,Lauffen,Ilsfeld,Abstatt,Mundelsheim,Brackenheim,Fellbach,Ludwigsburg,Heidelberg,Sinsheim,Hoffenheim,Mannheim,Bad Rappenau,Bad Friedrichshall,Gundelsheim,Mosbach,Tauberbischofsheim,Boxberg,Bad Mergentheim,Künzelsau,Kupferzell,Crailsheim,Schwäbisch Hall,Öhringen'.split(',');
+$('#cloud').innerHTML=cities.map(c=>`<span>${c}</span>`).join('');
+
+/* ---------- Funnel ---------- */
+let q=1;const T=4;const rng=$('#rng');
+rng.oninput=()=>{$('#rOut').textContent=rng.value+(rng.value==300?'+':'')+' m²';sum();};
+function sum(){
+  const t=$$('input[name=trade]:checked').map(x=>x.value);
+  $('[data-s="1"]').textContent=t.length?t.join(', '):'–';
+  $('[data-s="2"]').textContent=($('input[name=obj]:checked')||{}).value||'–';
+  const w=$('input[name=when]:checked');$('[data-s="3"]').textContent=q>=3||w?rng.value+' m²'+(w?' · '+w.value:''):'–';
+  $('[data-s="4"]').textContent=$('#fName').value||'–';
+}
+$('#fn').addEventListener('change',sum);$('#fn').addEventListener('input',sum);
+function show(n){
+  $$('.fq').forEach(f=>f.classList.toggle('on',+f.dataset.q===n));
+  $$('#fnSteps li').forEach((l,i)=>{l.classList.toggle('on',i+1===n);l.classList.toggle('done',i+1<n);});
+  $('#fnBack').style.visibility=n>1&&n<=T?'visible':'hidden';
+  $('#fnNext span').textContent=n===T?'Anfrage senden':'Weiter';
+  $('#fnNav').style.display=n>T?'none':'flex';$('#fnErr').textContent='';sum();
+}
+function ok(n){
+  const e=m=>{$('#fnErr').textContent=m;return false;};
+  if(n===1&&!$$('input[name=trade]:checked').length)return e('Bitte wählen Sie mindestens ein Gewerk.');
+  if(n===2&&!$('input[name=obj]:checked'))return e('Bitte wählen Sie ein Objekt.');
+  if(n===3&&!$('input[name=when]:checked'))return e('Bitte wählen Sie einen Zeitraum.');
+  if(n===4){if(!$('#fName').value.trim()||!$('#fPlz').value.trim()||!$('#fTel').value.trim())return e('Bitte füllen Sie Name, PLZ/Ort und Telefon aus.');if(!$('#fOk').checked)return e('Bitte bestätigen Sie den Datenschutzhinweis.');}
+  return true;
+}
+$$('input[name=obj]').forEach(r=>r.addEventListener('change',()=>setTimeout(()=>{if(q===2){q=3;show(q);}},300)));
+$('#fnNext').onclick=()=>{if(!ok(q))return;if(q===T)send();q++;show(q);};
+$('#fnBack').onclick=()=>{if(q>1){q--;show(q);}};
+function send(){
+  const d=[['Gewerke',$$('input[name=trade]:checked').map(x=>x.value).join(', ')],['Objekt',$('input[name=obj]:checked').value],['Fläche',rng.value+' m²'],['Zeitraum',$('input[name=when]:checked').value],['Name',$('#fName').value],['PLZ/Ort',$('#fPlz').value],['Telefon',$('#fTel').value],['E-Mail',$('#fMail').value],['Nachricht',$('#fMsg').value]];
+  if(cfgNote)d.push(['Auswahl',cfgNote]);
+  /* TODO (Entwickler): an Backend / Formular-Service anbinden. Fallback: E-Mail-Programm */
+  location.href='mailto:info@kw-homedesign.de?subject='+encodeURIComponent('Projektanfrage über die Website')+'&body='+encodeURIComponent(d.map(x=>x[0]+': '+x[1]).join('\n'));
+}
+show(1);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AW Elektrotechnik — Elektrotechnik aus Meisterhand</title>
+<meta name="description" content="AW Elektrotechnik (Alexander Wurmdobler) — Elektromeisterbetrieb in München & Miltach. Netzwerk- & Sicherheitstechnik, Lichtsysteme, Schaltschrankbau, Kommunikationstechnik und Smart Home." />
+<meta name="theme-color" content="#0d0e12" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="premium/premium.css" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="assets/img/favicon-192.png" />
+</head>
+<body class="is-loading">
+
+<!-- ============ PRELOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="logo-anim"><img src="assets/logos/aw-logo.png" alt="" class="loader-logo" /><img class="logo-spark" src="assets/img/electricity-dark.gif" alt="" /></span>
+    <div class="loader-bar"><span id="loaderBar"></span></div>
+    <div class="loader-meta">
+      <span>Spannung wird aufgebaut</span>
+      <span class="loader-count"><b id="loaderCount">000</b> V</span>
+    </div>
+  </div>
+  <div class="loader-panel p1"></div>
+  <div class="loader-panel p2"></div>
+</div>
+
+<!-- ============ CURSOR ============ -->
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <a href="#top" class="hdr-brand" aria-label="AW Elektrotechnik Startseite">
+    <span class="logo-anim"><img src="assets/logos/aw-logo.png" alt="AW Elektrotechnik" /><img class="logo-spark" src="assets/img/electricity-dark.gif" alt="" aria-hidden="true" /></span>
+    <span>Elektrotechnik<small>Alexander Wurmdobler</small></span>
+  </a>
+  <nav class="hdr-nav" aria-label="Hauptnavigation">
+    <a href="./" class="link-roll"><span data-t="Startseite">Startseite</span></a>
+    <a href="uber-uns/" class="link-roll"><span data-t="Über Uns">Über Uns</span></a>
+    <a href="unsere-dienstleistungen/" class="link-roll"><span data-t="Unsere Dienstleistungen">Unsere Dienstleistungen</span></a>
+    <a href="faq/" class="link-roll"><span data-t="FAQs">FAQs</span></a>
+    <a href="mailto:info@wurmdobler-elektro.de" class="link-roll"><span data-t="Kontakt">Kontakt</span></a>
+  </nav>
+  <div class="hdr-right">
+    <a href="tel:+4917681789504" class="hdr-phone"><i class="live"></i>+49 176 817895 04</a>
+    <a href="mailto:info@wurmdobler-elektro.de" class="btn-pill" data-magnetic>
+      <span>Angebot anfordern</span>
+      <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Fullscreen menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-bg"></div>
+  <div class="menu-inner">
+    <a href="#top" class="menu-brand"><img src="assets/logos/aw-logo.png" alt="AW Elektrotechnik" /><span>Elektrotechnik<small>Alexander Wurmdobler</small></span></a>
+    <nav class="menu-links">
+      <a href="./"><em>01</em><span>Startseite</span></a>
+      <a href="uber-uns/"><em>02</em><span>Über Uns</span></a>
+      <a href="unsere-dienstleistungen/"><em>03</em><span>Unsere Dienstleistungen</span></a>
+      <a href="faq/"><em>04</em><span>FAQs</span></a>
+      <a href="mailto:info@wurmdobler-elektro.de"><em>05</em><span>Kontakt</span></a>
+    </nav>
+    <div class="menu-foot">
+      <a href="tel:+4917681789504">+49 176 817895 04</a>
+      <a href="mailto:info@wurmdobler-elektro.de">info@wurmdobler-elektro.de</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-media">
+    <img src="assets/photos/firmenwagen.jpg" alt="Firmenwagen und Anhänger von AW Elektrotechnik" id="heroImg" />
+    <div class="hero-shade"></div>
+  </div>
+
+  <svg class="hero-circuit" viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true">
+    <path class="trace" d="M-20 640 H340 L420 560 H760 L820 620 H1100 L1180 540 H1620" />
+    <path class="trace t2" d="M-20 720 H220 L300 800 H640 L700 740 H980 L1040 800 H1620" />
+    <path class="pulse" d="M-20 640 H340 L420 560 H760 L820 620 H1100 L1180 540 H1620" />
+    <path class="pulse p2" d="M-20 720 H220 L300 800 H640 L700 740 H980 L1040 800 H1620" />
+  </svg>
+
+  <div class="hero-content">
+    <p class="hero-kicker" data-hero-fade><span class="dot"></span>Elektromeisterbetrieb · München &amp; Miltach</p>
+    <h1 class="hero-title" aria-label="Elektrotechnik aus Meisterhand.">
+      <span class="ln"><span class="lni" data-chars>Elektrotechnik</span></span>
+      <span class="ln"><span class="lni"><em data-chars>aus</em> <span data-chars>Meisterhand</span><span class="red-dot" data-chars>.</span></span></span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-lead" data-hero-fade>Von der Planung über die Installation bis zur Wartung gewährleisten wir den <strong>sicheren, effizienten und zuverlässigen</strong> Betrieb Ihrer Elektroanlagen.</p>
+      <div class="hero-cta" data-hero-fade>
+        <a href="mailto:info@wurmdobler-elektro.de" class="btn-big" data-magnetic data-cursor="Los">
+          <span class="btn-big-fill"></span>
+          <span class="btn-big-txt">Angebot anfordern</span>
+          <span class="btn-big-ico"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a href="#leistungen" class="btn-ghost link-roll"><span data-t="Leistungen entdecken">Leistungen entdecken</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-badge" data-hero-fade aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+      <text><textPath href="#circ">MEISTERBETRIEB • MÜNCHEN • MILTACH • SEIT ÜBER 15 JAHREN • </textPath></text>
+    </svg>
+    <span class="logo-anim"><img src="assets/logos/aw-logo.png" alt="" /><img class="logo-spark" src="assets/img/electricity-dark.gif" alt="" /></span>
+  </div>
+
+  <div class="hero-scroll" data-hero-fade aria-hidden="true">
+    <span>Scroll</span><i></i>
+  </div>
+
+  <ul class="hero-meta" data-hero-fade>
+    <li><b>15+</b> Jahre Erfahrung</li>
+    <li><b>08</b> Leistungsbereiche</li>
+    <li><b>02</b> Standorte in Bayern</li>
+  </ul>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<section class="brands theme-light" aria-label="Partnermarken">
+  <p class="brands-label">Wir arbeiten ausschließlich mit Qualitätsmarken</p>
+  <div class="brands-track">
+    <div class="brands-row">
+      <img src="assets/logos/hager.png" alt="Hager" /><img src="assets/logos/siemens.png" alt="Siemens" /><img src="assets/logos/slv.png" alt="SLV" /><img src="assets/logos/alfa.png" alt="Alfa" />
+      <img src="assets/logos/hager.png" alt="" /><img src="assets/logos/siemens.png" alt="" /><img src="assets/logos/slv.png" alt="" /><img src="assets/logos/alfa.png" alt="" />
+    </div>
+    <div class="brands-row" aria-hidden="true">
+      <img src="assets/logos/hager.png" alt="" /><img src="assets/logos/siemens.png" alt="" /><img src="assets/logos/slv.png" alt="" /><img src="assets/logos/alfa.png" alt="" />
+      <img src="assets/logos/hager.png" alt="" /><img src="assets/logos/siemens.png" alt="" /><img src="assets/logos/slv.png" alt="" /><img src="assets/logos/alfa.png" alt="" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="ueber-uns">
+  <div class="wrap">
+    <p class="eyebrow"><span>01</span> Über uns</p>
+    <p class="manifesto-text" data-scrub-words>AW Elektrotechnik unter der Leitung von Elektromeister Alexander Wurmdobler ist Ihr zuverlässiger Partner für private und gewerbliche Projekte. Wir planen, installieren und warten Elektroanlagen – <span class="hl">sicher, sauber und auf den Punkt.</span></p>
+    <div class="manifesto-sign">
+      <div class="sig-avatar"><img src="assets/photos/alexander.png" alt="Elektromeister Alexander Wurmdobler" /><span class="sig-ring" aria-hidden="true"></span></div>
+      <div><b>Alexander Wurmdobler</b><span>Elektromeister &amp; Inhaber</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPANDING IMAGE ============ -->
+<section class="expand" aria-label="Schaltschrankbau">
+  <div class="expand-pin">
+    <div class="expand-frame" id="expandFrame">
+      <img src="assets/photos/werkstatt.jpg" alt="Sauber verdrahteter Schaltschrank von AW Elektrotechnik" />
+      <div class="expand-shade"></div>
+    </div>
+    <div class="expand-copy">
+      <p class="eyebrow on-dark"><span>✦</span> Handwerk im Detail</p>
+      <h2 class="expand-title"><span class="ln"><span class="lni">Ordnung,</span></span><span class="ln"><span class="lni">die man <em>sieht</em>.</span></span></h2>
+      <p class="expand-sub">Jede Ader beschriftet. Jede Klemme dokumentiert. Schaltschrankbau nach Norm. Qualität, die Jahrzehnte hält.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (horizontal) ============ -->
+<section class="services" id="leistungen">
+  <div class="services-head wrap">
+    <p class="eyebrow"><span>02</span> Unsere Leistungen</p>
+    <h2 class="h2" data-split-lines>Alles, was Strom braucht. <em>Aus einer Hand.</em></h2>
+  </div>
+
+  <div class="hscroll" id="hscroll">
+    <div class="hscroll-track" id="hscrollTrack">
+
+      <article class="svc">
+        <div class="svc-media"><img class="img-top" src="assets/photos/netzwerk-rack.jpg" alt="Techniker mit Glasfaser-Patchkabeln vor Netzwerkschränken" loading="lazy" /></div>
+        <div class="svc-body">
+          <span class="svc-no">01</span>
+          <h3>Netzwerk&shy;technik</h3>
+          <p>Netzwerkinfrastruktur und strukturierte Verkabelung für schnelle, stabile Datenverbindungen.</p>
+          <ul class="tags"><li>LAN</li><li>WLAN</li><li>Verkabelung</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img src="assets/photos/videoueberwachung-abus.jpg" alt="ABUS-Dome-Kamera zur Videoüberwachung an einer Fassade" loading="lazy" /></div>
+        <div class="svc-body">
+          <span class="svc-no">02</span>
+          <h3>Sicherheits&shy;systeme</h3>
+          <p>Einbruchmeldeanlagen, Brandmeldeanlagen und Videoüberwachungssysteme, fachgerecht geplant und normgerecht installiert.</p>
+          <ul class="tags"><li>Alarm</li><li>Brandmelder</li><li>Video</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img src="assets/photos/newservice1.jpeg" alt="Kernbohrung mit Bohrständer und Absaugung in einer Betonwand" loading="lazy" /></div>
+        <div class="svc-body">
+          <span class="svc-no">03</span>
+          <h3>Kern&shy;bohrungen</h3>
+          <p>Kernbohrungen bis 500 mm Durchmesser in Beton, Stahlbeton und Weißen Wannen. Präzise Ausführung auch bei anspruchsvollen baulichen Gegebenheiten.</p>
+          <ul class="tags"><li>Bis Ø 500 mm</li><li>Stahlbeton</li><li>Weiße Wanne</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img class="img-right" src="assets/photos/steckdose-messing.jpg" alt="Messing-Steckdose mit Kippschalter neben einem Designer-Waschtisch" /></div>
+        <div class="svc-body">
+          <span class="svc-no">04</span>
+          <h3>Planung &amp; Ausführung</h3>
+          <p>Elektrotechnische Planung und fachgerechte Umsetzung für Neubau, Sanierung und Erweiterung. Individuell abgestimmt auf die Anforderungen des jeweiligen Projekts.</p>
+          <ul class="tags"><li>Neubau</li><li>Sanierung</li><li>Beratung</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img src="assets/photos/pendelleuchte.jpg" alt="Designer-Pendelleuchte mit mehreren Kugelleuchten im Wohnzimmer" /></div>
+        <div class="svc-body">
+          <span class="svc-no">05</span>
+          <h3>Licht&shy;systeme</h3>
+          <p>Individuell geplante Innen- und Außenbeleuchtung mit dynamischem Lichtmanagement für eine optimale Lichtgestaltung, hohen Komfort und energieeffizienten Betrieb.</p>
+          <ul class="tags"><li>LED</li><li>Lichtsteuerung</li><li>Außenlicht</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img src="assets/photos/unterverteilung-hager.jpg" alt="Neu aufgebaute Unterverteilung mit Hager-Komponenten" /></div>
+        <div class="svc-body">
+          <span class="svc-no">06</span>
+          <h3>Schaltschrank&shy;bau</h3>
+          <p>Individueller Schaltschrankbau. Fachgerecht verdrahtet, strukturiert aufgebaut und sorgfältig dokumentiert für einen sicheren und zuverlässigen Anlagenbetrieb.</p>
+          <ul class="tags"><li>Verteiler</li><li>Verdrahtung</li><li>Hager</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img src="assets/photos/work2.jpeg" alt="Video-Türsprechanlage an Betonwand" /></div>
+        <div class="svc-body">
+          <span class="svc-no">07</span>
+          <h3>Kommunikations&shy;technik</h3>
+          <p>Installation von Gegensprech- und Video-Türsprechanlagen für eine komfortable Kommunikation und zuverlässige Zugangskontrolle.</p>
+          <ul class="tags"><li>Türsprechanlage</li><li>Video</li><li>Gegensprechen</li></ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-media"><img src="assets/photos/work3.jpeg" alt="KNX-Taster an dunkler Wand" /></div>
+        <div class="svc-body">
+          <span class="svc-no">08</span>
+          <h3>Smart Home Systeme</h3>
+          <p>KNX-basierte Gebäudesteuerung für die intelligente Vernetzung von Beleuchtung, Jalousien, Temperatur und individuellen Szenen.</p>
+          <ul class="tags"><li>KNX</li><li>Automation</li><li>Komfort</li></ul>
+        </div>
+      </article>
+
+      <article class="svc svc-more">
+        <div class="svc-body">
+          <span class="svc-no">+</span>
+          <h3>Und außerdem</h3>
+          <ul class="more-list">
+            <li>E-Ladepunkte inkl. Anmeldung</li>
+            <li>E-Check der Anlage &amp; Geräte</li>
+            <li>Potentialausgleiche</li>
+            <li>Innen- &amp; Außenbeleuchtung</li>
+            <li>Renovierung &amp; Neuinstallation</li>
+          </ul>
+          <a href="mailto:info@wurmdobler-elektro.de" class="btn-pill is-light" data-magnetic><span>Projekt anfragen</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+    <div class="hscroll-progress"><span id="hscrollBar"></span></div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><b data-count="15">0</b><i>+</i><span>Jahre Erfahrung</span></div>
+    <div class="stat"><b data-count="500">0</b><i>+</i><span>umgesetzte Projekte</span></div>
+    <div class="stat"><b data-count="8">0</b><i></i><span>Leistungsbereiche</span></div>
+    <div class="stat"><b data-count="100">0</b><i>%</i><span>Meisterqualität</span></div>
+  </div>
+</section>
+
+<!-- ============ LIGHT (interactive) ============ -->
+<section class="light" id="licht">
+  <div class="light-stage" id="lightStage" data-cursor="Licht">
+    <img class="light-img" src="assets/photos/homepic.jpeg" alt="Wohnhaus mit stimmungsvoller Außenbeleuchtung bei Nacht" />
+    <div class="light-mask" id="lightMask"></div>
+    <div class="light-copy">
+      <p class="eyebrow on-dark"><span>03</span> Lichtsysteme</p>
+      <h2 class="h2 light-title">Licht, das Räume <em>verwandelt</em>.</h2>
+      <p class="light-sub">Bewegen Sie den Cursor oder schalten Sie das Licht ein.</p>
+      <button class="switch" id="lightSwitch" role="switch" aria-checked="false" aria-label="Licht einschalten">
+        <span class="switch-track"><span class="switch-knob"></span></span>
+        <span class="switch-label"><span class="off">Aus</span><span class="on">An</span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIGHT THEME BLOCK ============ -->
+<div class="theme-light light-block">
+
+<!-- ============ PARTNER ============ -->
+<section class="partner" id="partner">
+  <div class="wrap partner-grid">
+    <div class="partner-copy">
+      <p class="eyebrow"><span>04</span> AW Elektrotechnik</p>
+      <h2 class="h2" data-split-lines>Der perfekte Partner für Ihr <em>Vorhaben</em>.</h2>
+      <p class="partner-lead">AW Elektrotechnik bietet ein umfassendes Leistungsspektrum im Bereich der Elektrotechnik. Ob Neuinstallation, Reparatur oder Wartung, wir stehen Ihnen mit fachlicher Kompetenz und zuverlässiger Ausführung zur Seite.</p>
+
+      <div class="ptabs" role="tablist" aria-label="Leistungsbereiche">
+        <button class="ptab is-active" role="tab" aria-selected="true" aria-controls="pane-gewerbe" id="tab-gewerbe" data-pane="0">Für Gewerbekunden</button>
+        <button class="ptab" role="tab" aria-selected="false" aria-controls="pane-haushalt" id="tab-haushalt" data-pane="1">Für Privatkunden</button>
+        <span class="ptab-ind" aria-hidden="true"></span>
+      </div>
+
+      <div class="ppanes">
+        <ul class="ppane is-active" id="pane-gewerbe" role="tabpanel" aria-labelledby="tab-gewerbe">
+          <li>Erstellen von Netzwerkinfrastruktur</li>
+          <li>Installation von Innen- und Außenbeleuchtung</li>
+          <li>Installation von E-Ladepunkten und deren Anmeldung</li>
+          <li>E-Check der elektrischen Anlage und deren Geräte</li>
+          <li>Erstellen von Potentialausgleichen</li>
+          <li>Renovierung oder Neuinstallation der elektrischen Anlage</li>
+          <li>Installation von Überspannungsschutz</li>
+          <li>Erstellen von intelligenten Bussystemen (KNX)</li>
+          <li>Kernbohrungen bis 500 mm Durchmesser</li>
+        </ul>
+        <ul class="ppane" id="pane-haushalt" role="tabpanel" aria-labelledby="tab-haushalt" hidden>
+          <li>Lieferung und Installation von Lichtsystemen</li>
+          <li>Austausch von Elektrogeräten</li>
+          <li>Renovierung von Schaltschränken &amp; Zählerschränken</li>
+          <li>Alarm-, Video- &amp; Brandmeldeanlagen</li>
+          <li>Audio- &amp; Videosprechanlagen</li>
+          <li>Smart-Home-Steuerungen</li>
+          <li>Errichten eines stabilen Netzwerks für Ihr Zuhause</li>
+          <li>Kernbohrungen für PV, Wärmepumpe &amp; Klimagerät</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="partner-visual">
+      <div class="pimgs">
+        <img class="pimg is-active" src="assets/photos/about.png" alt="Große Elektroverteilung mit Schaltschränken in einem Gewerbeobjekt" loading="lazy" />
+        <img class="pimg" src="assets/photos/pv-speicher-fronius.jpg" alt="Fronius-Wechselrichter mit Batteriespeicher im Hausanschlussraum" loading="lazy" />
+      </div>
+      <div class="pfloat">
+        <span class="pfloat-ico"><svg viewBox="0 0 32 32"><path d="M26.9 15.7c-.1-.4-.5-.7-.9-.7h-6l3.9-11.7c.1-.4 0-.9-.4-1.1-.4-.3-.8-.2-1.2 0l-17 13c-.3.3-.5.7-.3 1.1.2.4.6.7 1 .7h6L8.1 28.7c-.1.4 0 .9.4 1.1.1.1.3.2.5.2s.4-.1.6-.2l17-13c.3-.3.5-.7.3-1.1z"/></svg></span>
+        <div><b>Alles aus einer Hand</b><span>Planung · Montage · Wartung</span></div>
+      </div>
+      <div class="pcount"><b id="pCountNow">01</b><span>/ 02</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORKS ============ -->
+<section class="works" id="arbeiten">
+  <div class="wrap works-head">
+    <div>
+      <p class="eyebrow"><span>05</span> Referenzen</p>
+      <h2 class="h2" data-split-lines>Ein Auszug unserer <em>Arbeiten</em>.</h2>
+    </div>
+    <p class="works-lead">AW Elektrotechnik verfügt über umfangreiche Projekterfahrung und realisiert elektrotechnische Lösungen für unterschiedlichste Anforderungen.</p>
+  </div>
+
+  <div class="works-cols wrap">
+    <div class="wcol" data-speed="-60">
+      <figure class="work"><img src="assets/photos/work4.jpeg" alt="Treppenhaus mit LED-Stufenlicht" loading="lazy" /><figcaption><span>Lichtsysteme</span><b>Stufenbeleuchtung</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/homepic.jpeg" alt="Wohnbereich mit Treppe und Designer-Pendelleuchte" loading="lazy" /><figcaption><span>Lichtsysteme</span><b>LED-Ambientelicht</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/pv-dach.jpg" alt="Photovoltaikanlage auf einem Ziegeldach" loading="lazy" /><figcaption><span>Photovoltaik</span><b>PV-Anlage</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/aussenleuchte-garage.jpg" alt="Außenwandleuchte mit farbigem Licht über einem Garagentor" loading="lazy" /><figcaption><span>Außenbeleuchtung</span><b>Fassadenlicht</b></figcaption></figure>
+    </div>
+    <div class="wcol" data-speed="60">
+      <figure class="work"><img src="assets/photos/work1.jpeg" alt="Schaltschrank" loading="lazy" /><figcaption><span>Schaltschrankbau</span><b>Zählerschrank</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/bar-billard-licht.jpg" alt="Partyraum mit LED-beleuchteter Bar und Billardleuchten" loading="lazy" /><figcaption><span>Lichtsysteme</span><b>Bar &amp; Billardraum</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/pv-speicher-fronius.jpg" alt="Fronius-Wechselrichter mit Batteriespeicher" loading="lazy" /><figcaption><span>Photovoltaik</span><b>Wechselrichter &amp; Speicher</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/dusche-led-pink.jpg" alt="Dusche mit farbiger LED-Lichtleiste" loading="lazy" /><figcaption><span>Lichtsysteme</span><b>RGB-Licht im Bad</b></figcaption></figure>
+    </div>
+    <div class="wcol" data-speed="-30">
+      <figure class="work"><img src="assets/photos/work5.jpeg" alt="Steckdose in Klinkerwand" loading="lazy" /><figcaption><span>Installation</span><b>Steckdose in Klinkerwand</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/steckdose-messing.jpg" alt="Messing-Steckdose neben einem Designer-Waschtisch" loading="lazy" /><figcaption><span>Lichtsysteme</span><b>Badbeleuchtung</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/work2.jpeg" alt="Türsprechanlage" loading="lazy" /><figcaption><span>Kommunikation</span><b>Video-Türstation</b></figcaption></figure>
+      <figure class="work"><img src="assets/photos/garten-baumstrahler.jpg" alt="Olivenbaum im Garten, von unten mit farbigem LED-Strahler beleuchtet" loading="lazy" /><figcaption><span>Außenbeleuchtung</span><b>Gartenlicht</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Kinetic strip -->
+<div class="kinetic" aria-hidden="true">
+  <div class="kinetic-row" data-dir="1"><span>Netzwerktechnik <i>✦</i> Sicherheitssysteme <i>✦</i> Lichtsysteme <i>✦</i> Schaltschrankbau <i>✦</i> </span><span>Netzwerktechnik <i>✦</i> Sicherheitssysteme <i>✦</i> Lichtsysteme <i>✦</i> Schaltschrankbau <i>✦</i> </span></div>
+  <div class="kinetic-row outline" data-dir="-1"><span>Smart Home <i>✦</i> Kommunikationstechnik <i>✦</i> Kernbohrungen <i>✦</i> E-Mobilität <i>✦</i> E-Check <i>✦</i> </span><span>Smart Home <i>✦</i> Kommunikationstechnik <i>✦</i> Kernbohrungen <i>✦</i> E-Mobilität <i>✦</i> E-Check <i>✦</i> </span></div>
+</div>
+
+</div><!-- /light block -->
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="ablauf">
+  <div class="process-bg" aria-hidden="true"></div>
+  <div class="wrap process-grid">
+    <div class="process-sticky">
+      <p class="eyebrow"><span>06</span> Ablauf</p>
+      <h2 class="h2" data-split-lines>Transparent in <em>vier Schritten</em>.</h2>
+      <p class="process-lead">Klare Kommunikation, feste Ansprechpartner und ein Ergebnis, auf das Sie sich verlassen können.</p>
+    </div>
+    <ol class="steps" id="steps">
+      <li class="step-line" aria-hidden="true"><span id="stepFill"></span></li>
+      <li class="step"><span class="step-n">01</span><div><h3>Beratung</h3><p>Wir hören Ihnen zu, analysieren die Gegebenheiten vor Ort und beraten Sie ehrlich zu den passenden Lösungen.</p></div></li>
+      <li class="step"><span class="step-n">02</span><div><h3>Planung</h3><p>Maßgeschneidertes Konzept inklusive transparentem Angebot.</p></div></li>
+      <li class="step"><span class="step-n">03</span><div><h3>Ausführung</h3><p>Fachgerechte Installation, saubere Ausführung und zuverlässige Einhaltung vereinbarter Termine.</p></div></li>
+      <li class="step"><span class="step-n">04</span><div><h3>Wartung</h3><p>Fachgerechte Einweisung, vollständige Dokumentation und zuverlässiger Service. Wir sind auch nach Projektabschluss für Sie da.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ LOCATIONS ============ -->
+<section class="locs theme-light" id="standorte">
+  <div class="wrap">
+    <p class="eyebrow"><span>07</span> Standorte</p>
+    <h2 class="h2" data-split-lines>Zwei Standorte. <em>Ein Anspruch.</em></h2>
+    <div class="locs-grid">
+      <article class="loc">
+        <div class="loc-map" data-map="https://maps.google.com/maps?q=Taulerstra%C3%9Fe+24,+81739+M%C3%BCnchen&amp;z=14&amp;output=embed">
+          <img src="assets/photos/map-muenchen.jpg" alt="Kartenausschnitt München" loading="lazy" />
+          <span class="loc-pin" aria-hidden="true"></span>
+          <button class="loc-map-btn" type="button"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Interaktive Karte laden</button>
+          <small class="loc-map-note">Beim Laden werden Daten an Google übertragen.</small>
+        </div>
+        <div class="loc-top"><span class="loc-status" data-open-status>—</span><span class="loc-time" data-clock>--:--</span></div>
+        <h3>München</h3>
+        <p class="loc-addr">Taulerstraße 24<br>81739 München</p>
+        <p class="loc-desc">Umfassende Elektroinstallationsleistungen in der Region München und im Umland. Mit Fachkompetenz und Erfahrung setzen wir Ihre Projekte zuverlässig um.</p>
+        <div class="loc-hours">
+          <p><b>Öffnungszeiten</b><span>Mo – Fr: 08:00 – 17:00 Uhr</span><span>Sa &amp; So: geschlossen</span></p>
+          <p class="loc-reach"><b>Telefonische Erreichbarkeit</b><span>Am besten erreichen Sie uns telefonisch donnerstags und freitags von 10:00 bis 15:00 Uhr.</span></p>
+        </div>
+        <div class="loc-foot">
+          <div class="loc-contact"><b>Kontakt</b><a href="mailto:info@wurmdobler-elektro.de"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@wurmdobler-elektro.de</a><a href="tel:+4917681789504"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+49 176 817895 04</a></div>
+          <a href="https://maps.google.com/?q=Taulerstra%C3%9Fe+24,+81739+M%C3%BCnchen" target="_blank" rel="noopener" class="loc-go" data-magnetic aria-label="Route nach München"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
+      <article class="loc">
+        <div class="loc-map" data-map="https://maps.google.com/maps?q=Wilhelmstra%C3%9Fe+2,+93468+Miltach&amp;z=14&amp;output=embed">
+          <img src="assets/photos/map-miltach.jpg" alt="Kartenausschnitt Miltach" loading="lazy" />
+          <span class="loc-pin" aria-hidden="true"></span>
+          <button class="loc-map-btn" type="button"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Interaktive Karte laden</button>
+          <small class="loc-map-note">Beim Laden werden Daten an Google übertragen.</small>
+        </div>
+        <div class="loc-top"><span class="loc-status" data-open-status>—</span><span class="loc-time" data-clock>--:--</span></div>
+        <h3>Miltach</h3>
+        <p class="loc-addr">Wilhelmstraße 2<br>93468 Miltach</p>
+        <p class="loc-desc">Ihr zuverlässiger Partner für professionelle Elektrotechniklösungen in der Region und im gesamten Umland.</p>
+        <div class="loc-hours">
+          <p><b>Öffnungszeiten</b><span>Mo – Fr: 08:00 – 17:00 Uhr</span><span>Sa &amp; So: geschlossen</span></p>
+          <p class="loc-reach"><b>Telefonische Erreichbarkeit</b><span>Am besten erreichen Sie uns telefonisch donnerstags und freitags von 10:00 bis 15:00 Uhr.</span></p>
+        </div>
+        <div class="loc-foot">
+          <div class="loc-contact"><b>Kontakt</b><a href="mailto:info@wurmdobler-elektro.de"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@wurmdobler-elektro.de</a><a href="tel:+4917681789504"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+49 176 817895 04</a></div>
+          <a href="https://maps.google.com/?q=Wilhelmstra%C3%9Fe+2,+93468+Miltach" target="_blank" rel="noopener" class="loc-go" data-magnetic aria-label="Route nach Miltach"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta" id="kontakt">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="wrap cta-inner">
+    <p class="eyebrow on-dark"><span>08</span> Kontakt</p>
+    <h2 class="cta-title">
+      <span class="ln"><span class="lni">Bringen wir Ihr</span></span>
+      <span class="ln"><span class="lni">Projekt <em>ans Netz</em>.</span></span>
+    </h2>
+    <div class="cta-row">
+      <a href="mailto:info@wurmdobler-elektro.de" class="cta-orb" data-magnetic="0.5">
+        <span class="cta-orb-txt">Angebot<br>anfordern</span>
+        <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <div class="cta-contacts">
+        <a href="tel:+4917681789504" class="cta-line"><span>Telefon</span><b>+49 176 817895 04</b></a>
+        <a href="mailto:info@wurmdobler-elektro.de" class="cta-line"><span>E-Mail</span><b>info@wurmdobler-elektro.de</b></a>
+        <p class="cta-note">Unverbindlich anfragen – wir melden uns zeitnah.</p>
+        <p class="cta-note cta-hours">Mo – Fr 08:00 – 17:00 Uhr · Telefonisch am besten Do &amp; Fr, 10:00 – 15:00 Uhr</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top ftr-top-5">
+      <div class="ftr-brand">
+        <a href="./" class="ftr-lockup" aria-label="AW Elektrotechnik – Startseite">
+          <span class="logo-anim"><img src="assets/logos/aw-logo.png" alt="AW Elektrotechnik" /><img class="logo-spark" src="assets/img/electricity-dark.gif" alt="" aria-hidden="true" /></span>
+          <span class="ftr-word">Elektrotechnik<small>Alexander Wurmdobler</small></span>
+        </a>
+        <p>Ihr zuverlässiger Partner für Elektroprojekte im privaten und gewerblichen Bereich, von der Planung bis zur fachgerechten Umsetzung.</p>
+      </div>
+      <div><h4>Leistungen</h4><ul><li><a href="unsere-dienstleistungen/#gebaeudeautomation">Gebäudeautomation</a></li><li><a href="unsere-dienstleistungen/#lichtsysteme">Lichtsysteme</a></li><li><a href="unsere-dienstleistungen/#netzwerktechnik">Netzwerktechnik</a></li><li><a href="unsere-dienstleistungen/#sicherheitstechnik">Sicherheitstechnik</a></li><li><a href="unsere-dienstleistungen/#schaltschrankbau">Schaltschrankbau</a></li><li><a href="unsere-dienstleistungen/#kernbohrungen">Kernbohrungen</a></li></ul></div>
+      <div><h4>Seiten</h4><ul><li><a href="./">Startseite</a></li><li><a href="uber-uns/">Über uns</a></li><li><a href="unsere-dienstleistungen/">Dienstleistungen</a></li><li><a href="faq/">FAQ</a></li><li><a href="mailto:info@wurmdobler-elektro.de">Kontakt</a></li></ul></div>
+      <div><h4>Rechtliches</h4><ul><li><a href="impressum/">Impressum</a></li><li><a href="agb/">AGB</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="widerrufsbelehrung/">Widerrufsbelehrung</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul class="ftr-contact"><li><svg class="ftr-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+4917681789504">+49 176 817895 04</a></li><li><svg class="ftr-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@wurmdobler-elektro.de">info@wurmdobler-elektro.de</a></li><li><svg class="ftr-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Taulerstraße 24, 81739 München<br />Wilhelmstraße 2, 93468 Miltach</span></li><li><svg class="ftr-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Öffnungszeiten</b>Mo – Fr: 08:00 – 17:00</span></li><li><svg class="ftr-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><b>Telefonisch erreichbar</b>Do &amp; Fr: 10:00 – 15:00</span></li></ul></div>
+    </div>
+    <div class="ftr-mega" aria-hidden="true"><span>WURMDOBLER</span></div>
+    <div class="ftr-bottom">
+      <p>© <span id="year"></span> AW Elektrotechnik · Alexander Wurmdobler</p>
+      <a href="#top" class="to-top link-roll"><span data-t="Nach oben ↑">Nach oben ↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="premium/premium.js"></script>
+</body>
+</html>

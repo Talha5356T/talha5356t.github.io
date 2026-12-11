@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KW Home Design – Renovierung, Innenausbau &amp; Modernisierung aus einer Hand</title>
+<meta name="description" content="KW Home Design: Malerarbeiten, Spachtelarbeiten, Trockenbau, Türeneinbau, Bodenbeläge, Fliesenarbeiten, Spanndecken und Fenstermontage – acht Gewerke, ein Ansprechpartner. Standorte in Empfingen, Lehrensteinsfeld und München.">
+<link rel="icon" href="https://kw-homedesign.de/files/kwhomedesign/icons/small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#DA1522;
+  --red-dark:#B3101B;
+  --black:#0A0A0A;
+  --ink:#1b1b1b;
+  --lime:#F4F1EC;      /* Kalkweiß */
+  --sand:#D9D2C8;
+  --white:#FFFFFF;
+  --muted:#6b665f;
+  --line:rgba(10,10,10,.12);
+  --serif:'Playfair Display', Georgia, serif;
+  --sans:'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --radius:18px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --max:1320px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--lime);color:var(--ink);line-height:1.65;font-size:17px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{max-width:var(--max);margin:0 auto;padding:0 32px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--red);transform:skewY(-28deg)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.015em;color:var(--black)}
+h2{font-size:clamp(38px,5vw,68px)}
+h2 em,h1 em{font-style:italic;color:var(--red);font-weight:400}
+.lead{font-size:19px;color:var(--muted);max-width:560px}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;border-radius:100px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;transition:all .4s var(--ease);position:relative;overflow:hidden;isolation:isolate}
+.btn-red{background:var(--red);color:#fff}
+.btn-red::after{content:"";position:absolute;inset:0;background:var(--black);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1;border-radius:inherit}
+.btn-red:hover::after{transform:translateY(0)}
+.btn-ghost{border:1.5px solid var(--black);color:var(--black)}
+.btn-ghost:hover{background:var(--black);color:#fff}
+.btn .arr{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;transition:transform .4s var(--ease)}
+.btn-ghost .arr{background:rgba(10,10,10,.08)}
+.btn:hover .arr{transform:rotate(-45deg)}
+
+/* ---------- Scroll progress ---------- */
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;z-index:200}
+
+/* ---------- Header ---------- */
+.topbar{background:var(--black);color:rgba(255,255,255,.75);font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;height:40px;gap:20px}
+.topbar a:hover{color:#fff}
+.topbar .tb-left{display:flex;gap:28px}
+.topbar .tb-right{color:#fff;font-weight:500;letter-spacing:.04em}
+.topbar .tb-right span{color:var(--red)}
+header.nav{position:sticky;top:0;z-index:100;background:rgba(244,241,236,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:all .4s var(--ease)}
+header.nav.scrolled{border-color:var(--line);box-shadow:0 10px 40px -20px rgba(0,0,0,.18)}
+header.nav .container{display:flex;align-items:center;justify-content:space-between;height:92px;transition:height .4s var(--ease)}
+header.nav.scrolled .container{height:72px}
+.logo img{height:56px;width:auto;transition:height .4s var(--ease)}
+header.nav.scrolled .logo img{height:46px}
+.menu{display:flex;gap:36px;align-items:center}
+.menu a{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;position:relative;padding:6px 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.menu a:hover::after,.menu a.active::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{padding:13px 22px}
+.burger{display:none;width:44px;height:44px;border-radius:50%;background:var(--black);position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:#fff;transition:all .3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:26px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:70px 0 110px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,96px);margin:22px 0 28px}
+.rotator{display:inline-block;position:relative;height:1.12em;vertical-align:bottom;overflow:hidden;min-width:4ch}
+.rotator span{display:block;font-style:italic;color:var(--red);font-weight:400;transform:translateY(110%);opacity:0;position:absolute;left:0;top:0;white-space:nowrap;transition:transform .8s var(--ease),opacity .8s var(--ease)}
+.rotator span.in{transform:translateY(0);opacity:1;position:relative}
+.rotator span.out{transform:translateY(-110%);opacity:0}
+.hero .lead{margin-bottom:40px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.hero-trust{display:flex;gap:36px;margin-top:56px;padding-top:30px;border-top:1px solid var(--line)}
+.hero-trust div{font-size:14px;color:var(--muted);line-height:1.4}
+.hero-trust strong{display:block;font-family:var(--serif);font-size:34px;color:var(--black);font-weight:500;margin-bottom:4px}
+.hero-visual{position:relative;height:640px}
+.hv-main{position:absolute;right:0;top:0;width:82%;height:84%;border-radius:200px 200px var(--radius) var(--radius);overflow:hidden}
+.hv-main img,.hv-small img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+.hv-small{position:absolute;left:0;bottom:0;width:46%;height:44%;border-radius:var(--radius);overflow:hidden;border:8px solid var(--lime);box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+.float-card{position:absolute;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 24px 50px -20px rgba(0,0,0,.3);display:flex;align-items:center;gap:14px;font-size:14px;line-height:1.3;z-index:3;animation:floaty 6s ease-in-out infinite}
+.float-card .ic{width:44px;height:44px;border-radius:12px;background:var(--red);color:#fff;display:grid;place-items:center;flex-shrink:0}
+.float-card strong{display:block;font-size:15px;color:var(--black)}
+.float-card small{color:var(--muted)}
+.fc-1{top:56px;left:2%}
+.fc-2{bottom:120px;right:-10px;animation-delay:-3s}
+.fc-3{top:46%;left:38%;background:var(--black);color:#fff;animation-delay:-1.5s;padding:14px 18px}
+.fc-3 strong{color:#fff}
+.fc-3 small{color:rgba(255,255,255,.6)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.roof-line{position:absolute;width:420px;height:2px;background:var(--red);transform:rotate(-28deg);opacity:.9}
+.hero .roof-line{right:-80px;top:40px}
+.scroll-hint{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.scroll-hint .mouse{width:24px;height:38px;border:1.5px solid var(--muted);border-radius:14px;position:relative}
+.scroll-hint .mouse::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;border-radius:2px;background:var(--red);transform:translateX(-50%);animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:1;top:7px}100%{opacity:0;top:20px}}
+
+/* ---------- Marquee ---------- */
+.marquee{background:var(--black);color:#fff;padding:30px 0;overflow:hidden;position:relative;transform:rotate(-1.5deg);margin:0 -20px;z-index:2}
+.marquee-track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-item{display:flex;align-items:center;gap:40px;padding-right:40px;font-family:var(--serif);font-size:clamp(30px,4vw,54px);font-weight:400;white-space:nowrap}
+.marquee-item:nth-child(even){font-style:italic;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.75)}
+.marquee-item .dot{width:16px;height:16px;background:var(--red);clip-path:polygon(50% 0,100% 100%,0 100%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marquee.light{background:var(--red);transform:rotate(1.2deg);margin-top:-14px;z-index:1;padding:18px 0}
+.marquee.light .marquee-track{animation-direction:reverse;animation-duration:50s}
+.marquee.light .marquee-item{font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.marquee.light .marquee-item:nth-child(even){color:#fff;-webkit-text-stroke:0;font-style:normal}
+.marquee.light .dot{width:8px;height:8px;background:#fff;border-radius:50%;clip-path:none}
+
+
+/* ---------- Ein Betrieb – icon strip ---------- */
+.trades{padding:110px 0 30px}
+.trades-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.trades-head h2{font-size:clamp(32px,3.6vw,50px)}
+.trade-grid{display:grid;grid-template-columns:repeat(8,1fr)}
+.trade{padding:38px 18px 34px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px;position:relative;transition:background .4s var(--ease)}
+.trade:last-child{border-right:none}
+.trade svg{width:46px;height:46px;stroke:var(--black);transition:stroke .4s,transform .5s var(--ease)}
+.trade b{font-size:15px;font-weight:600;color:var(--black)}
+.trade small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:6px;line-height:1.45}
+.trade .tn{font-family:var(--serif);font-style:italic;color:var(--red);font-size:14px;position:absolute;top:14px;right:16px}
+.trade::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.trade:hover{background:#fff}
+.trade:hover svg{stroke:var(--red);transform:translateY(-6px)}
+.trade:hover::after{transform:scaleX(1)}
+@media (max-width:1100px){.trade-grid{grid-template-columns:repeat(4,1fr)}.trade:nth-child(4){border-right:none}.trade:nth-child(-n+4){border-bottom:1px solid var(--line)}}
+@media (max-width:640px){.trade-grid{grid-template-columns:repeat(2,1fr)}.trade:nth-child(even){border-right:none}.trade:nth-child(odd){border-right:1px solid var(--line)}.trade:nth-child(-n+6){border-bottom:1px solid var(--line)}}
+
+/* ---------- About ---------- */
+section{position:relative}
+.about{padding:100px 0 120px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}
+.about-left{position:sticky;top:130px}
+.about h2{margin:22px 0 30px}
+.about p{color:var(--muted);margin-bottom:22px}
+.quote{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.35;color:var(--black);border-left:3px solid var(--red);padding-left:24px;margin:40px 0}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.value{background:#fff;border-radius:var(--radius);padding:30px 28px;transition:all .5s var(--ease);border:1px solid transparent;position:relative;overflow:hidden}
+.value::before{content:"";position:absolute;right:-30px;top:-30px;width:80px;height:80px;background:var(--red);clip-path:polygon(50% 0,100% 100%,0 100%);opacity:0;transform:translateY(20px);transition:all .5s var(--ease)}
+.value:hover{transform:translateY(-6px);border-color:var(--line);box-shadow:0 30px 50px -30px rgba(0,0,0,.25)}
+.value:hover::before{opacity:.12;transform:none}
+.value .num{font-family:var(--serif);font-size:15px;color:var(--red);font-style:italic}
+.value h3{font-size:24px;margin:14px 0 8px}
+.value p{margin:0;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:40px 30px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat .n{font-family:var(--serif);font-size:clamp(48px,5vw,76px);line-height:1;color:var(--black)}
+.stat .n sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:4px}
+.stat p{color:var(--muted);font-size:15px;margin-top:10px}
+
+/* ---------- Services ---------- */
+.services{background:var(--black);color:#fff;padding:140px 0;border-radius:40px 40px 0 0}
+.services h2{color:#fff}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:70px;flex-wrap:wrap}
+.services .sec-head .lead{color:rgba(255,255,255,.6)}
+.svc-list{border-top:1px solid rgba(255,255,255,.14)}
+.svc{display:grid;grid-template-columns:90px 1.1fr 1.3fr 60px;gap:30px;align-items:center;padding:34px 0;border-bottom:1px solid rgba(255,255,255,.14);position:relative;cursor:pointer;transition:padding .5s var(--ease)}
+.svc::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(218,21,34,.14),transparent 70%);opacity:0;transition:opacity .5s}
+.svc:hover::before{opacity:1}
+.svc:hover{padding-left:20px}
+.svc .idx{font-family:var(--serif);font-style:italic;color:var(--red);font-size:20px}
+.svc h3{color:#fff;font-size:clamp(28px,3vw,42px);transition:color .4s}
+.svc .desc{color:rgba(255,255,255,.6);font-size:15px}
+.svc .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.svc .tags span{font-size:12px;border:1px solid rgba(255,255,255,.2);border-radius:100px;padding:5px 12px;color:rgba(255,255,255,.8)}
+.svc .go{width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;transition:all .4s var(--ease)}
+.svc:hover .go{background:var(--red);border-color:var(--red);transform:rotate(-45deg)}
+.svc-preview{position:fixed;width:300px;height:210px;border-radius:16px;overflow:hidden;pointer-events:none;z-index:90;opacity:0;transform:translate(-50%,-50%) scale(.7) rotate(-6deg);transition:opacity .35s,transform .45s var(--ease)}
+.svc-preview.show{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-4deg)}
+.svc-preview img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- Spanndecken feature (sticky) ---------- */
+.feature{padding:150px 0;background:var(--lime)}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.feature-sticky{position:sticky;top:110px;height:calc(100vh - 150px);min-height:520px;border-radius:var(--radius);overflow:hidden}
+.feature-sticky img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .9s var(--ease),transform 1.4s var(--ease)}
+.feature-sticky img.on{opacity:1;transform:scale(1)}
+.feature-sticky .label{position:absolute;left:24px;bottom:24px;background:rgba(10,10,10,.75);backdrop-filter:blur(8px);color:#fff;padding:12px 18px;border-radius:100px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;z-index:2}
+.feature-sticky .badge{position:absolute;right:24px;top:24px;width:130px;height:130px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;z-index:2;animation:spin 20s linear infinite}
+.feature-sticky .badge svg{position:absolute;inset:0}
+.feature-sticky .badge b{font-family:var(--serif);font-size:38px;line-height:1;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.feature-steps .fstep{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .6s}
+.feature-steps .fstep.active{opacity:1}
+.feature-steps .fstep:first-child{min-height:auto;padding-bottom:10vh;opacity:1}
+.fstep h3{font-size:clamp(30px,3.2vw,46px);margin:16px 0 18px}
+.fstep p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{padding:10px 18px;border-radius:100px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;transition:all .3s}
+.chips span:hover{background:var(--black);color:#fff;transform:translateY(-3px)}
+.check{list-style:none;margin-top:24px}
+.check li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center}
+.check li::before{content:"";width:10px;height:10px;background:var(--red);clip-path:polygon(50% 0,100% 100%,0 100%);flex-shrink:0}
+
+/* ---------- Process (stacked sticky cards) ---------- */
+.process{padding:140px 0 160px;background:var(--sand)}
+.process .sec-head .lead{color:var(--muted)}
+.stack{position:relative}
+.pcard{position:sticky;background:var(--lime);border-radius:28px;padding:56px;display:grid;grid-template-columns:auto 1fr 1fr;gap:60px;align-items:center;margin-bottom:40px;box-shadow:0 -20px 60px -30px rgba(0,0,0,.25);min-height:340px;transform-origin:top center}
+.pcard:nth-child(1){top:120px}
+.pcard:nth-child(2){top:145px}
+.pcard:nth-child(3){top:170px}
+.pcard:nth-child(4){top:195px;background:var(--black);color:#fff}
+.pcard:nth-child(4) h3{color:#fff}
+.pcard:nth-child(4) p{color:rgba(255,255,255,.65)}
+.pcard .pn{font-family:var(--serif);font-size:clamp(90px,11vw,170px);line-height:.85;color:transparent;-webkit-text-stroke:1.5px var(--red);font-style:italic}
+.pcard h3{font-size:clamp(34px,3.6vw,52px);margin-bottom:14px}
+.pcard p{color:var(--muted)}
+.pcard .pimg{height:240px;border-radius:18px;overflow:hidden}
+.pcard .pimg img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- Gallery (horizontal scroll) ---------- */
+.gallery{padding:0}
+.hscroll-wrap{height:240vh;position:relative}
+.hscroll-sticky{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.hscroll-track{display:flex;gap:28px;padding-left:max(32px,calc((100vw - var(--max))/2 + 32px));will-change:transform}
+.gcard{flex:0 0 auto;width:min(460px,78vw);height:min(560px,62vh);border-radius:var(--radius);overflow:hidden;position:relative}
+.gcard:nth-child(even){margin-top:60px}
+.gcard img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.gcard:hover img{transform:scale(1.06)}
+.gcard .cap{position:absolute;inset:auto 0 0 0;padding:28px;background:linear-gradient(transparent,rgba(10,10,10,.85));color:#fff}
+.gcard .cap small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.gcard .cap h4{font-family:var(--serif);font-weight:400;font-size:30px;margin-top:6px}
+.gcard.intro{background:var(--black);color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:space-between}
+.gcard.intro h2{color:#fff;font-size:clamp(36px,3.6vw,54px)}
+.gcard.intro p{color:rgba(255,255,255,.6)}
+.gal-progress{max-width:var(--max);margin:40px auto 0;padding:0 32px;width:100%}
+.gal-progress div{height:2px;background:var(--line);position:relative}
+.gal-progress div span{position:absolute;left:0;top:0;height:100%;background:var(--red);width:0}
+
+/* ---------- Funnel ---------- */
+.funnel{padding:140px 0;background:var(--black);color:#fff;position:relative;overflow:hidden}
+.funnel .roof-line{left:-100px;top:120px;opacity:.6}
+.funnel-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.funnel h2{color:#fff}
+.funnel .lead{color:rgba(255,255,255,.6);margin:24px 0 40px}
+.contact-list{display:grid;gap:14px}
+.contact-list a,.contact-list div{display:flex;gap:16px;align-items:center;padding:18px 22px;border:1px solid rgba(255,255,255,.12);border-radius:14px;transition:all .3s}
+.contact-list a:hover{border-color:var(--red);background:rgba(218,21,34,.08)}
+.contact-list .ci{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.07);display:grid;place-items:center;flex-shrink:0}
+.contact-list small{display:block;color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.fbox{background:var(--lime);color:var(--ink);border-radius:28px;padding:48px;position:relative;box-shadow:0 40px 80px -40px rgba(218,21,34,.45)}
+.fhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.fbar{height:4px;background:var(--sand);border-radius:4px;overflow:hidden;margin-bottom:38px}
+.fbar span{display:block;height:100%;background:var(--red);width:20%;transition:width .6s var(--ease)}
+.fstep-panel{display:none;animation:fin .6s var(--ease)}
+.fstep-panel.active{display:block}
+@keyframes fin{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.fstep-panel h3{font-size:clamp(28px,2.8vw,38px);margin-bottom:8px}
+.fstep-panel > p{color:var(--muted);margin-bottom:28px}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;gap:12px;padding:18px;border-radius:14px;background:#fff;border:1.5px solid transparent;cursor:pointer;font-weight:500;font-size:15px;transition:all .3s var(--ease);height:100%}
+.opt label:hover{border-color:var(--sand);transform:translateY(-2px)}
+.opt label .oi{width:36px;height:36px;border-radius:10px;background:var(--lime);display:grid;place-items:center;flex-shrink:0;transition:all .3s;color:var(--black)}
+.opt input:checked + label{border-color:var(--red);box-shadow:0 10px 30px -14px rgba(218,21,34,.5)}
+.opt input:checked + label .oi{background:var(--red);color:#fff}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;color:var(--muted)}
+.field input,.field textarea{width:100%;padding:16px 18px;border-radius:12px;border:1.5px solid transparent;background:#fff;font:inherit;font-size:16px;transition:border .3s}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--red)}
+.field textarea{min-height:96px;resize:vertical}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fnav{display:flex;justify-content:space-between;align-items:center;margin-top:32px}
+.fback{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;align-items:center}
+.fback:hover{color:var(--black)}
+.fback[hidden]{visibility:hidden;display:flex}
+.ferr{color:var(--red);font-size:14px;margin-top:14px;min-height:20px}
+.consent{display:flex;gap:10px;font-size:13px;color:var(--muted);align-items:flex-start;margin-top:6px}
+.consent input{margin-top:4px;accent-color:var(--red)}
+.fdone{text-align:center;padding:30px 0}
+.fdone .big{width:90px;height:90px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;margin:0 auto 26px;animation:pop .6s var(--ease)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+
+/* ---------- Regions + Footer ---------- */
+.regions{padding:110px 0 0;background:var(--lime);overflow:hidden}
+.loc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+.loc{background:#fff;border-radius:var(--radius);padding:36px;transition:all .5s var(--ease);position:relative;overflow:hidden}
+.loc::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.loc:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(0,0,0,.25)}
+.loc:hover::after{transform:scaleX(1)}
+.loc small{color:var(--red);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.loc h3{font-size:34px;margin:10px 0 16px}
+.loc p{color:var(--muted);font-size:15px}
+.loc a{display:inline-block;margin-top:14px;font-weight:600;border-bottom:1px solid var(--red)}
+.city-marquee{margin-top:60px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.city-marquee .marquee-track{animation-duration:90s}
+.city-marquee .marquee-item{font-family:var(--serif);font-size:28px;color:var(--black);gap:28px;padding-right:28px}
+.city-marquee .marquee-item:nth-child(even){-webkit-text-stroke:0;color:var(--muted)}
+.city-marquee .dot{width:8px;height:8px;background:var(--red);clip-path:none;border-radius:50%}
+
+footer{background:var(--black);color:rgba(255,255,255,.65);padding:110px 0 40px;margin-top:90px;position:relative;overflow:hidden}
+.footer-cta{display:flex;justify-content:space-between;align-items:end;gap:40px;padding-bottom:80px;border-bottom:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+.footer-cta h2{color:#fff;font-size:clamp(44px,7vw,110px);line-height:.95}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px;padding:70px 0 60px}
+.flogo{background:var(--lime);display:inline-block;padding:16px 20px;border-radius:14px;margin-bottom:22px}
+.flogo img{height:54px}
+footer h5{color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;font-weight:600}
+footer ul{list-style:none;display:grid;gap:11px;font-size:15px}
+footer ul a:hover{color:#fff}
+.fbottom{display:flex;justify-content:space-between;font-size:13px;padding-top:30px;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap;gap:20px}
+.fbottom nav{display:flex;gap:26px}
+.fbottom a:hover{color:#fff}
+.giant{font-family:var(--serif);font-style:italic;font-size:22vw;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);white-space:nowrap;position:absolute;bottom:-4vw;left:50%;transform:translateX(-50%);pointer-events:none;user-select:none}
+
+/* ---------- Floating call button ---------- */
+.fab{position:fixed;right:26px;bottom:26px;z-index:150;display:flex;align-items:center;gap:12px;background:var(--red);color:#fff;padding:12px 22px 12px 12px;border-radius:100px;box-shadow:0 20px 40px -14px rgba(218,21,34,.7);font-weight:600;font-size:14px;transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab .ring{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;position:relative}
+.fab .ring::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(255,255,255,.6);animation:ping 2s infinite}
+@keyframes ping{0%{transform:scale(.8);opacity:1}100%{transform:scale(1.5);opacity:0}}
+
+/* ---------- Reveal animations ---------- */
+.reveal{opacity:0;transform:translateY(50px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.split .w > span{display:inline-block;transform:translateY(110%);transition:transform 1s var(--ease)}
+.split.in .w > span{transform:none}
+.img-reveal{clip-path:inset(100% 0 0 0);transition:clip-path 1.3s var(--ease)}
+.img-reveal.in{clip-path:inset(0 0 0 0)}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal,.split .w > span{opacity:1;transform:none}
+  .img-reveal{clip-path:none}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1100px){
+  .menu{display:none}
+  .burger{display:block}
+  .nav-cta{display:none}
+  .menu.open{display:flex;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--black);flex-direction:column;justify-content:center;gap:28px;z-index:-1}
+  .menu.open a{color:#fff;font-family:var(--serif);font-size:38px;text-transform:none;letter-spacing:0;font-weight:400}
+  .hero-grid,.about-grid,.feature-grid,.funnel-grid{grid-template-columns:1fr;gap:60px}
+  .about-left{position:static}
+  .hero-visual{height:520px}
+  .feature-sticky{position:relative;top:0;height:420px;min-height:0}
+  .feature-steps .fstep{min-height:auto;padding:40px 0;opacity:1}
+  .pcard{grid-template-columns:1fr;gap:24px;padding:40px}
+  .pcard .pimg{height:200px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:none}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .svc{grid-template-columns:50px 1fr 50px}
+  .svc .desc{grid-column:2/3}
+  .svc .go{grid-row:1;grid-column:3;width:46px;height:46px}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .loc-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .container{padding:0 20px}
+  .topbar .tb-left a:last-child{display:none}
+  .topbar .tb-right{display:none}
+  .hero{padding:40px 0 90px}
+  .hero-trust{gap:20px;flex-wrap:wrap}
+  .hero-visual{height:430px}
+  .fc-3{display:none}
+  .values{grid-template-columns:1fr}
+  .opts,.opts.three,.frow{grid-template-columns:1fr}
+  .fbox{padding:30px 22px}
+  .fgrid{grid-template-columns:1fr}
+  .about,.services,.feature,.process,.funnel{padding:100px 0}
+  .svc-preview{display:none}
+  .fab span.t{display:none}
+  .fab{padding:12px}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ===== Topbar ===== -->
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left">
+      <a href="tel:+4974852830609">Empfingen · 07485 2830 609</a>
+      <a href="tel:+4971349069440">Lehrensteinsfeld · 07134 9069 440</a>
+    </div>
+    <div class="tb-right">Mit Hand ans Werk<span>!</span></div>
+  </div>
+</div>
+
+<!-- ===== Sticky Navigation ===== -->
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="#top" class="logo" aria-label="KW Home Design – Startseite">
+      <img src="https://kw-homedesign.de/assets/images/5/Logo-a09532eb.png" alt="KW Home Design – Mit Hand ans Werk!">
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#top" class="active">Startseite</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#spanndecken">Deckendesign</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#referenzen">Referenzen</a>
+      <a href="#anfrage">Kontakt</a>
+    </nav>
+    <a href="#anfrage" class="btn btn-red nav-cta">Projekt anfragen <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></a>
+    <button class="burger" id="burger" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== 1 · HERO ===== -->
+<section class="hero">
+  <div class="roof-line"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow reveal">Renovierung · Innenausbau · Modernisierung</span>
+      <h1 class="split">Wir machen Ihr Zuhause <br>
+        <span class="rotator" id="rotator">
+          <span class="in">schöner.</span>
+          <span>moderner.</span>
+          <span>wohnlicher.</span>
+          <span>zu Ihrem.</span>
+        </span>
+      </h1>
+      <p class="lead reveal d2">KW Home Design ist Ihr Handwerks- und Renovierungsbetrieb für Innenausbau und Modernisierung. Von Maler- und Spachtelarbeiten über Trockenbau und Bodenbeläge bis zu Fliesen, Spanndecken und Fenstermontage – acht Gewerke, ein Ansprechpartner.</p>
+      <div class="hero-actions reveal d3">
+        <a href="#anfrage" class="btn btn-red">Kostenlos anfragen <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></a>
+        <a href="#leistungen" class="btn btn-ghost">Unsere Leistungen <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 13l7 7 7-7"/></svg></span></a>
+      </div>
+      <div class="hero-trust reveal d4">
+        <div><strong>8</strong>Gewerke aus<br>einer Hand</div>
+        <div><strong>15 J.</strong>Herstellergarantie<br>auf Spanndecken</div>
+        <div><strong>1 Tag</strong>Einbauzeit für<br>Ihre neue Decke</div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hv-main img-reveal"><img data-parallax="0.08" src="https://kw-homedesign.de/assets/images/8/IMG_20191220_124021%5B2329%5D-375fea05.jpg" alt="Neue Spanndecke über der alten Decke montiert"></div>
+      <div class="hv-small img-reveal"><img data-parallax="-0.06" src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg" alt="Moderner Wohnraum mit Vinylboden"></div>
+      <div class="float-card fc-1">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+        <div><strong>15 Jahre Garantie</strong><small>auf alle Spanndecken</small></div>
+      </div>
+      <div class="float-card fc-2">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><strong>Einbau in 1 Tag</strong><small>sauber &amp; ohne Abriss</small></div>
+      </div>
+      <div class="float-card fc-3">
+        <div><strong>1 Ansprechpartner</strong><small>für Ihr ganzes Projekt</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="mouse"></div>Scrollen</div>
+</section>
+
+<!-- ===== 2 · MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="mq1">
+    <div class="marquee-item">Malerarbeiten <i class="dot"></i></div>
+    <div class="marquee-item">Spachtelarbeiten <i class="dot"></i></div>
+    <div class="marquee-item">Trockenbau <i class="dot"></i></div>
+    <div class="marquee-item">Türeneinbau <i class="dot"></i></div>
+    <div class="marquee-item">Bodenbeläge <i class="dot"></i></div>
+    <div class="marquee-item">Fliesenarbeiten <i class="dot"></i></div>
+    <div class="marquee-item">Spanndecken <i class="dot"></i></div>
+    <div class="marquee-item">Fenstermontage <i class="dot"></i></div>
+  </div>
+</div>
+<div class="marquee light" aria-hidden="true">
+  <div class="marquee-track" id="mq2">
+    <div class="marquee-item">Mit Hand ans Werk <i class="dot"></i></div>
+    <div class="marquee-item">Renovieren aus einer Hand <i class="dot"></i></div>
+    <div class="marquee-item">Saubere Kanten, ebene Flächen <i class="dot"></i></div>
+    <div class="marquee-item">Zusagen, auf die Verlass ist <i class="dot"></i></div>
+  </div>
+</div>
+
+
+<!-- ===== EIN BETRIEB – all 8 trades ===== -->
+<section class="trades">
+  <div class="container">
+    <div class="trades-head">
+      <div><span class="eyebrow reveal">Ein Betrieb · Acht Gewerke</span><h2 class="split" style="margin-top:16px">Alles, was Ihr Zuhause braucht – <em>aus einer Hand.</em></h2></div>
+      <a href="#anfrage" class="btn btn-ghost reveal">Leistung anfragen <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></a>
+    </div>
+    <div class="trade-grid">
+      <a href="#leistungen" class="trade reveal"><span class="tn">01</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="8" y="6" width="28" height="11" rx="2"/><path d="M36 11h4v9H24v5"/><rect x="21" y="25" width="6" height="17" rx="1.5"/></svg><div><b>Malerarbeiten</b><small>Anstriche, Lack, Tapete</small></div></a>
+      <a href="#leistungen" class="trade reveal d1"><span class="tn">02</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><path d="M8 12h32l-4 9H12z"/><path d="M24 21v8"/><rect x="21" y="29" width="6" height="13" rx="1.5"/></svg><div><b>Spachtelarbeiten</b><small>Glätten & Strukturen</small></div></a>
+      <a href="#leistungen" class="trade reveal d2"><span class="tn">03</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="7" y="8" width="34" height="32"/><path d="M15.5 8v32M24 8v32M32.5 8v32M7 24h34"/></svg><div><b>Trockenbau</b><small>Wände, Decken, Vouten</small></div></a>
+      <a href="#leistungen" class="trade reveal d3"><span class="tn">04</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="13" y="5" width="22" height="38" rx="1"/><rect x="17" y="9" width="14" height="14"/><rect x="17" y="27" width="14" height="12"/><path d="M29 25v0"/></svg><div><b>Türeneinbau</b><small>Zargen & Türblätter</small></div></a>
+      <a href="#leistungen" class="trade reveal"><span class="tn">05</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28"/><path d="M6 19.5h36M6 28.5h36M18 10v9.5M30 19.5v9M14 28.5V38M34 28.5V38M38 10v9.5"/></svg><div><b>Bodenbeläge</b><small>Laminat, Vinyl, Parkett</small></div></a>
+      <a href="#leistungen" class="trade reveal d1"><span class="tn">06</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="7" y="7" width="15" height="15" rx="1.5"/><rect x="26" y="7" width="15" height="15" rx="1.5"/><rect x="7" y="26" width="15" height="15" rx="1.5"/><rect x="26" y="26" width="15" height="15" rx="1.5"/></svg><div><b>Fliesenarbeiten</b><small>Bad, Küche, Terrasse</small></div></a>
+      <a href="#leistungen" class="trade reveal d2"><span class="tn">07</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><path d="M5 12h38l-4 22H9z"/><path d="M5 12l4-4h30l4 4"/><circle cx="17" cy="23" r="1.3"/><circle cx="24" cy="23" r="1.3"/><circle cx="31" cy="23" r="1.3"/></svg><div><b>Spanndecken</b><small>Matt, Satin, Lack, Licht</small></div></a>
+      <a href="#leistungen" class="trade reveal d3"><span class="tn">08</span><svg fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36"/><path d="M24 6v36M8 24h32"/></svg><div><b>Fenstermontage</b><small>Einbau & Abdichtung</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3 · ABOUT / VALUES ===== -->
+<section class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <span class="eyebrow reveal">Über KW Home Design</span>
+        <h2 class="split">Ihr Partner für <em>Renovierung</em>, Innenausbau und Modernisierung.</h2>
+        <p class="reveal">Handwerkliche Verlässlichkeit trifft auf moderne Raumgestaltung. Wir legen sehr viel Wert auf hochwertige Ausführung – Ihre Zufriedenheit steht dabei immer im Fokus.</p>
+        <p class="reveal">Ob Eigenheim, Mietwohnung oder Gewerbefläche: Unsere Leistungen greifen ineinander. Wer spachtelt, bereitet das Streichen vor. Wer Trockenbau stellt, schafft Raum für Decke, Tür und Boden. Deshalb denken wir jedes Projekt als Ganzes.</p>
+        <div class="quote reveal">„Sagen Sie uns, was Sie vorhaben. Wir kümmern uns um den Rest.“</div>
+        <a href="#anfrage" class="btn btn-red reveal">Mit Hand ans Werk! <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></a>
+      </div>
+      <div class="values">
+        <div class="value reveal"><span class="num">01</span><h3>Vielseitigkeit</h3><p>Acht Gewerke unter einem Dach – von der Wand bis zum Fenster.</p></div>
+        <div class="value reveal d1"><span class="num">02</span><h3>Handwerkliche Kompetenz</h3><p>Wir packen selbst an. Mit eigenem, erfahrenem Team.</p></div>
+        <div class="value reveal"><span class="num">03</span><h3>Qualität &amp; Präzision</h3><p>Saubere Kanten, ebene Flächen, dichte Anschlüsse.</p></div>
+        <div class="value reveal d1"><span class="num">04</span><h3>Zuverlässigkeit</h3><p>Zusagen, auf die Verlass ist – pünktlich und termintreu.</p></div>
+        <div class="value reveal"><span class="num">05</span><h3>Professionalität</h3><p>Klare Abläufe, klare Absprachen, keine Überraschungen.</p></div>
+        <div class="value reveal d1"><span class="num">06</span><h3>Modernität</h3><p>Zeitgemäße Materialien und durchdachte Lösungen.</p></div>
+        <div class="value reveal"><span class="num">07</span><h3>Hochwertige Umsetzung</h3><p>Bis ins Detail durchdacht und sauber ausgeführt.</p></div>
+        <div class="value reveal d1"><span class="num">08</span><h3>Ganzheitliche Lösungen</h3><p>Ein Projekt, ein Team, ein stimmiges Ergebnis.</p></div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal"><div class="n"><span data-count="8">0</span></div><p>Leistungen aus einer Hand</p></div>
+      <div class="stat reveal d1"><div class="n"><span data-count="1">0</span></div><p>Ansprechpartner pro Projekt</p></div>
+      <div class="stat reveal d2"><div class="n"><span data-count="3">0</span></div><p>Standorte in Süddeutschland</p></div>
+      <div class="stat reveal d3"><div class="n"><span data-count="15">0</span><sup>J.</sup></div><p>Herstellergarantie auf Spanndecken</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4 · SERVICES ===== -->
+<section class="services" id="leistungen">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Unsere Leistungen</span>
+        <h2 class="split" style="margin-top:20px">Acht Gewerke.<br><em>Ein Ansprechpartner.</em></h2>
+      </div>
+      <p class="lead reveal">Ein Anruf genügt – vom Spachteln bis zum Fenster. So wird aus einzelnen Arbeiten ein stimmiges Ergebnis.</p>
+    </div>
+
+    <div class="svc-list" id="svcList">
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png" data-service="Malerarbeiten">
+        <span class="idx">01</span><h3>Malerarbeiten</h3>
+        <div class="desc">Wände, Decken und Fassaden in sauber gezogener Linie. Gleichmäßige Flächen, deckende Farbe, haltbare Oberflächen.
+          <div class="tags"><span>Innen- &amp; Außenanstriche</span><span>Lackierarbeiten</span><span>Tapezieren</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg" data-service="Spachtelarbeiten">
+        <span class="idx">02</span><h3>Spachtelarbeiten</h3>
+        <div class="desc">Die Basis jeder guten Oberfläche. Ebene Untergründe und glatte Übergänge, auch als dekorative Struktur.
+          <div class="tags"><span>Glätten</span><span>Untergrundvorbereitung</span><span>Dekorative Techniken</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG" data-service="Trockenbau">
+        <span class="idx">03</span><h3>Trockenbau</h3>
+        <div class="desc">Neue Räume, Nischen und Decken ohne Mauerwerk. Schnell gestellt, sauber verarbeitet, bereit zum Spachteln.
+          <div class="tags"><span>Wände &amp; Vorsatzschalen</span><span>Abgehängte Decken</span><span>Lichtvouten</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg" data-service="Türeneinbau">
+        <span class="idx">04</span><h3>Türeneinbau</h3>
+        <div class="desc">Eine Tür muss leicht schließen und genau sitzen. Wir montieren Zarge und Türblatt passgenau.
+          <div class="tags"><span>Innentüren &amp; Zargen</span><span>Schiebe- &amp; Funktionstüren</span><span>Einstellen</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg" data-service="Bodenbeläge">
+        <span class="idx">05</span><h3>Bodenbeläge</h3>
+        <div class="desc">Böden, die gut aussehen und viel aushalten. Wir bereiten den Untergrund vor und verlegen sauber bis zur Sockelleiste.
+          <div class="tags"><span>Laminat &amp; Vinyl</span><span>Parkett</span><span>Sockelleisten</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg" data-service="Fliesenarbeiten">
+        <span class="idx">06</span><h3>Fliesenarbeiten</h3>
+        <div class="desc">Gerade Fugen, ebene Flächen, dichte Anschlüsse. Fliesen für Bad, Küche, Flur und Terrasse.
+          <div class="tags"><span>Wand- &amp; Bodenfliesen</span><span>Bad- &amp; Küchenrenovierung</span><span>Abdichten</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#spanndecken" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0642.JPG" data-service="Spanndecken">
+        <span class="idx">07</span><h3>Spanndecken</h3>
+        <div class="desc">Eine neue Decke über der alten. Matt, Satin oder Lack, in vielen Farben und auf Wunsch mit passender Beleuchtung.
+          <div class="tags"><span>Satin · Lack · Matt · Akustik</span><span>Beleuchtung</span><span>Einbau in 1 Tag</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="#anfrage" class="svc reveal" data-img="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg" data-service="Fenstermontage">
+        <span class="idx">08</span><h3>Fenstermontage</h3>
+        <div class="desc">Der Einbau entscheidet über Dichtheit und Lebensdauer. Wir setzen Fenster lotrecht und dämmen die Anschlüsse sauber.
+          <div class="tags"><span>Einbau &amp; Austausch</span><span>Abdichtung</span><span>Nacharbeit</span></div></div>
+        <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </div>
+  <div class="svc-preview" id="svcPreview"><img src="" alt=""></div>
+</section>
+
+<!-- ===== 5 · SPANNDECKEN FEATURE (sticky image + scrolling text) ===== -->
+<section class="feature" id="spanndecken">
+  <div class="container feature-grid">
+    <div class="feature-sticky">
+      <img class="on" src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg" alt="Spanndecke im Wohnraum">
+      <img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0642.JPG" alt="Spanndecke – Referenz">
+      <img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0633.JPG" alt="Spanndecke – Oberflächen">
+      <img src="https://kw-homedesign.de/assets/images/c/IMG_0673%5B2315%5D-4aa00e5f.JPG" alt="Spanndecke mit Beleuchtung">
+      <div class="badge">
+        <svg viewBox="0 0 130 130"><defs><path id="circ" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text font-size="10.5" fill="#fff" letter-spacing="3" font-family="Inter" font-weight="600"><textPath href="#circ">JAHRE GARANTIE · HERSTELLER · </textPath></text></svg>
+        <b>15</b>
+      </div>
+      <div class="label" id="featLabel">Deckendesign</div>
+    </div>
+
+    <div class="feature-steps">
+      <div class="fstep" data-i="0">
+        <span class="eyebrow">Deckendesign · Spanndecken</span>
+        <h2 class="split" style="margin:20px 0 24px">Montieren Sie über die alte Decke einfach eine <em>Neue.</em></h2>
+        <p class="lead">Wie das geht? Mit einer Spanndecke von KW Home Design. Die bestehende Decke bleibt unberührt – kein Abriss, kein Staub, kein wochenlanges Chaos. Stattdessen eine makellose, glatte Oberfläche in nur einem Tag.</p>
+      </div>
+      <div class="fstep" data-i="0">
+        <span class="eyebrow">01 · Garantie</span>
+        <h3>15 Jahre Herstellergarantie.</h3>
+        <p>Spanndecken sind langlebig, feuchtigkeitsbeständig und pflegeleicht. Darauf geben unsere Hersteller 15 Jahre Garantie – Qualität, auf die Sie sich verlassen können.</p>
+        <ul class="check"><li>Feuchtigkeitsbeständig – ideal auch für Bad &amp; Küche</li><li>Pflegeleicht und farbecht</li><li>Kein Nachstreichen mehr nötig</li></ul>
+      </div>
+      <div class="fstep" data-i="1">
+        <span class="eyebrow">02 · Schnell &amp; sauber</span>
+        <h3>Einbau innerhalb eines Tages.</h3>
+        <p>Wir arbeiten sauber und präzise: Ihre Möbel bleiben weitgehend stehen, die alte Decke bleibt erhalten. Am Abend genießen Sie bereits Ihre neue Decke.</p>
+        <ul class="check"><li>Saubere Baustelle, kein Schmutz</li><li>Alte Decke bleibt unberührt</li><li>Einbau von Lampen und Rauchmeldern</li></ul>
+      </div>
+      <div class="fstep" data-i="2">
+        <span class="eyebrow">03 · Vielfalt</span>
+        <h3>Jede Oberfläche, jede Wirkung.</h3>
+        <p>Ob dezent matt, edel glänzend oder mit Akustikwirkung für mehr Ruhe – wir finden die passende Decke für Ihren Raum.</p>
+        <div class="chips"><span>Satin</span><span>Lack / Hochglanz</span><span>Matt</span><span>Akustik</span><span>Double Vision</span><span>Perforiert</span><span>Beleuchtet</span><span>Digitaldruck</span></div>
+      </div>
+      <div class="fstep" data-i="3">
+        <span class="eyebrow">04 · Licht</span>
+        <h3>Licht, das den Raum verwandelt.</h3>
+        <p>Einbaustrahler, Lichtlinien, Lichtvouten oder eine komplett hinterleuchtete Decke: Auf Wunsch planen wir die Beleuchtung direkt mit ein – inklusive Rauchmelder.</p>
+        <a href="#anfrage" class="btn btn-red" style="margin-top:28px">Spanndecke anfragen <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6 · PROCESS (stacking sticky cards) ===== -->
+<section class="process" id="ablauf">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">So arbeiten wir</span>
+        <h2 class="split" style="margin-top:20px">Vier Schritte zu <em>Ihrem Ergebnis.</em></h2>
+      </div>
+      <p class="lead reveal">Ein Projekt, ein Team, ein Ergebnis – kein Stückwerk. Klare Abläufe und klare Absprachen von Anfang an.</p>
+    </div>
+    <div class="stack">
+      <div class="pcard">
+        <div class="pn">01</div>
+        <div><h3>Beratung</h3><p>Wir hören zu, sehen uns den Raum vor Ort an und klären gemeinsam Ihre Wünsche und Ihr Budget. Unverbindlich und ehrlich.</p></div>
+        <div class="pimg"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg" alt="Beratung vor Ort"></div>
+      </div>
+      <div class="pcard">
+        <div class="pn">02</div>
+        <div><h3>Planung</h3><p>Reihenfolge der Gewerke, Material und Termine werden aufeinander abgestimmt. Sie erhalten ein transparentes Angebot.</p></div>
+        <div class="pimg"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png" alt="Planung des Projekts"></div>
+      </div>
+      <div class="pcard">
+        <div class="pn">03</div>
+        <div><h3>Ausführung</h3><p>Unser Team arbeitet sauber, präzise und ohne unnötige Leerlaufzeiten – vom Spachteln bis zur Montage.</p></div>
+        <div class="pimg"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG" alt="Ausführung der Arbeiten"></div>
+      </div>
+      <div class="pcard">
+        <div class="pn">04</div>
+        <div><h3>Übergabe</h3><p>Gemeinsame Abnahme. Sie erhalten ein fertiges, stimmiges Ergebnis – und ein Zuhause, in dem Sie sich wohlfühlen.</p></div>
+        <div class="pimg"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg" alt="Übergabe des fertigen Raums"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7 · GALLERY (horizontal scroll on vertical scroll) ===== -->
+<section class="gallery" id="referenzen" style="padding:0">
+  <div class="hscroll-wrap" id="hwrap">
+    <div class="hscroll-sticky">
+      <div class="hscroll-track" id="htrack">
+        <div class="gcard intro">
+          <div>
+            <span class="eyebrow">Referenzen</span>
+            <h2 style="margin-top:22px">Räume, die <em>begeistern.</em></h2>
+          </div>
+          <p>Echte Räume, echtes Handwerk. Ein Auszug aus unseren Projekten für Decke, Boden und Wand.</p>
+        </div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0642.JPG" alt="Spanndecken"><div class="cap"><small>Deckendesign</small><h4>Spanndecken</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/assets/images/c/IMG_0673%5B2315%5D-4aa00e5f.JPG" alt="Beleuchtete Spanndecke"><div class="cap"><small>Deckendesign</small><h4>Lichtdecke</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0633.JPG" alt="Spanndecke Referenz"><div class="cap"><small>Deckendesign</small><h4>Satin-Spanndecke</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/assets/images/3/IMG_20191216_203021%5B2342%5D-fbdc8567.jpg" alt="Spanndecke mit Beleuchtung"><div class="cap"><small>Deckendesign</small><h4>Akzentbeleuchtung</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG" alt="Holzdecken"><div class="cap"><small>Deckendesign</small><h4>Holzdecken</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg" alt="Laminat"><div class="cap"><small>Bodendesign</small><h4>Laminat</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg" alt="Vinylboden"><div class="cap"><small>Bodendesign</small><h4>Vinylboden</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png" alt="Tapetengestaltung"><div class="cap"><small>Wanddesign</small><h4>Tapetengestaltung</h4></div></div>
+        <div class="gcard"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg" alt="Wandverklinkung"><div class="cap"><small>Wanddesign</small><h4>Wandverklinkung</h4></div></div>
+      </div>
+      <div class="gal-progress"><div><span id="gprog"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8 · FUNNEL (steps instead of contact form) ===== -->
+<section class="funnel" id="anfrage">
+  <div class="roof-line"></div>
+  <div class="container funnel-grid">
+    <div>
+      <span class="eyebrow reveal">Projekt anfragen</span>
+      <h2 class="split" style="margin-top:20px">In 60 Sekunden zu Ihrem <em>Angebot.</em></h2>
+      <p class="lead reveal">Beantworten Sie ein paar kurze Fragen – wir melden uns innerhalb von 24 Stunden mit einer ersten Einschätzung. Kostenlos und unverbindlich.</p>
+      <div class="contact-list reveal">
+        <a href="tel:+4974852830609"><span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DA1522" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Empfingen</small>+49 (0) 7485 2830 609</span></a>
+        <a href="tel:+4971349069440"><span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DA1522" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Lehrensteinsfeld</small>+49 (0) 7134 9069 440</span></a>
+        <a href="mailto:info@kw-homedesign.de"><span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DA1522" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><span><small>E-Mail</small>info@kw-homedesign.de</span></a>
+      </div>
+    </div>
+
+    <div class="fbox reveal d2">
+      <form id="funnel" novalidate>
+        <div class="fhead"><span id="fstepLabel">Schritt 1 von 5</span><span id="fstepName">Leistung</span></div>
+        <div class="fbar"><span id="fbar"></span></div>
+
+        <!-- Step 1 -->
+        <div class="fstep-panel active" data-step="1" data-name="Leistung">
+          <h3>Was dürfen wir für Sie tun?</h3>
+          <p>Mehrfachauswahl möglich – wir übernehmen gerne alles aus einer Hand.</p>
+          <div class="opts">
+            <div class="opt"><input type="checkbox" name="leistung" id="l1" value="Malerarbeiten"><label for="l1"><span class="oi">🖌</span>Malerarbeiten</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l2" value="Spachtelarbeiten"><label for="l2"><span class="oi">◢</span>Spachtelarbeiten</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l3" value="Trockenbau"><label for="l3"><span class="oi">▦</span>Trockenbau</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l4" value="Türeneinbau"><label for="l4"><span class="oi">🚪</span>Türeneinbau</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l5" value="Bodenbeläge"><label for="l5"><span class="oi">▤</span>Bodenbeläge</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l6" value="Fliesenarbeiten"><label for="l6"><span class="oi">▩</span>Fliesenarbeiten</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l7" value="Spanndecken"><label for="l7"><span class="oi">◇</span>Spanndecken</label></div>
+            <div class="opt"><input type="checkbox" name="leistung" id="l8" value="Fenstermontage"><label for="l8"><span class="oi">⊞</span>Fenstermontage</label></div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="fstep-panel" data-step="2" data-name="Objekt">
+          <h3>Um welches Objekt geht es?</h3>
+          <p>So können wir Aufwand und Ablauf besser einschätzen.</p>
+          <div class="opts">
+            <div class="opt"><input type="radio" name="objekt" id="o1" value="Einfamilienhaus"><label for="o1"><span class="oi">⌂</span>Einfamilienhaus</label></div>
+            <div class="opt"><input type="radio" name="objekt" id="o2" value="Wohnung"><label for="o2"><span class="oi">▥</span>Wohnung</label></div>
+            <div class="opt"><input type="radio" name="objekt" id="o3" value="Mehrfamilienhaus / Vermietung"><label for="o3"><span class="oi">▣</span>Mehrfamilienhaus / Vermietung</label></div>
+            <div class="opt"><input type="radio" name="objekt" id="o4" value="Gewerbe / Büro"><label for="o4"><span class="oi">◫</span>Gewerbe / Büro</label></div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="fstep-panel" data-step="3" data-name="Umfang">
+          <h3>Wie groß ist die Fläche ungefähr?</h3>
+          <p>Eine grobe Schätzung genügt völlig.</p>
+          <div class="opts">
+            <div class="opt"><input type="radio" name="flaeche" id="f1" value="Bis 20 m²"><label for="f1"><span class="oi">S</span>Bis 20 m² · ein Raum</label></div>
+            <div class="opt"><input type="radio" name="flaeche" id="f2" value="20–60 m²"><label for="f2"><span class="oi">M</span>20–60 m² · mehrere Räume</label></div>
+            <div class="opt"><input type="radio" name="flaeche" id="f3" value="60–120 m²"><label for="f3"><span class="oi">L</span>60–120 m² · Wohnung</label></div>
+            <div class="opt"><input type="radio" name="flaeche" id="f4" value="Über 120 m²"><label for="f4"><span class="oi">XL</span>Über 120 m² · Haus / Objekt</label></div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="fstep-panel" data-step="4" data-name="Zeitraum">
+          <h3>Wann soll es losgehen?</h3>
+          <p>Wir planen Ihre Termine verlässlich ein.</p>
+          <div class="opts">
+            <div class="opt"><input type="radio" name="zeit" id="z1" value="So schnell wie möglich"><label for="z1"><span class="oi">⚡</span>So schnell wie möglich</label></div>
+            <div class="opt"><input type="radio" name="zeit" id="z2" value="In 1–3 Monaten"><label for="z2"><span class="oi">◔</span>In 1–3 Monaten</label></div>
+            <div class="opt"><input type="radio" name="zeit" id="z3" value="In 3–6 Monaten"><label for="z3"><span class="oi">◑</span>In 3–6 Monaten</label></div>
+            <div class="opt"><input type="radio" name="zeit" id="z4" value="Noch unklar – erst informieren"><label for="z4"><span class="oi">?</span>Noch unklar – erst informieren</label></div>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="fstep-panel" data-step="5" data-name="Kontakt">
+          <h3>Fast geschafft!</h3>
+          <p>Wohin dürfen wir Ihre unverbindliche Einschätzung senden?</p>
+          <div class="frow">
+            <div class="field"><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="plz">PLZ / Ort *</label><input id="plz" name="plz" autocomplete="postal-code" required></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="tel">Telefon *</label><input id="tel" name="tel" type="tel" autocomplete="tel" required></div>
+            <div class="field"><label for="mail">E-Mail</label><input id="mail" name="mail" type="email" autocomplete="email"></div>
+          </div>
+          <div class="field"><label for="msg">Ihre Nachricht (optional)</label><textarea id="msg" name="msg" placeholder="Erzählen Sie uns kurz von Ihrem Vorhaben …"></textarea></div>
+          <label class="consent"><input type="checkbox" id="consent"> Ich stimme zu, dass meine Angaben zur Bearbeitung meiner Anfrage gespeichert werden. Hinweise in der <a href="https://kw-homedesign.de/datenschutz.html" style="text-decoration:underline">Datenschutzerklärung</a>.</label>
+        </div>
+
+        <!-- Done -->
+        <div class="fstep-panel" data-step="6" data-name="Fertig">
+          <div class="fdone">
+            <div class="big"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div>
+            <h3>Vielen Dank!</h3>
+            <p style="color:var(--muted);max-width:380px;margin:12px auto 0">Ihre Anfrage ist bei uns eingegangen. Wir melden uns innerhalb von 24 Stunden bei Ihnen. Mit Hand ans Werk!</p>
+          </div>
+        </div>
+
+        <div class="ferr" id="ferr"></div>
+        <div class="fnav" id="fnav">
+          <button type="button" class="fback" id="fback" hidden>← Zurück</button>
+          <button type="button" class="btn btn-red" id="fnext">Weiter <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9 · LOCATIONS & REGIONS ===== -->
+<section class="regions">
+  <div class="container">
+    <div class="sec-head" style="margin-bottom:0">
+      <div>
+        <span class="eyebrow reveal">Standorte &amp; Einsatzgebiet</span>
+        <h2 class="split" style="margin-top:20px">Drei Standorte. <em>Ganz nah bei Ihnen.</em></h2>
+      </div>
+      <p class="lead reveal">Für unsere Kunden sind wir in ganz Baden-Württemberg unterwegs – von Stuttgart und Heilbronn bis Konstanz und in die Schweiz.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="loc reveal"><small>Standort 01</small><h3>Empfingen</h3><p>Zollernring 12<br>72186 Empfingen</p><a href="tel:+4974852830609">07485 2830 609</a></div>
+      <div class="loc reveal d1"><small>Standort 02</small><h3>Lehrensteinsfeld</h3><p>Starenweg 3<br>74251 Lehrensteinsfeld</p><a href="tel:+4971349069440">07134 9069 440</a></div>
+      <div class="loc reveal d2"><small>Standort 03</small><h3>München</h3><p>Ihr Ansprechpartner in Bayern<br>&nbsp;</p><a href="mailto:info@kw-homedesign.de">info@kw-homedesign.de</a></div>
+    </div>
+  </div>
+  <div class="marquee city-marquee" aria-hidden="true" style="transform:none;background:none;margin:60px 0 0;color:var(--black)">
+    <div class="marquee-track" id="mq3"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-cta">
+      <h2 class="split">Machen Sie Ihr Zuhause<br>zum <em>Wohlfühlort.</em></h2>
+      <a href="#anfrage" class="btn btn-red">Jetzt Projekt starten <span class="arr"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></a>
+    </div>
+    <div class="fgrid">
+      <div>
+        <div class="flogo"><img src="https://kw-homedesign.de/assets/images/5/Logo-a09532eb.png" alt="KW Home Design"></div>
+        <p style="max-width:320px;font-size:15px">Ihr Partner für Renovierung, Innenausbau und Modernisierung. Acht Gewerke, ein Ansprechpartner.</p>
+      </div>
+      <div><h5>Leistungen</h5><ul><li><a href="#leistungen">Malerarbeiten</a></li><li><a href="#leistungen">Spachtelarbeiten</a></li><li><a href="#leistungen">Trockenbau</a></li><li><a href="#leistungen">Türeneinbau</a></li></ul></div>
+      <div><h5>&nbsp;</h5><ul><li><a href="#leistungen">Bodenbeläge</a></li><li><a href="#leistungen">Fliesenarbeiten</a></li><li><a href="#spanndecken">Spanndecken</a></li><li><a href="#leistungen">Fenstermontage</a></li></ul></div>
+      <div><h5>Kontakt</h5><ul><li><a href="tel:+4974852830609">07485 2830 609</a></li><li><a href="tel:+4971349069440">07134 9069 440</a></li><li><a href="mailto:info@kw-homedesign.de">info@kw-homedesign.de</a></li></ul></div>
+    </div>
+    <div class="fbottom">
+      <span>© <span id="year"></span> KW Home Design GmbH &amp; Co. KG</span>
+      <nav><a href="https://kw-homedesign.de/impressum.html">Impressum</a><a href="https://kw-homedesign.de/agb.html">AGB</a><a href="https://kw-homedesign.de/datenschutz.html">Datenschutz</a></nav>
+    </div>
+  </div>
+  <div class="giant" aria-hidden="true">Mit Hand ans Werk!</div>
+</footer>
+
+<!-- Floating call button -->
+<a href="tel:+4974852830609" class="fab" id="fab" aria-label="Jetzt anrufen">
+  <span class="ring"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+  <span class="t">Jetzt anrufen</span>
+</a>
+
+<script>
+(function(){
+  const $ = (s,c=document)=>c.querySelector(s);
+  const $$ = (s,c=document)=>[...c.querySelectorAll(s)];
+  $('#year').textContent = new Date().getFullYear();
+
+  /* --- Split headlines into words for animated reveal --- */
+  $$('.split').forEach(el=>{
+    const walk = node=>{
+      [...node.childNodes].forEach(n=>{
+        if(n.nodeType===3){
+          const frag=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(part=>{
+            if(!part) return;
+            if(/^\s+$/.test(part)){frag.appendChild(document.createTextNode(part));return;}
+            const w=document.createElement('span');w.className='w';
+            const i=document.createElement('span');i.textContent=part;w.appendChild(i);frag.appendChild(w);
+          });
+          n.replaceWith(frag);
+        } else if(n.nodeType===1 && !n.classList.contains('rotator') && n.tagName!=='BR'){ walk(n); }
+      });
+    };
+    walk(el);
+    $$('.w > span',el).forEach((s,i)=>s.style.transitionDelay=(i*0.06)+'s');
+  });
+
+  /* --- Reveal on scroll --- */
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  $$('.reveal,.split').forEach(el=>io.observe(el));
+  /* clip-path hides the element from IntersectionObserver, so watch the parent instead */
+  const iio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){$$('.img-reveal',e.target).forEach((im,k)=>setTimeout(()=>im.classList.add('in'),k*250));iio.unobserve(e.target);}});},{threshold:.1});
+  [...new Set($$('.img-reveal').map(el=>el.parentElement))].forEach(p=>iio.observe(p));
+  setTimeout(()=>$$('.img-reveal').forEach(el=>el.classList.add('in')),2500); /* safety net */
+
+  /* --- Counters --- */
+  const cio = new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el=e.target, end=+el.dataset.count, dur=1600, t0=performance.now();
+      const tick=t=>{const p=Math.min((t-t0)/dur,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);};
+      requestAnimationFrame(tick); cio.unobserve(el);
+    });
+  },{threshold:.6});
+  $$('[data-count]').forEach(el=>cio.observe(el));
+
+  /* --- Rotating headline word --- */
+  const rot = $$('#rotator span'); let ri=0;
+  setInterval(()=>{
+    const cur=rot[ri]; ri=(ri+1)%rot.length; const nxt=rot[ri];
+    cur.classList.remove('in'); cur.classList.add('out');
+    nxt.classList.remove('out'); nxt.classList.add('in');
+    setTimeout(()=>cur.classList.remove('out'),800);
+  },2600);
+
+  /* --- Duplicate marquee content for seamless loop --- */
+  ['#mq1','#mq2'].forEach(id=>{const t=$(id); t.innerHTML+=t.innerHTML;});
+  const cities=['Böblingen','Sindelfingen','Stuttgart','Rottenburg am Neckar','Herrenberg','Tübingen','Reutlingen','Metzingen','Horb am Neckar','Rottweil','Sulz am Neckar','Oberndorf am Neckar','Trossingen','Villingen-Schwenningen','Konstanz','Schweiz','Heilbronn','Neckarsulm','Lauffen','Ilsfeld','Abstatt','Mundelsheim','Brackenheim','Fellbach','Ludwigsburg','Heidelberg','Sinsheim','Hoffenheim','Mannheim','Bad Rappenau','Bad Friedrichshall','Gundelsheim','Mosbach','Tauberbischofsheim','Boxberg','Bad Mergentheim','Künzelsau','Kupferzell','Crailsheim','Schwäbisch Hall','Öhringen'];
+  const mq3=$('#mq3'); const html=cities.map(c=>`<div class="marquee-item">${c} <i class="dot"></i></div>`).join('');
+  mq3.innerHTML=html+html;
+
+  /* --- Scroll handlers: progress, sticky header, FAB, parallax, horizontal gallery --- */
+  const nav=$('#nav'), prog=$('#progress'), fab=$('#fab');
+  const parallax=$$('[data-parallax]');
+  const hwrap=$('#hwrap'), htrack=$('#htrack'), gprog=$('#gprog');
+  const mobile=()=>window.innerWidth<=640;
+  let ticking=false;
+  function onScroll(){
+    const y=window.scrollY, h=document.documentElement.scrollHeight-innerHeight;
+    prog.style.width=(y/h*100)+'%';
+    nav.classList.toggle('scrolled',y>40);
+    fab.classList.toggle('show',y>700);
+    parallax.forEach(img=>{img.style.transform=`scale(1.1) translateY(${y*parseFloat(img.dataset.parallax)}px)`;});
+    // horizontal gallery
+    const r=hwrap.getBoundingClientRect();
+    const dist=htrack.scrollWidth-innerWidth+80;
+    const p=Math.min(Math.max(-r.top/(hwrap.offsetHeight-innerHeight),0),1);
+    htrack.style.transform=`translateX(${-dist*p}px)`;
+    gprog.style.width=(p*100)+'%';
+    ticking=false;
+  }
+  addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(onScroll);ticking=true;}},{passive:true});
+  addEventListener('resize',onScroll); onScroll();
+
+  /* --- Mobile menu --- */
+  const burger=$('#burger'), menu=$('#menu');
+  burger.addEventListener('click',()=>{burger.classList.toggle('open');menu.classList.toggle('open');document.body.style.overflow=menu.classList.contains('open')?'hidden':'';});
+  $$('#menu a').forEach(a=>a.addEventListener('click',()=>{burger.classList.remove('open');menu.classList.remove('open');document.body.style.overflow='';}));
+
+  /* --- Active nav link by section --- */
+  const links=$$('#menu a');
+  const sio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-45% 0px -50% 0px'});
+  ['leistungen','spanndecken','ablauf','referenzen','anfrage'].forEach(id=>sio.observe(document.getElementById(id)));
+
+  /* --- Service hover image preview follows cursor --- */
+  const pv=$('#svcPreview'), pvImg=$('img',pv);
+  $$('.svc').forEach(s=>{
+    s.addEventListener('mouseenter',()=>{pvImg.src=s.dataset.img;pv.classList.add('show');});
+    s.addEventListener('mouseleave',()=>pv.classList.remove('show'));
+    s.addEventListener('mousemove',e=>{pv.style.left=e.clientX+'px';pv.style.top=e.clientY+'px';});
+    // preselect service in funnel
+    s.addEventListener('click',()=>{const cb=$$('input[name=leistung]').find(c=>c.value===s.dataset.service); if(cb) cb.checked=true;});
+  });
+
+  /* --- Sticky feature: swap image per active text block --- */
+  const fimgs=$$('.feature-sticky img'), flabel=$('#featLabel');
+  const labels=['15 Jahre Garantie','Einbau in 1 Tag','Satin · Lack · Matt · Akustik','Licht & Atmosphäre'];
+  const fio=new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      if(!e.isIntersecting) return;
+      $$('.feature-steps .fstep').forEach(f=>f.classList.remove('active'));
+      e.target.classList.add('active');
+      const i=+e.target.dataset.i;
+      fimgs.forEach((im,k)=>im.classList.toggle('on',k===i));
+      if(e.target.previousElementSibling) flabel.textContent=labels[i];
+    });
+  },{rootMargin:'-45% 0px -45% 0px'});
+  $$('.feature-steps .fstep').forEach(f=>fio.observe(f));
+
+  /* --- Process cards: scale down as next card stacks on top --- */
+  const cards=$$('.pcard');
+  addEventListener('scroll',()=>{
+    cards.forEach((c,i)=>{
+      const next=cards[i+1]; if(!next) return;
+      const d=next.getBoundingClientRect().top - c.getBoundingClientRect().top;
+      const p=Math.max(0,Math.min(1,1-d/c.offsetHeight));
+      c.style.transform=`scale(${1-p*0.05})`;
+      c.style.filter=`brightness(${1-p*0.12})`;
+    });
+  },{passive:true});
+
+  /* --- Funnel --- */
+  const panels=$$('.fstep-panel'), total=5;
+  let step=1;
+  const bar=$('#fbar'), lbl=$('#fstepLabel'), nm=$('#fstepName'), back=$('#fback'), next=$('#fnext'), err=$('#ferr'), fnav=$('#fnav');
+  function show(n){
+    panels.forEach(p=>p.classList.toggle('active',+p.dataset.step===n));
+    const p=panels.find(p=>+p.dataset.step===n);
+    bar.style.width=Math.min(n/total,1)*100+'%';
+    lbl.textContent=n<=total?`Schritt ${n} von ${total}`:'Abgeschlossen';
+    nm.textContent=p.dataset.name;
+    back.hidden=n===1||n>total;
+    next.firstChild.textContent=n===total?'Anfrage senden ':'Weiter ';
+    fnav.style.display=n>total?'none':'flex';
+    err.textContent='';
+  }
+  function valid(n){
+    if(n===1) return $$('input[name=leistung]:checked').length>0 || (err.textContent='Bitte wählen Sie mindestens eine Leistung.',false);
+    if(n===2) return !!$('input[name=objekt]:checked') || (err.textContent='Bitte wählen Sie eine Option.',false);
+    if(n===3) return !!$('input[name=flaeche]:checked') || (err.textContent='Bitte wählen Sie eine Option.',false);
+    if(n===4) return !!$('input[name=zeit]:checked') || (err.textContent='Bitte wählen Sie eine Option.',false);
+    if(n===5){
+      if(!$('#name').value.trim()||!$('#plz').value.trim()||!$('#tel').value.trim()){err.textContent='Bitte füllen Sie alle Pflichtfelder (*) aus.';return false;}
+      if(!$('#consent').checked){err.textContent='Bitte stimmen Sie der Datenverarbeitung zu.';return false;}
+    }
+    return true;
+  }
+  // auto-advance on single-choice steps
+  $$('.fstep-panel input[type=radio]').forEach(r=>r.addEventListener('change',()=>setTimeout(()=>{if(valid(step)){step++;show(step);}},280)));
+  next.addEventListener('click',()=>{
+    if(!valid(step)) return;
+    if(step===total){ submit(); }
+    step++; show(step);
+  });
+  back.addEventListener('click',()=>{ if(step>1){step--;show(step);} });
+
+  function submit(){
+    const data={
+      Leistungen:$$('input[name=leistung]:checked').map(c=>c.value).join(', '),
+      Objekt:$('input[name=objekt]:checked').value,
+      Fläche:$('input[name=flaeche]:checked').value,
+      Zeitraum:$('input[name=zeit]:checked').value,
+      Name:$('#name').value, 'PLZ/Ort':$('#plz').value, Telefon:$('#tel').value, 'E-Mail':$('#mail').value, Nachricht:$('#msg').value
+    };
+    /* TODO (Entwickler): Hier an Backend / Formular-Service anbinden, z. B.
+       fetch('/anfrage.php',{method:'POST',body:JSON.stringify(data)});
+       Bis dahin öffnet sich als Fallback das E-Mail-Programm mit allen Angaben: */
+    const body=Object.entries(data).map(([k,v])=>`${k}: ${v}`).join('\n');
+    window.location.href='mailto:info@kw-homedesign.de?subject='+encodeURIComponent('Projektanfrage über die Website')+'&body='+encodeURIComponent(body);
+  }
+  show(1);
+})();
+</script>
+</body>
+</html>

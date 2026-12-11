@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171715" />
+  <meta name="description" content="KW Home Design – Ihr starker Partner für Spanndecken, Bodendesign und Wandgestaltung. Hochwertige Raumgestaltung, persönliche Beratung und fachgerechte Montage." />
+  <title>KW Home Design | Räume neu erleben</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink: #191917;
+      --ink-soft: #292925;
+      --muted: #77766f;
+      --paper: #f5f4f0;
+      --paper-2: #eeede7;
+      --white: #fff;
+      --line: rgba(25,25,23,.13);
+      --red: #e21d2b;
+      --red-dark: #bd1521;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: 'DM Sans', Arial, sans-serif;
+      --display: 'Poppins', Arial, sans-serif;
+      --head: 'Manrope', 'DM Sans', Arial, sans-serif;
+      --container: 1240px;
+      --ease: cubic-bezier(.2,.75,.25,1);
+      --shadow: 0 24px 70px rgba(18,18,16,.13);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 104px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    body.menu-open { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: var(--red); color: #fff; }
+    .container { width: min(var(--container), calc(100% - 64px)); margin-inline: auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 11px; color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { content: ''; width: 24px; height: 1px; background: currentColor; }
+    .section-title { margin: 19px 0 0; max-width: 800px; font-family: var(--display); font-size: clamp(38px, 5.1vw, 68px); font-weight: 500; line-height: 1.06; letter-spacing: -.065em; }
+    .section-title em { color: var(--red); font-family: var(--serif); font-weight: 400; letter-spacing: -.045em; }
+    .section-intro { max-width: 590px; margin: 22px 0 0; color: var(--muted); font-size: 16px; line-height: 1.85; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 0 8px 0 20px; border: 0; border-radius: 12px; background: var(--red); color: #fff; font-family: var(--head); font-size: 14px; font-weight: 700; letter-spacing: 0; line-height: 1; position: relative; overflow: hidden; isolation: isolate; cursor: pointer; transition: color .4s var(--ease); }
+    .button::before, .floating-contact::before { position: absolute; z-index: -1; inset: 0; background: var(--ink); content: ''; transform: translateY(101%); transition: transform .45s var(--ease); }
+    .button:hover::before, .floating-contact:hover::before { transform: translateY(0); }
+    .button .arrow { width: 32px; height: 32px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.18); font-size: 15px; transition: transform .45s var(--ease), background .4s var(--ease), color .4s var(--ease); }
+    .button:hover .arrow { background: #fff; color: var(--ink); transform: rotate(45deg); }
+    .button.button-dark { background: var(--ink); }
+    .button.button-dark::before { background: var(--red); }
+    .hero .button::before { background: #fff; }
+    .hero .button:hover { color: var(--ink); }
+    .hero .button:hover .arrow { background: var(--ink); color: #fff; }
+    .text-link { display: inline-flex; align-items: center; gap: 12px; font-family: var(--head); font-size: 14px; font-weight: 700; letter-spacing: 0; }
+    .text-link span { width: 31px; height: 31px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: linear-gradient(var(--red), var(--red)) no-repeat bottom / 100% 0 transparent; transition: background-size .4s var(--ease), border-color .3s, color .3s, transform .4s var(--ease); }
+    .text-link:hover span { border-color: var(--red); background-size: 100% 100%; color: #fff; transform: rotate(45deg); }
+
+    /* Top progress indicator */
+    .scroll-progress { position: fixed; z-index: 1200; top: 0; left: 0; width: 0; height: 3px; background: var(--red); }
+
+    /* Header – floating bar, always readable, sticky */
+    .site-header { position: fixed; z-index: 1100; top: 0; left: 0; width: 100%; padding-top: 14px; pointer-events: none; transition: padding .35s var(--ease); }
+    .site-header.scrolled { padding-top: 8px; }
+    .header-inner { pointer-events: auto; min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 14px 0 26px; border: 1px solid rgba(25,25,23,.06); border-radius: 18px; background: #fff; box-shadow: 0 16px 44px rgba(10,10,9,.2); transition: min-height .35s var(--ease), box-shadow .35s var(--ease); }
+    .site-header.scrolled .header-inner { min-height: 64px; box-shadow: 0 10px 30px rgba(10,10,9,.14); }
+    .brand { display: inline-flex; align-items: center; flex: 0 0 auto; width: 150px; transition: width .35s var(--ease); }
+    .site-header.scrolled .brand { width: 128px; }
+    .brand img { width: 100%; height: auto; max-height: 56px; object-fit: contain; }
+    .main-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+    .main-nav a { position: relative; padding: 10px 14px; border-radius: 10px; color: var(--ink); font-family: var(--head); font-size: 14px; font-weight: 600; letter-spacing: -.005em; transition: color .25s, background .25s; }
+    .main-nav a:hover { color: var(--red); }
+    .main-nav a.active { color: var(--red); background: rgba(226,29,43,.07); }
+    .main-nav a.nav-cta { display: none; }
+    .header-action { flex: 0 0 auto; }
+    .menu-toggle { display: none; width: 46px; height: 46px; border: 1px solid var(--line); border-radius: 12px; background: transparent; color: var(--ink); }
+    .menu-toggle span { display: block; width: 18px; height: 2px; margin: 5px auto; border-radius: 2px; background: currentColor; transition: transform .3s var(--ease); }
+    .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+
+    /* Hero */
+    .hero { position: relative; min-height: min(820px, 100svh); min-height: max(700px, 100svh); display: flex; align-items: center; overflow: hidden; background: #1b1b19; color: #fff; }
+    .hero-slides, .hero-slide { position: absolute; inset: 0; }
+    .hero-slide { background-position: center; background-size: cover; opacity: 0; transform: scale(1.05); transition: opacity 1.25s ease, transform 7s linear; }
+    .hero-slide.active { opacity: 1; transform: scale(1); }
+    .hero::after { position: absolute; z-index: 1; inset: 0; background: linear-gradient(90deg, rgba(12,12,11,.78) 0%, rgba(12,12,11,.49) 47%, rgba(12,12,11,.09) 100%), linear-gradient(0deg, rgba(12,12,11,.36), transparent 38%); content: ''; }
+    .hero-content {
+      position: relative; z-index: 2;
+      width: min(var(--container), calc(100% - 64px));
+      margin-inline: auto; padding: 132px 28px 108px;
+    }
+    .hero-copy { max-width: 900px; }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 27px; color: rgba(255,255,255,.82); font-size: 11px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .hero-kicker::before { width: 31px; height: 1px; background: var(--red); content: ''; }
+    .hero h1 { max-width: 900px; margin: 0; font-family: var(--display); font-size: clamp(54px, 8.2vw, 112px); font-weight: 500; letter-spacing: -.075em; line-height: .99; }
+    .hero h1 .line-two { display: block; color: #fff; }
+    .hero h1 .accent-word { color: #f3d8d6; font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -.06em; white-space: nowrap; }
+    .hero-description { max-width: 540px; margin: 29px 0 0; color: rgba(255,255,255,.78); font-size: 16px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 27px; margin-top: 36px; }
+    .hero-actions .text-link { color: #fff; }
+    .hero-actions .text-link span { border-color: rgba(255,255,255,.45); }
+    .hero-meta { position: absolute; z-index: 2; right: max(32px, calc((100% - var(--container))/2)); bottom: 42px; display: flex; align-items: center; gap: 18px; color: rgba(255,255,255,.75); font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+    .hero-meta .counter { color: #fff; font-family: var(--display); font-size: 15px; }
+    .hero-controls { display: flex; gap: 8px; }
+    .hero-controls button { width: 39px; height: 39px; border: 1px solid rgba(255,255,255,.42); border-radius: 50%; background: linear-gradient(var(--red), var(--red)) no-repeat bottom / 100% 0 transparent; color: #fff; transition: background-size .4s var(--ease), border-color .3s; }
+    .hero-controls button:hover { border-color: var(--red); background-size: 100% 100%; }
+    .hero-side-note { position: absolute; z-index: 2; top: 50%; right: 28px; color: rgba(255,255,255,.72); font-size: 9px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); }
+    .hero-bottom-label { position: absolute; z-index: 2; bottom: 0; left: max(32px, calc((100% - var(--container))/2 + 28px)); display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,.58); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
+    .hero-bottom-label::before { width: 1px; height: 42px; background: var(--red); content: ''; }
+
+    /* Intro */
+    .intro { position: relative; padding: 145px 0 130px; }
+    .intro-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10%; align-items: start; }
+    .intro-statement { position: sticky; top: 140px; }
+    .intro-statement .section-title { max-width: 470px; }
+    .intro-copy { padding-top: 45px; }
+    .intro-copy p { margin: 0 0 18px; color: var(--muted); font-size: 16px; line-height: 1.95; }
+    .intro-copy .lead { color: var(--ink); font-family: var(--display); font-size: clamp(20px, 2.2vw, 27px); font-weight: 500; line-height: 1.55; letter-spacing: -.035em; }
+    .intro-copy .text-link { margin-top: 18px; }
+    .intro-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 68px; padding-top: 28px; border-top: 1px solid var(--line); }
+    .stat strong { display: block; font-family: var(--display); font-size: clamp(25px, 3vw, 38px); font-weight: 500; letter-spacing: -.06em; }
+    .stat span { display: block; margin-top: 6px; color: var(--muted); font-size: 10px; letter-spacing: .11em; line-height: 1.5; text-transform: uppercase; }
+
+    /* Moving marquee */
+    .marquee { position: relative; overflow: hidden; padding: 23px 0; background: var(--red); color: #fff; transform: rotate(-1.1deg) scale(1.02); }
+    .marquee-track { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+    .marquee-group { display: flex; align-items: center; flex: 0 0 auto; }
+    .marquee-item { display: inline-flex; align-items: center; gap: 30px; padding: 0 30px; font-family: var(--display); font-size: clamp(20px, 2.6vw, 32px); font-weight: 500; letter-spacing: -.04em; white-space: nowrap; }
+    .marquee-item i { font-family: var(--serif); font-size: 27px; font-weight: 400; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* Services */
+    .services { padding: 155px 0 145px; }
+    .services-head { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 55px; }
+    .services-head .section-intro { max-width: 380px; margin-bottom: 4px; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service-card { position: relative; min-height: 485px; overflow: hidden; background: #d8d5cc; color: #fff; isolation: isolate; }
+    .service-card::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgba(14,14,13,.84), rgba(14,14,13,.02) 74%); content: ''; transition: opacity .5s; }
+    .service-card img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--ease), filter .7s; }
+    .service-card:hover img { transform: scale(1.075); filter: saturate(1.1); }
+    .service-card-content { position: absolute; right: 28px; bottom: 29px; left: 28px; }
+    .service-index { display: block; margin-bottom: 15px; color: rgba(255,255,255,.7); font-size: 10px; letter-spacing: .13em; }
+    .service-card h3 { margin: 0; font-family: var(--display); font-size: clamp(26px, 3vw, 36px); font-weight: 500; letter-spacing: -.055em; }
+    .service-card p { max-width: 320px; margin: 12px 0 0; color: rgba(255,255,255,.75); font-size: 13px; line-height: 1.7; }
+    .service-arrow { position: absolute; top: 24px; right: 24px; width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.6); border-radius: 50%; color: #fff; transition: .35s var(--ease); }
+    .service-card:hover .service-arrow { border-color: var(--red); background: var(--red); transform: rotate(45deg); }
+    .service-subline { display: flex; justify-content: space-between; gap: 24px; padding: 21px 0 0; color: var(--muted); font-size: 11px; }
+    .service-subline strong { color: var(--ink); font-weight: 600; }
+
+    /* Feature split */
+    .feature { position: relative; padding: 130px 0; background: var(--ink); color: #fff; overflow: hidden; }
+    .feature::before { position: absolute; top: -210px; right: -150px; width: 650px; height: 650px; border: 1px solid rgba(255,255,255,.08); border-radius: 50%; content: ''; box-shadow: 0 0 0 70px rgba(255,255,255,.018), 0 0 0 140px rgba(255,255,255,.012); }
+    .feature-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 10%; align-items: center; }
+    .feature-image { position: relative; min-height: 610px; }
+    .feature-image img { position: absolute; inset: 0 9% 0 0; width: 91%; height: 100%; object-fit: cover; }
+    .feature-image .image-chip { position: absolute; right: 0; bottom: 44px; width: 178px; padding: 23px 22px; background: var(--red); color: #fff; }
+    .image-chip strong { display: block; font-family: var(--display); font-size: 39px; font-weight: 500; letter-spacing: -.08em; }
+    .image-chip span { display: block; margin-top: 5px; font-size: 10px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
+    .feature-copy .eyebrow { color: #ff6b72; }
+    .feature-copy .section-title { color: #fff; }
+    .feature-copy .section-intro { color: rgba(255,255,255,.62); }
+    .feature-list { display: grid; gap: 0; margin: 42px 0; padding: 0; list-style: none; }
+    .feature-list li { display: flex; align-items: flex-start; gap: 18px; padding: 19px 0; border-top: 1px solid rgba(255,255,255,.14); }
+    .feature-list li:last-child { border-bottom: 1px solid rgba(255,255,255,.14); }
+    .feature-list .tick { width: 22px; height: 22px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: rgba(226,29,43,.17); color: #ff6b72; font-size: 12px; }
+    .feature-list strong { display: block; font-size: 14px; font-weight: 600; }
+    .feature-list small { display: block; margin-top: 5px; color: rgba(255,255,255,.58); font-size: 12px; line-height: 1.6; }
+
+    /* Gallery */
+    .gallery { padding: 145px 0 150px; }
+    .gallery-head { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin-bottom: 54px; }
+    .gallery-grid { display: grid; grid-template-columns: 1.12fr .88fr 1fr; grid-template-rows: 245px 245px; gap: 15px; }
+    .gallery-item { position: relative; overflow: hidden; background: #ddd; }
+    .gallery-item:first-child { grid-row: span 2; }
+    .gallery-item:nth-child(4) { grid-column: span 2; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease), filter .5s; }
+    .gallery-item:hover img { transform: scale(1.06); filter: brightness(.82); }
+    .gallery-caption { position: absolute; right: 18px; bottom: 18px; left: 18px; display: flex; align-items: center; justify-content: space-between; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: 0; transform: translateY(8px); transition: .35s; }
+    .gallery-item:hover .gallery-caption { opacity: 1; transform: translateY(0); }
+    .gallery-caption span:last-child { width: 29px; height: 29px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.8); border-radius: 50%; }
+
+    /* Process */
+    .process { padding: 130px 0 145px; background: var(--paper-2); }
+    .process-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 10%; align-items: start; }
+    .process-intro { position: sticky; top: 130px; }
+    .process-intro .section-intro { max-width: 420px; }
+    .process-steps { border-top: 1px solid var(--line); }
+    .process-step { display: grid; grid-template-columns: 60px 1fr 28px; align-items: start; gap: 22px; padding: 29px 0; border-bottom: 1px solid var(--line); transition: padding .35s var(--ease); }
+    .process-step:hover { padding-inline: 12px; }
+    .process-number { color: var(--red); font-family: var(--serif); font-size: 21px; font-style: italic; }
+    .process-step h3 { margin: 0; font-family: var(--display); font-size: 22px; font-weight: 500; letter-spacing: -.04em; }
+    .process-step p { max-width: 500px; margin: 9px 0 0; color: var(--muted); font-size: 13px; line-height: 1.75; }
+    .process-step .step-arrow { color: var(--red); font-size: 21px; transition: transform .3s; }
+    .process-step:hover .step-arrow { transform: translate(3px,-3px); }
+
+    /* CTA band */
+    .cta-band { position: relative; padding: 100px 0; overflow: hidden; background: var(--red); color: #fff; }
+    .cta-band::before, .cta-band::after { position: absolute; content: ''; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; }
+    .cta-band::before { top: -210px; right: 4%; width: 500px; height: 500px; }
+    .cta-band::after { top: -145px; right: 8%; width: 370px; height: 370px; }
+    .cta-band-inner { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 40px; }
+    .cta-band .eyebrow { color: rgba(255,255,255,.8); }
+    .cta-band .eyebrow::before { background: #fff; }
+    .cta-band h2 { max-width: 730px; margin: 17px 0 0; font-family: var(--display); font-size: clamp(37px, 5vw, 64px); font-weight: 500; letter-spacing: -.065em; line-height: 1.08; }
+    .cta-band .button { flex: 0 0 auto; background: #fff; color: var(--ink); }
+    .cta-band .button:hover { color: #fff; }
+    .cta-band .button .arrow, .cta-band .button:hover .arrow { background: var(--red); color: #fff; }
+
+    /* Contact wizard */
+    .contact { padding: 145px 0 150px; }
+    .contact-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 7%; align-items: start; }
+    .contact-info .section-title { max-width: 460px; }
+    .contact-info .section-intro { max-width: 390px; }
+    .contact-details { display: grid; gap: 22px; margin-top: 44px; }
+    .contact-detail { display: flex; gap: 15px; align-items: flex-start; }
+    .contact-icon { width: 40px; height: 40px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--red); }
+    .contact-detail small { display: block; margin-bottom: 5px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+    .contact-detail strong, .contact-detail a { font-size: 14px; font-weight: 600; line-height: 1.7; }
+    .contact-detail a:hover { color: var(--red); }
+    .wizard { position: relative; overflow: hidden; border: 1px solid rgba(25,25,23,.07); border-radius: 22px; background: #fff; box-shadow: var(--shadow); }
+    .wizard-head { padding: 26px clamp(22px, 3.5vw, 40px) 24px; background: var(--ink); color: #fff; }
+    .wizard-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 22px; }
+    .wizard-label { font-family: var(--display); font-size: 17px; font-weight: 500; letter-spacing: -.02em; }
+    .wizard-count { color: rgba(255,255,255,.6); font-size: 13px; font-weight: 500; white-space: nowrap; }
+    .wizard-rail { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+    .wizard-rail-step { display: grid; gap: 11px; opacity: .5; transition: opacity .3s; }
+    .wizard-rail-step.active, .wizard-rail-step.done { opacity: 1; }
+    .wizard-rail-bar { height: 4px; border-radius: 4px; background: rgba(255,255,255,.24); transition: background .3s; }
+    .wizard-rail-step.active .wizard-rail-bar, .wizard-rail-step.done .wizard-rail-bar { background: var(--red); }
+    .wizard-rail-step strong { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 600; line-height: 1.3; }
+    .wizard-rail-step strong span { width: 22px; height: 22px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.16); font-size: 11px; transition: background .3s; }
+    .wizard-rail-step.active strong span, .wizard-rail-step.done strong span { background: var(--red); }
+    .wizard-main { min-width: 0; padding: clamp(24px, 3.5vw, 40px); }
+    .wizard-step { display: none; animation: stepIn .35s var(--ease); }
+    .wizard-step.active { display: block; }
+    @keyframes stepIn { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
+    .wizard h3 { margin: 0; font-family: var(--display); font-size: clamp(24px, 2.6vw, 32px); font-weight: 500; line-height: 1.15; letter-spacing: -.045em; }
+    .wizard-note { margin: 10px 0 26px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+    .choice-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+    .choice { position: relative; }
+    .choice input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .choice label { position: relative; min-height: 104px; display: grid; grid-template-columns: 44px minmax(0,1fr); align-items: center; gap: 14px; padding: 18px 46px 18px 16px; border: 1.5px solid #e8e7e1; border-radius: 14px; background: #fff; color: var(--ink); cursor: pointer; transition: border-color .25s, background .25s, transform .25s, box-shadow .25s; }
+    .choice label:hover { border-color: rgba(226,29,43,.45); background: #fffafa; }
+    .choice-icon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: #f4f2ed; color: var(--red); font-size: 20px; transition: background .25s; }
+    .choice-copy { min-width: 0; }
+    .choice-copy strong { display: block; color: var(--ink); font-size: 15px; font-weight: 700; line-height: 1.3; }
+    .choice-copy small { display: block; margin-top: 5px; color: #7d7b73; font-size: 13px; line-height: 1.45; }
+    .choice label::after { position: absolute; top: 16px; right: 16px; width: 18px; height: 18px; border: 1.5px solid #c8c6be; border-radius: 50%; content: ''; transition: border .25s; }
+    .choice input:checked + label { border-color: var(--red); background: #fff8f8; box-shadow: 0 8px 22px rgba(226,29,43,.08); }
+    .choice input:checked + label .choice-icon { background: #ffe7e8; }
+    .choice input:checked + label::after { border: 5px solid var(--red); }
+    .choice input:focus-visible + label { outline: 3px solid rgba(226,29,43,.25); outline-offset: 2px; }
+    .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 16px; }
+    .field { display: grid; gap: 8px; margin-bottom: 18px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { color: #4a4943; font-size: 13px; font-weight: 600; }
+    .field input, .field select, .field textarea { width: 100%; min-height: 52px; padding: 13px 15px; border: 1.5px solid #e5e4df; border-radius: 12px; outline: none; background: #fff; color: var(--ink); font-size: 15px; transition: border-color .25s, box-shadow .25s; }
+    .field select { padding-right: 42px; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23191917' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
+    .field textarea { min-height: 120px; resize: vertical; line-height: 1.6; }
+    .field input::placeholder, .field textarea::placeholder { color: #a3a199; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--red); box-shadow: 0 0 0 4px rgba(226,29,43,.09); }
+    .wizard-nav { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 12px; padding-top: 24px; border-top: 1px solid #eeede8; }
+    .wizard-back { padding: 12px 4px; border: 0; background: transparent; color: var(--muted); font-size: 14px; font-weight: 600; }
+    .wizard-back { background: linear-gradient(var(--red), var(--red)) no-repeat left bottom 8px / 0 1.5px; transition: background-size .35s var(--ease), color .25s; }
+    .wizard-back:hover { color: var(--red); background-size: 100% 1.5px; }
+    .button:disabled { opacity: .45; cursor: not-allowed; }
+    .privacy-note { margin: 18px 0 0; color: #8a887f; font-size: 12px; line-height: 1.65; }
+    .form-message { display: none; margin-top: 4px; padding: 13px 15px; border: 1px solid #f4d0d2; border-radius: 10px; background: #fff5f5; color: #9b1821; font-size: 14px; line-height: 1.5; }
+    .form-message.show { display: block; }
+    .success-state { display: none; padding: 40px 0; text-align: center; }
+    .success-state.show { display: block; }
+    .success-icon { width: 60px; height: 60px; display: grid; place-items: center; margin: 0 auto 20px; border-radius: 50%; background: #edf5ec; color: #417a3c; font-size: 26px; }
+    .success-state h3 { margin-bottom: 10px; }
+    .success-state p { max-width: 400px; margin: 0 auto; color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+    /* Footer */
+    .footer { padding: 75px 0 27px; background: #141412; color: #fff; }
+    .footer-top { display: grid; grid-template-columns: 1.25fr .75fr .75fr 1fr; gap: 45px; padding-bottom: 62px; }
+    .footer-logo { width: 190px; padding: 10px; background: #fff; }
+    .footer-brand p { max-width: 260px; margin: 23px 0 0; color: rgba(255,255,255,.52); font-size: 12px; line-height: 1.8; }
+    .footer h4 { margin: 8px 0 20px; font-size: 10px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+    .footer-links { display: grid; gap: 12px; }
+    .footer-links a, .footer-address p { color: rgba(255,255,255,.59); font-size: 12px; line-height: 1.75; transition: color .25s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-address p { margin: 0 0 13px; }
+    .footer-address strong { display: block; margin-bottom: 4px; color: #fff; font-size: 12px; font-weight: 600; }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 25px; padding-top: 23px; border-top: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.4); font-size: 10px; }
+    .footer-bottom-links { display: flex; gap: 22px; }
+    .footer-bottom a:hover { color: #fff; }
+
+    /* Floating buttons */
+    .floating-contact { position: fixed; z-index: 1000; right: 26px; bottom: 25px; display: flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border: 0; border-radius: 12px; background: var(--red); color: #fff; box-shadow: 0 10px 35px rgba(0,0,0,.2); font-family: var(--head); font-size: 14px; font-weight: 700; letter-spacing: 0; overflow: hidden; isolation: isolate; }
+    .floating-contact .phone-icon { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.18); font-size: 15px; }
+    .back-to-top { position: fixed; z-index: 999; right: 32px; bottom: 93px; width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid rgba(25,25,23,.15); border-radius: 50%; background: linear-gradient(var(--ink), var(--ink)) no-repeat bottom / 100% 0 rgba(255,255,255,.92); color: var(--ink); opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity .3s, transform .3s, background-size .4s var(--ease), color .3s; }
+    .back-to-top:hover { background-size: 100% 100%; color: #fff; }
+    .back-to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+
+    /* Scroll reveals */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .delay-1 { transition-delay: .1s; }
+    .delay-2 { transition-delay: .2s; }
+    .delay-3 { transition-delay: .3s; }
+
+    /* Responsive */
+    @media (max-width: 1020px) {
+      .container { width: min(var(--container), calc(100% - 48px)); }
+      .intro-grid, .process-layout { gap: 6%; }
+      .contact-grid { grid-template-columns: 1fr; gap: 42px; }
+      .service-card { min-height: 420px; }
+      .feature-grid { gap: 7%; }
+      .feature-image { min-height: 540px; }
+      .footer-top { grid-template-columns: 1.2fr .8fr .8fr; }
+      .footer-address:last-child { grid-column: 2 / 4; }
+    }
+    @media (max-width: 760px) {
+      html { scroll-padding-top: 88px; }
+      .container { width: calc(100% - 40px); }
+      .hero { min-height: 760px; min-height: 100svh; }
+      .hero::after { background: linear-gradient(90deg, rgba(12,12,11,.78), rgba(12,12,11,.32)), linear-gradient(0deg, rgba(12,12,11,.4), transparent 45%); }
+      .hero-content { width: calc(100% - 48px); padding: 118px 16px 105px; }
+      .hero h1 { max-width: 100%; }
+      .hero h1 { font-size: clamp(49px, 13vw, 78px); }
+      .hero-description { max-width: 440px; font-size: 14px; }
+      .hero-actions { gap: 19px; }
+      .hero-side-note { display: none; }
+      .hero-meta { right: 20px; bottom: 28px; }
+      .hero-bottom-label { left: 20px; }
+      .intro, .services, .gallery, .contact { padding: 95px 0; }
+      .intro-grid, .process-layout, .contact-grid { grid-template-columns: 1fr; gap: 38px; }
+      .intro-statement, .process-intro { position: static; }
+      .intro-copy { padding-top: 0; }
+      .intro-stats { margin-top: 43px; }
+      .services-head, .gallery-head { display: block; }
+      .services-head .section-intro, .gallery-head .section-intro { margin-top: 18px; }
+      .service-grid { grid-template-columns: 1fr 1fr; }
+      .service-card { min-height: 390px; }
+      .service-card:last-child { grid-column: 1 / -1; min-height: 330px; }
+      .service-card-content { right: 20px; bottom: 22px; left: 20px; }
+      .service-card h3 { font-size: 28px; }
+      .service-card p { font-size: 12px; }
+      .service-subline { font-size: 10px; }
+      .feature { padding: 95px 0; }
+      .feature-grid { grid-template-columns: 1fr; gap: 52px; }
+      .feature-image { min-height: 470px; }
+      .feature-image img { right: 8%; width: 92%; }
+      .feature-copy { order: -1; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 260px 190px 190px; }
+      .gallery-item:first-child { grid-row: span 2; }
+      .gallery-item:nth-child(4) { grid-column: span 2; }
+      .gallery-caption { opacity: 1; transform: none; font-size: 9px; }
+      .process { padding: 95px 0; }
+      .process-layout { gap: 38px; }
+      .cta-band { padding: 75px 0; }
+      .cta-band-inner { display: block; }
+      .cta-band .button { margin-top: 27px; }
+      .contact-grid { gap: 45px; }
+      .footer { padding-top: 60px; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 35px 25px; }
+      .footer-brand { grid-column: 1 / -1; }
+      .footer-address:last-child { grid-column: auto; }
+      .footer-bottom { flex-direction: column; gap: 13px; }
+      .floating-contact { right: 14px; bottom: 14px; padding: 8px; }
+      .floating-contact .floating-label { display: none; }
+      .back-to-top { right: 19px; bottom: 73px; }
+    }
+    @media (max-width: 480px) {
+      .container { width: calc(100% - 34px); }
+      .hero { min-height: 720px; min-height: 100svh; }
+      .hero-content { width: calc(100% - 34px); padding: 112px 8px 100px; }
+      .hero-kicker { font-size: 9px; letter-spacing: .14em; }
+      .hero h1 { font-size: 48px; }
+      .hero-actions { align-items: flex-start; flex-direction: column; }
+      .hero-meta { gap: 10px; font-size: 8px; }
+      .hero-controls button { width: 34px; height: 34px; }
+      .section-title { font-size: 39px; }
+      .intro-stats { gap: 12px; }
+      .stat strong { font-size: 26px; }
+      .stat span { font-size: 8px; }
+      .marquee { padding: 17px 0; }
+      .marquee-item { gap: 18px; padding: 0 18px; font-size: 19px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card, .service-card:last-child { min-height: 360px; grid-column: auto; }
+      .service-subline { flex-direction: column; gap: 7px; }
+      .feature-image { min-height: 385px; }
+      .feature-image .image-chip { width: 145px; bottom: 25px; padding: 16px; }
+      .image-chip strong { font-size: 31px; }
+      .gallery-grid { grid-template-rows: 240px 170px 170px; gap: 9px; }
+      .gallery-item:first-child { grid-row: span 2; }
+      .gallery-caption { right: 10px; bottom: 10px; left: 10px; font-size: 8px; }
+      .process-step { grid-template-columns: 38px 1fr 20px; gap: 12px; padding: 23px 0; }
+      .process-step h3 { font-size: 18px; }
+      .choice-grid, .field-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-brand, .footer-address:last-child { grid-column: auto; }
+      .footer-bottom-links { flex-wrap: wrap; gap: 13px; }
+    }
+
+    /* Header: hamburger menu on tablet + mobile */
+    @media (max-width: 1000px) {
+      html { scroll-padding-top: 88px; }
+      .site-header, .site-header.scrolled { padding-top: 0; }
+      .header-inner, .site-header.scrolled .header-inner { width: 100%; min-height: 72px; padding: 0 20px; border: 0; border-radius: 0; }
+      .brand, .site-header.scrolled .brand { width: 136px; }
+      .header-action { display: none; }
+      .menu-toggle { display: block; }
+      .main-nav { position: fixed; top: 72px; right: 0; bottom: 0; left: 0; flex-direction: column; align-items: stretch; gap: 0; margin: 0; padding: 20px 24px 32px; overflow-y: auto; background: var(--ink); visibility: hidden; transform: translateX(100%); transition: transform .4s var(--ease), visibility 0s .4s; }
+      .main-nav.open { visibility: visible; transform: translateX(0); transition: transform .4s var(--ease); }
+      .main-nav a, .main-nav a:hover, .main-nav a.active { padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,.12); border-radius: 0; background: none; color: #fff; font-family: var(--display); font-size: 24px; font-weight: 500; letter-spacing: -.03em; }
+      .main-nav a.active { color: #ff6b72; }
+      .main-nav a.nav-cta, .main-nav a.nav-cta:hover { display: flex; justify-content: center; margin-top: 26px; padding: 17px 20px; border: 0; border-radius: 12px; background: var(--red); color: #fff; font-family: var(--head); font-size: 16px; font-weight: 700; letter-spacing: 0; }
+    }
+
+    /* Funnel responsive */
+    @media (max-width: 760px) {
+      .wizard { border-radius: 18px; }
+      .wizard-head { padding: 22px 20px 20px; }
+      .wizard-main { padding: 26px 20px; }
+      .field input, .field select, .field textarea { font-size: 16px; }
+    }
+    @media (max-width: 640px) {
+      .choice-grid { grid-template-columns: 1fr; }
+      .choice label { min-height: 86px; }
+    }
+    @media (max-width: 480px) {
+      .wizard-head { padding: 18px 16px 16px; }
+      .wizard-main { padding: 24px 16px; }
+      .wizard-label { font-size: 15px; }
+      .wizard-rail { gap: 8px; }
+      .wizard-rail-step strong { font-size: 12px; }
+      .wizard-rail-step strong span { display: none; }
+      .field-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .wizard-nav { flex-direction: column-reverse; align-items: stretch; }
+      .wizard-nav > span { display: none; }
+      .wizard-next { justify-content: center; }
+      .wizard-back { text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#start" aria-label="KW Home Design – Startseite">
+        <img src="https://kw-homedesign.de/assets/images/5/Logo-a09532eb.png" alt="KW Home Design Logo" />
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#vorteile">Ihre Vorteile</a>
+        <a href="#referenzen">Einblicke</a>
+        <a href="#ablauf">So arbeiten wir</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="nav-cta" href="#kontakt">Projekt anfragen</a>
+      </nav>
+      <div class="header-action">
+        <a class="button" href="#kontakt">Projekt anfragen <span class="arrow">↗</span></a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 / HERO -->
+    <section class="hero" id="start" aria-label="KW Home Design – Raumgestaltung">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png')"></div>
+        <div class="hero-slide" style="background-image:url('https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg')"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="hero-kicker">KW Home Design · Raumgestaltung mit Anspruch</div>
+          <h1>Räume, die<br /><span class="line-two">mehr <span class="accent-word" id="rotatingWord">ausstrahlen.</span></span></h1>
+          <p class="hero-description">Ihr starker Partner für Spanndecken und Raumausstattung. Wir verwandeln Decken, Böden und Wände in ein stimmiges Zuhause – mit hochwertigen Materialien und sauberer Montage.</p>
+          <div class="hero-actions">
+            <a class="button" href="#kontakt">Projekt gemeinsam starten <span class="arrow">↗</span></a>
+            <a class="text-link" href="#leistungen">Leistungen entdecken <span>↓</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom-label">Inspiration für Ihr Zuhause</div>
+      <div class="hero-side-note">Decken · Böden · Wände</div>
+      <div class="hero-meta">
+        <span class="counter" id="slideCounter">01</span>
+        <span>/ 03</span>
+        <span>Einblicke in unsere Welt</span>
+        <div class="hero-controls">
+          <button type="button" id="prevSlide" aria-label="Vorheriges Bild">←</button>
+          <button type="button" id="nextSlide" aria-label="Nächstes Bild">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / INTRO -->
+    <section class="intro" id="ueber-uns">
+      <div class="container intro-grid">
+        <div class="intro-statement reveal">
+          <span class="eyebrow">Willkommen bei KW Home Design</span>
+          <h2 class="section-title">Gutes Design beginnt <em>überall.</em></h2>
+        </div>
+        <div class="intro-copy reveal delay-1">
+          <p class="lead">Schön wohnen ist kein Zufall. Es entsteht aus den richtigen Materialien, einem klaren Blick fürs Detail und einer Umsetzung, auf die man sich verlassen kann.</p>
+          <p>Die Firma KW Home Design ist ein leistungsfähiges Unternehmen aus dem Handwerksbereich und bietet Ihnen viele Möglichkeiten im Bereich Spanndecken und Raumausstattung.</p>
+          <p>Wir legen sehr viel Wert auf die hohe Qualität unserer Produkte und Ihre Zufriedenheit. Ob moderne Deckenlösung, ein neuer Boden oder eine individuelle Wandgestaltung – wir helfen dabei, aus Ihren Vorstellungen einen Raum mit Charakter zu machen.</p>
+          <a class="text-link" href="#vorteile">Was uns auszeichnet <span>↗</span></a>
+          <div class="intro-stats">
+            <div class="stat"><strong>15 Jahre</strong><span>Herstellergarantie auf Spanndecken</span></div>
+            <div class="stat"><strong>1 Tag</strong><span>Einbauzeit bei Spanndecken</span></div>
+            <div class="stat"><strong>Alles</strong><span>Aus einer Hand</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moving statement -->
+    <div class="marquee" aria-label="Decken, Böden, Wände – Räume neu erleben">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Decken mit Charakter <i>✳</i></span><span class="marquee-item">Böden mit Wirkung <i>✳</i></span><span class="marquee-item">Wände mit Persönlichkeit <i>✳</i></span><span class="marquee-item">Räume neu erleben <i>✳</i></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">Decken mit Charakter <i>✳</i></span><span class="marquee-item">Böden mit Wirkung <i>✳</i></span><span class="marquee-item">Wände mit Persönlichkeit <i>✳</i></span><span class="marquee-item">Räume neu erleben <i>✳</i></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 / SERVICES -->
+    <section class="services" id="leistungen">
+      <div class="container">
+        <div class="services-head">
+          <div class="reveal">
+            <span class="eyebrow">Unsere Leistungen</span>
+            <h2 class="section-title">Ein Raum. Viele<br /><em>Möglichkeiten.</em></h2>
+          </div>
+          <p class="section-intro reveal delay-1">Von der Decke bis zum Boden: Entdecken Sie Gestaltungsmöglichkeiten, die Funktion und Ästhetik verbinden – passend zu Ihrem Stil und Ihren Räumen.</p>
+        </div>
+        <div class="service-grid">
+          <a class="service-card reveal" href="https://kw-homedesign.de/deckendesign.html" aria-label="Mehr über Deckendesign erfahren">
+            <img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0642.JPG" alt="Individuelle Spanndecke in einem Wohnraum" loading="lazy" />
+            <span class="service-arrow">↗</span>
+            <div class="service-card-content"><span class="service-index">01 / DECKENDESIGN</span><h3>Decken, die begeistern.</h3><p>Spanndecken in matt, glänzend, lackiert oder mit besonderen Licht- und Akustiklösungen.</p></div>
+          </a>
+          <a class="service-card reveal delay-1" href="https://kw-homedesign.de/bodendesign.html" aria-label="Mehr über Bodendesign erfahren">
+            <img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-2685518_1920.jpg" alt="Hochwertige Boden- und Innenraumgestaltung" loading="lazy" />
+            <span class="service-arrow">↗</span>
+            <div class="service-card-content"><span class="service-index">02 / BODENDESIGN</span><h3>Der richtige Auftritt.</h3><p>Laminat und Vinylboden bringen Wärme, Struktur und Alltagstauglichkeit in Ihre Räume.</p></div>
+          </a>
+          <a class="service-card reveal delay-2" href="https://kw-homedesign.de/wanddesign.html" aria-label="Mehr über Wanddesign erfahren">
+            <img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg" alt="Helle Wandgestaltung und stilvoller Wohnraum" loading="lazy" />
+            <span class="service-arrow">↗</span>
+            <div class="service-card-content"><span class="service-index">03 / WANDDESIGN</span><h3>Wände mit Wirkung.</h3><p>Mit Tapetengestaltung und Wandverklinkung setzen Sie individuelle Akzente.</p></div>
+          </a>
+        </div>
+        <div class="service-subline"><span><strong>Deckendesign:</strong> Spanndecken · Holzdecken · Lichtdecken</span><span><strong>Wand & Boden:</strong> Tapeten · Verklinkung · Laminat · Vinyl</span></div>
+      </div>
+    </section>
+
+    <!-- 04 / BENEFITS -->
+    <section class="feature" id="vorteile">
+      <div class="container feature-grid">
+        <div class="feature-image reveal">
+          <img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/k-GW8_7330.jpg" alt="Hochwertige Spanndecke mit integrierter Beleuchtung" loading="lazy" />
+          <div class="image-chip"><strong>15</strong><span>Jahre Herstellergarantie auf alle Spanndecken</span></div>
+        </div>
+        <div class="feature-copy reveal delay-1">
+          <span class="eyebrow">Das gute Gefühl inklusive</span>
+          <h2 class="section-title">Qualität, die man <em>spürt.</em></h2>
+          <p class="section-intro">Ein schönes Ergebnis soll nicht kompliziert sein. Deshalb setzen wir auf durchdachte Lösungen, hochwertige Produkte und einen Ablauf, der Ihren Alltag möglichst wenig stört.</p>
+          <ul class="feature-list">
+            <li><span class="tick">✓</span><div><strong>15 Jahre Herstellergarantie</strong><small>Auf alle Spanndecken – für ein gutes Gefühl über viele Jahre.</small></div></li>
+            <li><span class="tick">✓</span><div><strong>Schneller Einbau</strong><small>Die Montage einer Spanndecke ist innerhalb eines Tages möglich.</small></div></li>
+            <li><span class="tick">✓</span><div><strong>Alles aus einer Hand</strong><small>Auf Wunsch inklusive Einbau von Lampen aller Art und Rauchmeldern.</small></div></li>
+            <li><span class="tick">✓</span><div><strong>Saubere Umsetzung</strong><small>Keine Verschmutzung der Baustelle – die bisherige Deckengestaltung bleibt erhalten.</small></div></li>
+          </ul>
+          <a class="button" href="#kontakt">Unverbindlich beraten lassen <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / PROJECT IMAGE GRID -->
+    <section class="gallery" id="referenzen">
+      <div class="container">
+        <div class="gallery-head">
+          <div class="reveal"><span class="eyebrow">Material. Licht. Atmosphäre.</span><h2 class="section-title">Inspiration für<br />Ihr <em>Zuhause.</em></h2></div>
+          <div class="reveal delay-1"><p class="section-intro">Jeder Raum erzählt eine eigene Geschichte. Lassen Sie sich von unterschiedlichen Oberflächen, Lichtstimmungen und Gestaltungsideen inspirieren.</p></div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-interior-3012218_1920.png" alt="Modernes Wohnzimmer mit warmer Holz- und Lichtgestaltung" loading="lazy" /><div class="gallery-caption"><span>Wohnen mit Atmosphäre</span><span>↗</span></div></div>
+          <div class="gallery-item reveal delay-1"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/eigenebilder/IMG_0632.JPG" alt="Spanndecke und Holzbalken in einem Wohnbereich" loading="lazy" /><div class="gallery-caption"><span>Decke im Detail</span><span>↗</span></div></div>
+          <div class="gallery-item reveal delay-2"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-bathroom-1336167_1920.jpg" alt="Helles Badezimmer mit hochwertiger Ausstattung" loading="lazy" /><div class="gallery-caption"><span>Klare Linien</span><span>↗</span></div></div>
+          <div class="gallery-item reveal delay-1"><img src="https://kw-homedesign.de/files/kwhomedesign/layout/lizenzfreie/k-room-3051846_1920.jpg" alt="Wohnraum mit heller Decke und eleganter Einrichtung" loading="lazy" /><div class="gallery-caption"><span>Helle Raumwirkung</span><span>↗</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / PROCESS -->
+    <section class="process" id="ablauf">
+      <div class="container process-layout">
+        <div class="process-intro reveal">
+          <span class="eyebrow">Einfach zum neuen Raumgefühl</span>
+          <h2 class="section-title">Von der Idee<br />bis zum <em>Wow.</em></h2>
+          <p class="section-intro">Ein gutes Projekt beginnt mit einem Gespräch. Wir hören zu, schauen uns Ihre Wünsche an und finden gemeinsam die passende Lösung.</p>
+          <a class="button button-dark" href="#kontakt" style="margin-top:30px">Jetzt Projekt starten <span class="arrow">↗</span></a>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal"><span class="process-number">01</span><div><h3>Sie erzählen uns von Ihrer Idee</h3><p>Was möchten Sie verändern? Welche Räume sollen neu gestaltet werden? Teilen Sie uns Ihre Wünsche ganz unkompliziert mit.</p></div><span class="step-arrow">↗</span></div>
+          <div class="process-step reveal delay-1"><span class="process-number">02</span><div><h3>Wir finden die passende Lösung</h3><p>Gemeinsam sprechen wir über Materialien, Oberflächen und Gestaltungsmöglichkeiten – abgestimmt auf Ihr Zuhause.</p></div><span class="step-arrow">↗</span></div>
+          <div class="process-step reveal delay-2"><span class="process-number">03</span><div><h3>Aus Planung wird Realität</h3><p>Nach der Abstimmung setzen wir Ihr Vorhaben fachgerecht um und achten auf einen sauberen, reibungslosen Ablauf.</p></div><span class="step-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / CTA -->
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div class="reveal"><span class="eyebrow">Der erste Schritt ist ganz einfach</span><h2>Bereit für Räume, die sich richtig gut anfühlen?</h2></div>
+        <a class="button reveal delay-1" href="#kontakt">Erzählen Sie uns davon <span class="arrow">↗</span></a>
+      </div>
+    </section>
+
+    <!-- 08 / CONTACT WIZARD -->
+    <section class="contact" id="kontakt">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">Kontakt & Beratung</span>
+          <h2 class="section-title">Lassen Sie uns <em>starten.</em></h2>
+          <p class="section-intro">Ein paar kurze Angaben genügen. Erzählen Sie uns, was Sie vorhaben – wir freuen uns darauf, von Ihnen zu hören.</p>
+          <div class="contact-details">
+            <div class="contact-detail"><span class="contact-icon">⌖</span><div><small>Standort Empfingen</small><strong>Zollernring 12<br />72186 Empfingen</strong><br /><a href="tel:+4974852830609">+49 (0) 7485 2830 609</a></div></div>
+            <div class="contact-detail"><span class="contact-icon">⌖</span><div><small>Standort Lehrensteinsfeld</small><strong>Starenweg 3<br />74251 Lehrensteinsfeld</strong><br /><a href="tel:+4971349069440">+49 (0) 7134 9069 440</a></div></div>
+            <div class="contact-detail"><span class="contact-icon">✉</span><div><small>E-Mail</small><a href="mailto:info@kw-homedesign.de">info@kw-homedesign.de</a></div></div>
+          </div>
+        </div>
+
+        <div class="wizard reveal delay-1" id="projectWizard">
+          <div class="wizard-head">
+            <div class="wizard-top"><span class="wizard-label">Ihre Projektanfrage</span><span class="wizard-count" id="wizardCount">Schritt 01 / 03</span></div>
+            <div class="wizard-rail" id="wizardRail" aria-label="Anfrage-Fortschritt">
+              <div class="wizard-rail-step active" data-rail-step="1"><span class="wizard-rail-bar"></span><strong><span>1</span>Ihr Vorhaben</strong></div>
+              <div class="wizard-rail-step" data-rail-step="2"><span class="wizard-rail-bar"></span><strong><span>2</span>Details</strong></div>
+              <div class="wizard-rail-step" data-rail-step="3"><span class="wizard-rail-bar"></span><strong><span>3</span>Kontakt</strong></div>
+            </div>
+          </div>
+
+          <div class="wizard-main">
+            <form id="projectForm" novalidate>
+              <div class="wizard-step active" data-step="1">
+                <h3>Was möchten Sie verändern?</h3>
+                <p class="wizard-note">Wählen Sie den Bereich, für den Sie sich interessieren.</p>
+                <div class="choice-grid">
+                  <div class="choice"><input type="radio" name="service" id="service-ceiling" value="Spanndecken / Deckendesign" /><label for="service-ceiling"><span class="choice-icon">⌂</span><span class="choice-copy"><strong>Spanndecken</strong><small>Modernes Deckendesign &amp; Lichtkonzepte</small></span></label></div>
+                  <div class="choice"><input type="radio" name="service" id="service-floor" value="Bodendesign" /><label for="service-floor"><span class="choice-icon">▦</span><span class="choice-copy"><strong>Bodendesign</strong><small>Stilvolle Böden für jeden Raum</small></span></label></div>
+                  <div class="choice"><input type="radio" name="service" id="service-wall" value="Wanddesign" /><label for="service-wall"><span class="choice-icon">▤</span><span class="choice-copy"><strong>Wanddesign</strong><small>Akzente, Oberflächen &amp; Gestaltung</small></span></label></div>
+                  <div class="choice"><input type="radio" name="service" id="service-all" value="Komplette Raumgestaltung" /><label for="service-all"><span class="choice-icon">✳</span><span class="choice-copy"><strong>Komplette Raumgestaltung</strong><small>Ein stimmiges Konzept aus einer Hand</small></span></label></div>
+                </div>
+              </div>
+
+              <div class="wizard-step" data-step="2">
+                <h3>Erzählen Sie uns etwas mehr.</h3>
+                <p class="wizard-note">Damit wir Ihre Anfrage besser einordnen können.</p>
+                <div class="field-grid">
+                  <div class="field"><label for="projectScope">Umfang des Projekts</label><select id="projectScope" name="scope"><option value="">Bitte auswählen</option><option>Ein einzelner Raum</option><option>Mehrere Räume</option><option>Gesamtes Objekt</option><option>Gewerbliche Räume</option></select></div>
+                  <div class="field"><label for="projectTiming">Gewünschter Zeitrahmen</label><select id="projectTiming" name="timing"><option value="">Bitte auswählen</option><option>Möglichst bald</option><option>In 1–3 Monaten</option><option>In 3–6 Monaten</option><option>Noch offen / erst in Planung</option></select></div>
+                  <div class="field full"><label for="projectMessage">Ihre Wünsche (optional)</label><textarea id="projectMessage" name="message" placeholder="Gibt es schon konkrete Vorstellungen oder besondere Fragen?"></textarea></div>
+                </div>
+              </div>
+
+              <div class="wizard-step" data-step="3">
+                <h3>Wie erreichen wir Sie?</h3>
+                <p class="wizard-note">Ihre Kontaktdaten für eine persönliche Rückmeldung.</p>
+                <div class="field-grid">
+                  <div class="field"><label for="customerName">Ihr Name *</label><input type="text" id="customerName" name="name" autocomplete="name" required placeholder="Vor- und Nachname" /></div>
+                  <div class="field"><label for="customerPhone">Telefon (optional)</label><input type="tel" id="customerPhone" name="phone" autocomplete="tel" placeholder="Ihre Telefonnummer" /></div>
+                  <div class="field full"><label for="customerEmail">E-Mail-Adresse *</label><input type="email" id="customerEmail" name="email" autocomplete="email" required placeholder="name@beispiel.de" /></div>
+                  <div class="field full"><label for="customerLocation">Ort / PLZ (optional)</label><input type="text" id="customerLocation" name="location" autocomplete="postal-code" placeholder="Wo befindet sich Ihr Projekt?" /></div>
+                </div>
+              </div>
+
+              <div class="form-message" id="formMessage" role="alert"></div>
+              <div class="wizard-nav">
+                <button type="button" class="wizard-back" id="wizardBack" hidden>← Zurück</button>
+                <span></span>
+                <button type="button" class="button wizard-next" id="wizardNext">Weiter zum nächsten Schritt <span class="arrow" aria-hidden="true">↗</span></button>
+              </div>
+              <p class="privacy-note">Im letzten Schritt wird eine vorbereitete E-Mail mit Ihren Angaben geöffnet. Der Versand erfolgt erst, wenn Sie diese in Ihrem E-Mail-Programm absenden.</p>
+            </form>
+            <div class="success-state" id="successState" aria-live="polite">
+              <div class="success-icon">✓</div>
+              <h3>Ihre Anfrage ist vorbereitet.</h3>
+              <p>Ihr E-Mail-Programm sollte sich mit den zusammengestellten Angaben öffnen. Bitte prüfen Sie die Nachricht und senden Sie diese dort ab.</p>
+              <a class="text-link" href="mailto:info@kw-homedesign.de" style="margin-top:22px">E-Mail direkt öffnen <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><a href="#start"><img class="footer-logo" src="https://kw-homedesign.de/assets/images/5/Logo-a09532eb.png" alt="KW Home Design Logo" loading="lazy" /></a><p>Ihr starker Partner für Spanndecken und Raumausstattung. Wir gestalten Räume, in denen man sich gerne aufhält.</p></div>
+        <div><h4>Entdecken</h4><div class="footer-links"><a href="#leistungen">Leistungen</a><a href="#vorteile">Ihre Vorteile</a><a href="#referenzen">Einblicke</a><a href="#ablauf">So arbeiten wir</a><a href="#kontakt">Kontakt</a></div></div>
+        <div><h4>Leistungen</h4><div class="footer-links"><a href="https://kw-homedesign.de/deckendesign.html">Deckendesign</a><a href="https://kw-homedesign.de/bodendesign.html">Bodendesign</a><a href="https://kw-homedesign.de/wanddesign.html">Wanddesign</a><a href="https://kw-homedesign.de/referenzen.html">Referenzen</a></div></div>
+        <div class="footer-address"><h4>Kontakt</h4><p><strong>KW Home Design GmbH & Co. KG</strong>Zollernring 12<br />72186 Empfingen<br /><a href="tel:+4974852830609">+49 (0) 7485 2830 609</a></p><p>Starenweg 3<br />74251 Lehrensteinsfeld<br /><a href="tel:+4971349069440">+49 (0) 7134 9069 440</a></p><p><a href="mailto:info@kw-homedesign.de">info@kw-homedesign.de</a></p></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="currentYear"></span> KW Home Design. Alle Rechte vorbehalten.</span><div class="footer-bottom-links"><a href="https://kw-homedesign.de/impressum.html">Impressum</a><a href="https://kw-homedesign.de/datenschutz.html">Datenschutz</a><a href="https://kw-homedesign.de/agb.html">AGB</a></div><span>Mit Liebe zum Detail gestaltet.</span></div>
+    </div>
+  </footer>
+
+  <a class="floating-contact" href="tel:+4974852830609" aria-label="KW Home Design anrufen"><span class="phone-icon">☎</span><span class="floating-label">Direkt anrufen</span></a>
+  <button class="back-to-top" id="backToTop" aria-label="Zurück nach oben">↑</button>
+
+  <script>
+    // Header, menu, scroll progress and back-to-top control
+    const header = document.getElementById('siteHeader');
+    const progressBar = document.getElementById('scrollProgress');
+    const backToTop = document.getElementById('backToTop');
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    // Highlight the nav link of the section currently in view
+    const spyLinks = Array.from(mainNav.querySelectorAll('a[href^="#"]:not(.nav-cta)'));
+    const spyMap = new Map();
+    spyLinks.forEach(link => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) spyMap.set(target, link);
+    });
+    const spyObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        spyLinks.forEach(link => link.classList.remove('active'));
+        spyMap.get(entry.target).classList.add('active');
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    spyMap.forEach((link, section) => spyObserver.observe(section));
+
+    function updateScrollUI() {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      progressBar.style.width = progress + '%';
+      header.classList.toggle('scrolled', window.scrollY > 35);
+      backToTop.classList.toggle('visible', window.scrollY > 650);
+      if (window.scrollY < 200) spyLinks.forEach(link => link.classList.remove('active'));
+    }
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+    updateScrollUI();
+
+    function closeMenu() {
+      mainNav.classList.remove('open');
+      document.body.classList.remove('menu-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Menü öffnen');
+    }
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      document.body.classList.toggle('menu-open', isOpen);
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Menü schließen' : 'Menü öffnen');
+    });
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+    window.addEventListener('resize', () => { if (window.innerWidth > 1000) closeMenu(); });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Hero slideshow with manual controls and rotating headline word
+    const slides = Array.from(document.querySelectorAll('.hero-slide'));
+    const slideCounter = document.getElementById('slideCounter');
+    const rotatingWord = document.getElementById('rotatingWord');
+    const rotatingWords = ['inspirieren.', 'begeistern.', 'berühren.'];
+    let activeSlide = 0;
+    let slideTimer;
+    function showSlide(index) {
+      activeSlide = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === activeSlide));
+      slideCounter.textContent = String(activeSlide + 1).padStart(2, '0');
+      rotatingWord.style.opacity = '0';
+      window.setTimeout(() => {
+        rotatingWord.textContent = rotatingWords[activeSlide];
+        rotatingWord.style.opacity = '1';
+      }, 220);
+      window.clearInterval(slideTimer);
+      slideTimer = window.setInterval(() => showSlide(activeSlide + 1), 6500);
+    }
+    rotatingWord.style.transition = 'opacity .22s ease';
+    document.getElementById('prevSlide').addEventListener('click', () => showSlide(activeSlide - 1));
+    document.getElementById('nextSlide').addEventListener('click', () => showSlide(activeSlide + 1));
+    slideTimer = window.setInterval(() => showSlide(activeSlide + 1), 6500);
+
+    // Reveal elements as they enter the viewport
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Three-step enquiry funnel. Final step prepares a mailto message; it does not claim server-side delivery.
+    const form = document.getElementById('projectForm');
+    const formSteps = Array.from(document.querySelectorAll('.wizard-step'));
+    const wizardRailSteps = Array.from(document.querySelectorAll('.wizard-rail-step'));
+    const wizardCount = document.getElementById('wizardCount');
+    const wizardTop = document.querySelector('.wizard-head');
+    const wizardBack = document.getElementById('wizardBack');
+    const wizardNext = document.getElementById('wizardNext');
+    const formMessage = document.getElementById('formMessage');
+    const successState = document.getElementById('successState');
+    let currentStep = 1;
+
+    function updateWizard() {
+      formSteps.forEach(step => step.classList.toggle('active', Number(step.dataset.step) === currentStep));
+      wizardRailSteps.forEach((step, index) => {
+        step.classList.toggle('active', index + 1 === currentStep);
+        step.classList.toggle('done', index + 1 < currentStep);
+      });
+      wizardCount.textContent = `Schritt ${String(currentStep).padStart(2, '0')} / 03`;
+      wizardBack.hidden = currentStep === 1;
+      wizardNext.innerHTML = (currentStep === 3 ? 'Anfrage per E-Mail vorbereiten' : 'Weiter zum nächsten Schritt') + ' <span class="arrow" aria-hidden="true">↗</span>';
+      formMessage.classList.remove('show');
+      formMessage.textContent = '';
+    }
+    function showError(message) {
+      formMessage.textContent = message;
+      formMessage.classList.add('show');
+    }
+    function validateStep() {
+      if (currentStep === 1) {
+        if (!form.querySelector('input[name="service"]:checked')) {
+          showError('Bitte wählen Sie zuerst den Bereich aus, für den Sie sich interessieren.');
+          return false;
+        }
+      }
+      if (currentStep === 3) {
+        const name = document.getElementById('customerName');
+        const email = document.getElementById('customerEmail');
+        if (!name.value.trim()) {
+          name.focus();
+          showError('Bitte geben Sie Ihren Namen ein.');
+          return false;
+        }
+        if (!email.value.trim() || !email.checkValidity()) {
+          email.focus();
+          showError('Bitte geben Sie eine gültige E-Mail-Adresse ein.');
+          return false;
+        }
+      }
+      return true;
+    }
+    wizardNext.addEventListener('click', () => {
+      if (!validateStep()) return;
+      if (currentStep < 3) {
+        currentStep += 1;
+        updateWizard();
+        return;
+      }
+      const data = new FormData(form);
+      const values = {
+        service: data.get('service') || 'Nicht angegeben',
+        scope: data.get('scope') || 'Nicht angegeben',
+        timing: data.get('timing') || 'Nicht angegeben',
+        message: data.get('message') || 'Keine zusätzlichen Angaben',
+        name: data.get('name') || '',
+        phone: data.get('phone') || 'Nicht angegeben',
+        email: data.get('email') || '',
+        location: data.get('location') || 'Nicht angegeben'
+      };
+      const subject = encodeURIComponent('Projektanfrage über die KW Home Design Website');
+      const body = encodeURIComponent(
+        `Guten Tag KW Home Design,\n\nich interessiere mich für folgende Leistung: ${values.service}\n\nProjektumfang: ${values.scope}\nGewünschter Zeitrahmen: ${values.timing}\n\nWeitere Wünsche / Nachricht:\n${values.message}\n\nKontaktdaten:\nName: ${values.name}\nTelefon: ${values.phone}\nE-Mail: ${values.email}\nOrt / PLZ: ${values.location}\n\nFreundliche Grüße\n${values.name}`
+      );
+      successState.classList.add('show');
+      form.style.display = 'none';
+      wizardTop.style.display = 'none';
+      window.location.href = `mailto:info@kw-homedesign.de?subject=${subject}&body=${body}`;
+    });
+    wizardBack.addEventListener('click', () => {
+      if (currentStep > 1) {
+        currentStep -= 1;
+        updateWizard();
+      }
+    });
+
+    // Current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
