@@ -4,471 +4,483 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pläster Gebäudereinigung – Qualität seit 1982 | Emsdetten</title>
-<meta name="description" content="Pläster Gebäudereinigung, Emsdetten: Unterhaltsreinigung, Glas- & Fassadenreinigung, Reinraum, Bauschlussreinigung, Photovoltaik, Tatortreinigung, Gerätevermietung. Über 130 Fachkräfte – Qualität seit 1982.">
+<meta name="description" content="Pläster Gebäudereinigung aus Emsdetten: Unterhaltsreinigung, Glas- & Fassadenreinigung, Reinraumreinigung, Bauschlussreinigung, Photovoltaik-Reinigung, Tatortreinigung und Gerätevermietung. Über 130 Fachkräfte – Qualität seit 1982.">
 <link rel="icon" href="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<!-- Only the two logo typefaces: the "Pläster" brush script (Pacifico = closest free match) and Arial (Arimo = metric-identical web version of Arial) -->
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,700;1,700&family=Pacifico&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#06111f;
-  --bg-2:#0b1b30;
-  --bg-3:#10243d;
-  --ice:#eaf4fb;
-  --text:#c9d7e6;
-  --dim:#7d92ab;
-  --sky:#2bb0ec;
-  --sky-2:#7fd3f7;
-  --lime:#d8f26b;
-  --line:rgba(201,215,230,.12);
-  --serif:'Playfair Display',Georgia,serif;
-  --sans:'Inter',system-ui,sans-serif;
-  --ease:cubic-bezier(.16,1,.3,1);
+  --blue:#1fa3e0;        /* "Pläster" blue */
+  --blue-2:#5cc4f0;
+  --royal:#21409a;       /* "GEBÄUDEREINIGUNG" blue */
+  --royal-d:#142a6b;
+  --ink:#0f1f45;
+  --lime:#d7ea4f;        /* logo outline glow */
+  --ice:#eef6fc;
+  --mist:#f5f8fb;
+  --white:#fff;
+  --muted:#5d6b85;
+  --line:rgba(33,64,154,.12);
+  --r:20px;
+  --script:'Pacifico',cursive;
+  --sans:Arial,'Arimo',sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img,video{display:block;max-width:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-button{font:inherit;border:none;background:none;color:inherit;cursor:pointer}
-.wrap{width:min(1320px,92vw);margin-inline:auto}
-.it{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--sky-2)}
-.label{display:inline-flex;align-items:center;gap:.7rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--sky)}
-.label b{display:inline-grid;place-items:center;width:28px;height:28px;border:1px solid var(--sky);border-radius:50%;font-size:.65rem;letter-spacing:0}
-.h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,5.4vw,5rem);line-height:1.02;letter-spacing:-.02em;color:var(--ice)}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1240px,92vw);margin-inline:auto}
+.script{font-family:var(--script);font-weight:400;text-transform:none;letter-spacing:0;color:var(--blue)}
+.kicker{display:inline-flex;align-items:center;gap:.7rem;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--royal)}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(31,163,224,.18)}
+.h2{font-weight:700;text-transform:uppercase;font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.02;letter-spacing:-.025em;color:var(--royal);margin-top:1rem}
+.h2 .script{display:inline-block;font-size:1.15em;line-height:.8;transform:translateY(.06em) rotate(-3deg);padding:0 .08em}
+.lead{color:var(--muted);font-size:1.08rem;max-width:560px}
 
-/* grain */
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.7rem;border-radius:12px;font-weight:700;font-size:.92rem;letter-spacing:.02em;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s,color .35s;position:relative}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px rgba(31,163,224,.35)}
+.btn-blue:hover{background:var(--royal);transform:translateY(-2px);box-shadow:0 14px 30px rgba(33,64,154,.35)}
+.btn-white{background:#fff;color:var(--royal)}
+.btn-white:hover{background:var(--lime);transform:translateY(-2px)}
+.btn-line{border:2px solid rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{background:#fff;color:var(--royal);border-color:#fff}
 
-/* preloader */
-.loader{position:fixed;inset:0;background:var(--bg);z-index:1000;display:grid;place-items:center;transition:clip-path 1.1s var(--ease) .2s;clip-path:inset(0 0 0 0)}
-.loader.done{clip-path:inset(0 0 100% 0);pointer-events:none}
-.loader{animation:loaderFailsafe 0s 4s forwards}
-@keyframes loaderFailsafe{to{visibility:hidden;pointer-events:none}}
-.loader-inner{text-align:center}
-.loader-inner .big{font-family:var(--serif);font-size:clamp(3rem,10vw,7rem);color:var(--ice);line-height:1;overflow:hidden}
-.loader-inner .big span{display:inline-block;animation:upIn 1s var(--ease) both}
-.loader-inner small{display:block;margin-top:1rem;letter-spacing:.3em;font-size:.7rem;color:var(--dim);text-transform:uppercase}
-.loader-bar{width:180px;height:1px;background:var(--line);margin:1.4rem auto 0;overflow:hidden}
-.loader-bar i{display:block;height:100%;background:var(--sky);animation:load 1.1s var(--ease) forwards}
-@keyframes load{from{width:0}to{width:100%}}
-@keyframes upIn{from{transform:translateY(100%)}to{transform:none}}
+/* Progress */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--blue),var(--lime));transform:scaleX(0);transform-origin:0 50%;z-index:300}
 
-/* ---------- NAV (floating pill) ---------- */
-.nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:100;width:min(1320px,94vw);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem .6rem .55rem .7rem;border-radius:999px;background:rgba(11,27,48,.55);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border:1px solid var(--line);transition:transform .6s var(--ease),background .4s}
-.nav.hide{transform:translate(-50%,-140%)}
-.nav .logo{background:#fff;border-radius:999px;padding:.35rem .9rem;display:flex;align-items:center}
-.nav .logo img{height:36px;width:auto}
-.nav-links{display:flex;gap:.3rem;font-size:.88rem}
-.nav-links a{padding:.6rem 1rem;border-radius:999px;transition:background .3s,color .3s}
-.nav-links a:hover,.nav-links a.on{background:rgba(255,255,255,.08);color:#fff}
-.nav-cta{display:flex;gap:.5rem;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;font-size:.88rem;transition:transform .4s var(--ease),background .3s,color .3s}
-.pill-lime{background:var(--lime);color:var(--bg)}
-.pill-lime:hover{background:#fff}
-.pill-line{border:1px solid var(--line);color:var(--ice)}
-.pill-line:hover{border-color:var(--sky);color:var(--sky)}
-.pill svg{width:16px;height:16px}
-.menu-btn{display:none;width:46px;height:46px;border-radius:50%;background:var(--lime);color:var(--bg);place-items:center}
-.menu-btn svg{width:20px;height:20px}
-.drawer{position:fixed;inset:0;z-index:99;background:var(--bg-2);padding:7rem 6vw 3rem;display:flex;flex-direction:column;justify-content:space-between;transform:translateY(-100%);transition:transform .8s var(--ease)}
-.drawer.open{transform:none}
-.drawer nav a{display:block;font-family:var(--serif);font-size:clamp(2.2rem,9vw,3.4rem);color:var(--ice);line-height:1.25;border-bottom:1px solid var(--line);padding:.3rem 0}
-.drawer nav a span{font-family:var(--sans);font-size:.8rem;color:var(--sky);vertical-align:top;margin-right:.8rem}
+/* Header */
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.scrolled{border-color:var(--line);box-shadow:0 10px 30px rgba(15,31,69,.06)}
+.nav{display:flex;align-items:center;gap:2rem;padding:.9rem 0}
+.logo img{height:56px;width:auto;transition:height .35s var(--ease)}
+header.scrolled .logo img{height:46px}
+.menu{display:flex;gap:.3rem;margin-left:auto;font-size:.9rem;font-weight:700}
+.menu a{padding:.55rem .9rem;border-radius:10px;color:var(--ink);transition:background .3s,color .3s}
+.menu a:hover,.menu a.active{background:var(--ice);color:var(--royal)}
+.call{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted);line-height:1.2}
+.call b{display:block;color:var(--royal);font-size:.98rem}
+.call .ring{width:42px;height:42px;border-radius:12px;background:var(--royal);color:#fff;display:grid;place-items:center;flex:none}
+.call .ring svg{width:19px;height:19px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;background:var(--royal);position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:#fff;transition:.35s var(--ease)}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger.open span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:22px;transform:rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:90;background:var(--royal);padding:7rem 8vw 3rem;display:flex;flex-direction:column;gap:.4rem;transform:translateY(-100%);transition:transform .6s var(--ease)}
+.mnav.open{transform:none}
+.mnav a{color:#fff;font-weight:700;font-size:1.8rem;text-transform:uppercase;letter-spacing:-.01em;padding:.35rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.mnav .script{color:var(--lime);font-size:2.2rem;margin-top:auto}
 
-/* ---------- HERO ---------- */
-.hero{position:relative;min-height:100vh;padding:9rem 0 0;display:flex;flex-direction:column;overflow:clip}
-.hero-glow{position:absolute;width:70vw;height:70vw;max-width:1000px;max-height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(43,176,236,.22),transparent 60%);left:50%;top:-25%;transform:translateX(-50%);pointer-events:none}
-.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;position:relative;z-index:2}
-.hero-top p{max-width:360px;font-size:.98rem;color:var(--dim)}
-.hero-top .meta{text-align:right;font-size:.8rem;color:var(--dim);line-height:1.8}
-.hero-top .meta strong{color:var(--ice);font-weight:500}
-.hero-title{position:relative;z-index:2;font-family:var(--serif);font-weight:500;color:var(--ice);font-size:clamp(3.4rem,11.5vw,11.5rem);line-height:.9;letter-spacing:-.035em;margin:3rem 0 2rem}
-.hero-title .row{display:flex;align-items:center;gap:2vw;overflow:hidden;white-space:nowrap}
-.hero-title .row > span{display:inline-block;transform:translateY(105%);transition:transform 1.3s var(--ease)}
-.loaded .hero-title .row > span{transform:none}
-.loaded .hero-title .row:nth-child(2) > span{transition-delay:.1s}
-.loaded .hero-title .row:nth-child(3) > span{transition-delay:.2s}
-.hero-title .row.r2{justify-content:flex-end}
-.hero-title .pic{display:inline-block;width:clamp(90px,16vw,250px);height:clamp(60px,9vw,150px);border-radius:999px;overflow:hidden;vertical-align:middle;transform:scale(0);transition:transform 1.2s var(--ease) .5s;flex:none}
-.loaded .hero-title .pic{transform:none}
-.hero-title .pic img,.hero-title .pic video{width:100%;height:100%;object-fit:cover}
-.hero-title em{font-style:italic;color:var(--sky-2);font-weight:400}
-.hero-bottom{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:2rem;padding-bottom:2.5rem;margin-top:auto}
-.typer{font-size:1.05rem;color:var(--ice)}
-.typer .t{color:var(--lime);border-right:2px solid var(--lime);padding-right:3px;animation:caret 1s steps(1) infinite}
-@keyframes caret{50%{border-color:transparent}}
-.circle-cta{position:relative;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--bg);transition:transform .5s var(--ease)}
-.circle-cta svg.txt{position:absolute;inset:0;animation:spin 16s linear infinite}
-.circle-cta .arr{width:34px;height:34px;transition:transform .5s var(--ease)}
-.circle-cta:hover .arr{transform:rotate(-45deg)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.hero-stats{display:flex;gap:2.2rem;justify-content:flex-end}
-.hero-stats div{text-align:right}
-.hero-stats strong{display:block;font-family:var(--serif);font-size:2.4rem;color:var(--ice);font-weight:500;line-height:1}
-.hero-stats small{font-size:.78rem;color:var(--dim)}
+/* Hero */
+.hero{padding:1.2rem 0 0}
+.hero-frame{position:relative;border-radius:32px;overflow:hidden;min-height:min(760px,calc(100vh - 120px));display:flex;align-items:flex-end;isolation:isolate}
+.hero-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.06);animation:zoomOut 2.4s var(--ease) forwards}
+@keyframes zoomOut{to{transform:scale(1)}}
+.hero-frame::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(20,42,107,.94) 0%,rgba(20,42,107,.78) 42%,rgba(31,163,224,.18) 100%)}
+.hero-in{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:end;width:100%;padding:clamp(2rem,5vw,4.5rem)}
+.hero .tag{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.5rem .9rem;border-radius:999px}
+.hero .tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(215,234,79,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 10px rgba(215,234,79,0)}}
+.hero h1{color:#fff;font-weight:700;text-transform:uppercase;font-size:clamp(2.6rem,6.6vw,5.9rem);line-height:.95;letter-spacing:-.035em;margin:1.4rem 0 1.4rem}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln > span{display:inline-block;transform:translateY(105%);animation:up 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2) > span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3) > span{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.hero h1 .script{color:var(--lime);font-size:1.12em;text-transform:none;letter-spacing:0;display:inline-block;transform:rotate(-4deg);line-height:.7;padding:0 .1em}
+.hero p{color:#d5e3f6;font-size:1.1rem;max-width:540px;opacity:0;animation:fadeUp 1s .5s var(--ease) forwards}
+.hero p strong{color:#fff}
+.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem;opacity:0;animation:fadeUp 1s .7s var(--ease) forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.quick{background:rgba(255,255,255,.96);border-radius:22px;padding:1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.25);opacity:0;animation:fadeUp 1s .9s var(--ease) forwards}
+.quick h3{font-size:1.02rem;text-transform:uppercase;letter-spacing:.02em;color:var(--royal)}
+.quick h3 .script{font-size:1.4rem;text-transform:none;display:block;line-height:1.1;margin-bottom:.2rem}
+.quick p.s{font-size:.85rem;color:var(--muted);margin:.3rem 0 1rem}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.qgrid button{text-align:left;font-size:.82rem;font-weight:700;color:var(--ink);padding:.7rem .8rem;border-radius:10px;background:var(--mist);border:1.5px solid transparent;transition:.25s var(--ease);display:flex;align-items:center;justify-content:space-between;gap:.4rem}
+.qgrid button::after{content:"→";color:var(--blue);transition:transform .25s}
+.qgrid button:hover{border-color:var(--blue);background:var(--ice)}
+.qgrid button:hover::after{transform:translateX(3px)}
 
-/* ---------- photo strip (parallax columns) ---------- */
-.strip{position:relative;height:120vh;overflow:clip;margin-top:-2rem}
-.strip-cols{position:absolute;inset:-20% -5%;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;transform:rotate(-6deg)}
-.strip-col{display:flex;flex-direction:column;gap:1.2rem;will-change:transform}
-.strip-col figure{border-radius:20px;overflow:hidden;aspect-ratio:3/4;background:var(--bg-3)}
-.strip-col figure img,.strip-col figure video{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
-.strip-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(6,17,31,.35),rgba(6,17,31,.92) 75%);display:grid;place-items:center;text-align:center;padding:2rem}
-.strip-overlay h2{font-family:var(--serif);font-weight:500;color:var(--ice);font-size:clamp(2.2rem,5.6vw,5.4rem);line-height:1.05;max-width:1000px;letter-spacing:-.02em}
-.strip-overlay p{margin-top:1.4rem;color:var(--text);max-width:560px;margin-inline:auto}
+/* Trust bar */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);margin-top:-1px}
+.trust div{padding:2rem 1.5rem;border-right:1px solid var(--line);display:flex;align-items:center;gap:1rem}
+.trust div:last-child{border:none}
+.trust strong{font-size:clamp(2rem,3.4vw,2.9rem);font-weight:700;color:var(--royal);letter-spacing:-.04em;line-height:1}
+.trust div > span{font-size:.86rem;color:var(--muted);line-height:1.35}
 
-/* ---------- ticker ---------- */
-.ticker{border-block:1px solid var(--line);overflow:hidden;padding:1.6rem 0;background:var(--bg)}
+/* Ticker */
+.ticker{background:var(--royal);color:#fff;overflow:hidden;padding:1.1rem 0;border-radius:0}
 .ticker-track{display:flex;width:max-content;animation:tick 40s linear infinite}
 .ticker:hover .ticker-track{animation-play-state:paused}
-.ticker-set{display:flex;align-items:center}
-.ticker-set span{font-family:var(--serif);font-size:clamp(2rem,4.6vw,4rem);color:var(--ice);padding:0 1.8rem;white-space:nowrap;transition:color .3s}
-.ticker-set span:nth-child(4n+3){font-style:italic;color:transparent;-webkit-text-stroke:1px var(--sky-2)}
-.ticker-set i{width:16px;height:16px;flex:none;background:var(--lime);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+.ticker-item{display:flex;align-items:center;gap:2rem;padding-right:2rem;white-space:nowrap;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(.95rem,1.6vw,1.2rem)}
+.ticker-item .script{color:var(--lime);text-transform:none;font-size:1.5em;letter-spacing:0}
 @keyframes tick{to{transform:translateX(-50%)}}
 
-/* ---------- ABOUT: scroll-highlighted text ---------- */
-.about{padding:10rem 0 6rem}
-.about-head{display:flex;justify-content:space-between;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
-.reveal-text{font-family:var(--serif);font-size:clamp(1.8rem,3.9vw,3.6rem);line-height:1.22;letter-spacing:-.01em;color:var(--ice)}
-.reveal-text .wd{opacity:.15;transition:opacity .25s linear}
-.reveal-text .wd.lit{opacity:1}
-.reveal-text .wd.hl{color:var(--sky-2);font-style:italic}
+/* Section */
+.sec{padding:7.5rem 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:3.5rem}
 
-/* bento */
-.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(170px,auto);gap:1rem;margin-top:5rem}
-.tile{border-radius:26px;background:var(--bg-2);border:1px solid var(--line);padding:2rem;position:relative;overflow:hidden;transition:border-color .4s,transform .6s var(--ease)}
-.tile:hover{border-color:rgba(43,176,236,.45)}
-.tile h4{font-family:var(--serif);font-size:1.5rem;font-weight:500;color:var(--ice);margin-bottom:.5rem}
-.tile p{font-size:.95rem;color:var(--dim)}
-.tile .num{font-family:var(--serif);font-size:clamp(3.4rem,6vw,5.6rem);line-height:.9;color:var(--ice);font-weight:500}
-.tile .num sup{font-size:.4em;color:var(--lime);vertical-align:top;margin-left:.1em}
-.t-video{grid-column:span 5;grid-row:span 3;padding:0;border:none}
-.t-video video{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.t-video .cap{position:absolute;left:1.2rem;right:1.2rem;bottom:1.2rem;background:rgba(6,17,31,.6);backdrop-filter:blur(12px);border-radius:16px;padding:1rem 1.2rem;display:flex;align-items:center;gap:.8rem;font-size:.85rem;color:var(--ice)}
-.t-video .cap i{width:9px;height:9px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 0 rgba(255,77,77,.6);animation:pulse 1.6s infinite;flex:none}
-@keyframes pulse{to{box-shadow:0 0 0 12px rgba(255,77,77,0)}}
-.t-a{grid-column:span 4}
-.t-b{grid-column:span 3;background:var(--lime);border:none}
-.t-b .num,.t-b p{color:var(--bg)}
-.t-b .num sup{color:var(--bg)}
-.t-c{grid-column:span 7;display:flex;flex-direction:column;justify-content:space-between}
-.t-d{grid-column:span 3;background:var(--sky);border:none}
-.t-d .num,.t-d p{color:#fff}
-.t-d .num sup{color:#fff}
-.t-e{grid-column:span 4}
-.tile .t-quote{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.4rem);color:var(--ice);font-style:italic;line-height:1.2}
-.checks{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1.4rem;margin-top:1.4rem}
-.checks span{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem}
-.checks svg{width:18px;height:18px;color:var(--lime);flex:none;margin-top:3px}
-
-/* ---------- SERVICES: index list w/ cursor image ---------- */
-.services{padding:8rem 0;background:var(--ice);color:#2b3c52;position:relative}
-.services .h2{color:var(--bg)}
-.services .label{color:#0f7fb4}
-.services .label b{border-color:#0f7fb4}
-.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:4rem}
-.svc-head p{max-width:400px;color:#4d6079}
-.svc-list{border-top:1px solid rgba(6,17,31,.15)}
-.svc-row{border-bottom:1px solid rgba(6,17,31,.15);position:relative}
-.svc-btn{width:100%;display:grid;grid-template-columns:80px 1fr auto 60px;align-items:center;gap:1.5rem;padding:2.1rem 0;text-align:left;color:var(--bg);position:relative;z-index:1}
-.svc-btn .n{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:#0f7fb4}
-.svc-btn h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,3.8vw,3.4rem);line-height:1;letter-spacing:-.015em;transition:transform .6s var(--ease),color .3s}
-.svc-btn .tags{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:flex-end}
-.svc-btn .tags span{font-size:.75rem;padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(6,17,31,.18);white-space:nowrap}
-.svc-btn .plus{width:52px;height:52px;border-radius:50%;border:1px solid rgba(6,17,31,.25);display:grid;place-items:center;transition:.5s var(--ease)}
-.svc-btn .plus svg{width:18px;height:18px;transition:transform .5s var(--ease)}
-.svc-row::before{content:"";position:absolute;inset:0;background:var(--bg);transform:scaleY(0);transform-origin:bottom;transition:transform .6s var(--ease)}
-@media (hover:hover){
-  .svc-row:hover::before{transform:scaleY(1)}
-  .svc-row:hover .svc-btn{color:var(--ice)}
-  .svc-row:hover .svc-btn h3{transform:translateX(18px)}
-  .svc-row:hover .svc-btn .tags span{border-color:rgba(255,255,255,.2)}
-  .svc-row:hover .svc-btn .plus{background:var(--lime);border-color:var(--lime);color:var(--bg)}
-  .svc-row:hover .svc-btn .n{color:var(--sky-2)}
-  .svc-row:hover .svc-panel{color:var(--text)}
-}
-.svc-row.open::before{transform:scaleY(1)}
-.svc-row.open .svc-btn{color:var(--ice)}
-.svc-row.open .svc-btn .n{color:var(--sky-2)}
-.svc-row.open .svc-btn .plus{background:var(--lime);border-color:var(--lime);color:var(--bg)}
-.svc-row.open .svc-btn .plus svg{transform:rotate(45deg)}
-.svc-row.open .svc-btn .tags span{border-color:rgba(255,255,255,.2)}
-.svc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--ease);position:relative;z-index:1;color:var(--text)}
-.svc-row.open .svc-panel{grid-template-rows:1fr}
-.svc-panel > div{overflow:hidden}
-.svc-panel-in{display:grid;grid-template-columns:80px 1.1fr .9fr;gap:1.5rem;padding:0 0 2.6rem}
-.svc-panel-in p{font-size:1.02rem;max-width:560px}
-.svc-panel-in img{border-radius:18px;width:100%;aspect-ratio:16/10;object-fit:cover}
-.svc-panel-in .go{display:inline-flex;margin-top:1.4rem;gap:.5rem;align-items:center;color:var(--lime);font-weight:600;border-bottom:1px solid currentColor;padding-bottom:.2rem}
-.cursor-img{position:fixed;left:0;top:0;width:340px;height:240px;border-radius:20px;overflow:hidden;pointer-events:none;z-index:50;opacity:0;transform:translate(-50%,-50%) scale(.6) rotate(-6deg);transition:opacity .35s,transform .5s var(--ease);box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.cursor-img.show{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
-.cursor-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
-.cursor-img img.on{opacity:1}
-
-/* ---------- EXTRAS: tilt cards ---------- */
-.extras{padding:8rem 0}
-.ex-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.5rem;perspective:1000px}
-.ex{border-radius:26px;padding:2rem;min-height:340px;display:flex;flex-direction:column;background:linear-gradient(160deg,var(--bg-3),var(--bg-2));border:1px solid var(--line);transform-style:preserve-3d;transition:transform .2s,border-color .4s;position:relative;overflow:hidden}
-.ex::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(127,211,247,.18),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
-.ex:hover{border-color:rgba(127,211,247,.4)}
-.ex:hover::after{opacity:1}
-.ex .ic{width:58px;height:58px;border-radius:18px;background:rgba(216,242,107,.12);color:var(--lime);display:grid;place-items:center;transform:translateZ(40px)}
-.ex .ic svg{width:26px;height:26px}
-.ex h4{font-family:var(--serif);font-weight:500;font-size:1.7rem;color:var(--ice);margin-top:auto;transform:translateZ(30px)}
-.ex p{font-size:.93rem;color:var(--dim);margin-top:.5rem;transform:translateZ(20px)}
-.ex .src{position:absolute;top:1.6rem;right:1.6rem;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-
-/* ---------- PROCESS: vertical line draw ---------- */
-.process{padding:8rem 0;background:var(--bg-2);border-block:1px solid var(--line)}
-.proc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem}
-.proc-sticky{position:sticky;top:130px;align-self:start}
-.proc-sticky .big-n{font-family:var(--serif);font-size:clamp(8rem,18vw,16rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--sky);margin-top:2rem}
-.proc-sticky .big-n span{display:inline-block;transition:opacity .35s,transform .5s var(--ease)}
-.proc-sticky .big-n span.swap{opacity:0;transform:translateY(30%)}
-.timeline{position:relative;padding-left:3rem}
-.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:1px;background:var(--line)}
-.timeline .fill{position:absolute;left:9px;top:8px;width:1px;background:linear-gradient(var(--lime),var(--sky));height:0}
-.tl-item{position:relative;padding:0 0 4.5rem}
-.tl-item:last-child{padding-bottom:0}
-.tl-item .dot{position:absolute;left:-3rem;top:6px;width:19px;height:19px;border-radius:50%;background:var(--bg-2);border:1px solid var(--dim);transition:.4s var(--ease)}
-.tl-item.active .dot{background:var(--lime);border-color:var(--lime);box-shadow:0 0 0 6px rgba(216,242,107,.15)}
-.tl-item small{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}
-.tl-item h4{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,3vw,2.6rem);color:var(--ice);margin:.4rem 0 .7rem;opacity:.35;transition:opacity .5s}
-.tl-item p{color:var(--dim);max-width:520px;opacity:.35;transition:opacity .5s}
-.tl-item.active h4,.tl-item.active p{opacity:1}
-
-/* ---------- PARTNERS + REVIEWS ---------- */
-.partners{padding:8rem 0 6rem}
-.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:3rem 0 5rem}
-.p-card{display:flex;align-items:center;gap:1.6rem;padding:1.6rem;border-radius:24px;border:1px solid var(--line);background:var(--bg-2);transition:.5s var(--ease)}
-.p-card:hover{border-color:var(--sky);transform:translateY(-4px)}
-.p-card .lg{width:150px;height:96px;border-radius:16px;background:#fff;display:grid;place-items:center;padding:.8rem;flex:none}
-.p-card .lg img{max-height:100%;object-fit:contain}
-.p-card h4{font-family:var(--serif);color:var(--ice);font-weight:500;font-size:1.45rem}
-.p-card p{font-size:.88rem;color:var(--dim)}
-.p-card .go{margin-left:auto;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.5s var(--ease);flex:none}
-.p-card:hover .go{background:var(--lime);color:var(--bg);border-color:var(--lime);transform:rotate(-45deg)}
-.p-card .go svg{width:16px;height:16px}
-.reviews{display:grid;grid-template-columns:.75fr 1.25fr;gap:3rem;align-items:start;border-top:1px solid var(--line);padding-top:4rem}
-.reviews .stars{display:flex;gap:3px;color:var(--lime);margin:1rem 0}
-.reviews .stars svg{width:20px;height:20px}
-.widget{background:#fff;border-radius:24px;padding:1rem;min-height:280px;color:#222}
-
-/* ---------- FUNNEL (conversational) ---------- */
-.quote-sec{padding:8rem 0;position:relative;overflow:clip}
-.quote-sec .orb{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(43,176,236,.25),transparent 65%);right:-200px;top:0;pointer-events:none;animation:drift 14s ease-in-out infinite}
-@keyframes drift{50%{transform:translate(-80px,80px)}}
-.q-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;position:relative}
-.q-left .h2{margin:1.2rem 0}
-.q-left p{color:var(--dim);max-width:420px}
-.q-steps{list-style:none;margin-top:2.4rem;display:grid;gap:.4rem;counter-reset:s}
-.q-steps li{display:flex;align-items:center;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line);color:var(--dim);transition:color .4s;font-size:.95rem}
-.q-steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-style:italic;color:var(--dim);width:2rem}
-.q-steps li.on{color:var(--ice)}
-.q-steps li.on::before{color:var(--lime)}
-.q-steps li.ok::after{content:"✓";margin-left:auto;color:var(--lime)}
-.chat{background:var(--bg-2);border:1px solid var(--line);border-radius:30px;overflow:hidden;display:flex;flex-direction:column;height:680px;box-shadow:0 40px 100px rgba(0,0,0,.35)}
-.chat-head{display:flex;align-items:center;gap:.9rem;padding:1.1rem 1.4rem;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
-.chat-head .av{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;flex:none}
-.chat-head .av img{width:90%}
-.chat-head b{display:block;color:var(--ice);font-size:.95rem}
-.chat-head small{color:#7ee2a8;font-size:.78rem;display:flex;align-items:center;gap:.4rem}
-.chat-head small::before{content:"";width:7px;height:7px;border-radius:50%;background:#7ee2a8}
-.chat-head .prog{margin-left:auto;width:120px;height:4px;border-radius:4px;background:var(--line);overflow:hidden}
-.chat-head .prog i{display:block;height:100%;width:0;background:var(--lime);transition:width .6s var(--ease)}
-.chat-body{flex:1;overflow-y:auto;padding:1.6rem 1.4rem;display:flex;flex-direction:column;gap:.9rem;scroll-behavior:smooth}
-.chat-body::-webkit-scrollbar{width:6px}.chat-body::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
-.msg{max-width:82%;padding:.9rem 1.15rem;border-radius:20px;font-size:.95rem;line-height:1.5;animation:pop .5s var(--ease) both}
-.msg.bot{background:var(--bg-3);color:var(--ice);border-bottom-left-radius:6px;align-self:flex-start}
-.msg.me{background:var(--lime);color:var(--bg);border-bottom-right-radius:6px;align-self:flex-end;font-weight:500}
-.msg.typing{display:flex;gap:4px;padding:1rem 1.2rem}
-.msg.typing i{width:7px;height:7px;border-radius:50%;background:var(--dim);animation:bounce 1s infinite}
-.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}
-@keyframes bounce{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}
-@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
-.chat-foot{border-top:1px solid var(--line);padding:1.1rem 1.2rem;min-height:96px}
-.choices{display:flex;flex-wrap:wrap;gap:.5rem;animation:pop .5s var(--ease) both}
-.choice{padding:.7rem 1.1rem;border-radius:999px;border:1px solid rgba(127,211,247,.35);color:var(--ice);font-size:.88rem;transition:.3s var(--ease)}
-.choice:hover{background:var(--sky);border-color:var(--sky);color:#fff;transform:translateY(-2px)}
-.inrow{display:flex;gap:.6rem;animation:pop .5s var(--ease) both}
-.inrow input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.9rem 1.2rem;color:var(--ice);font:inherit;font-size:.95rem;outline:none;transition:border-color .3s}
-.inrow input:focus{border-color:var(--sky)}
-.send{width:50px;height:50px;border-radius:50%;background:var(--lime);color:var(--bg);display:grid;place-items:center;flex:none;transition:transform .3s var(--ease)}
-.send:hover{transform:scale(1.08)}
-.send svg{width:18px;height:18px}
-.err-t{color:#ff8a8a;font-size:.8rem;margin-top:.5rem;padding-left:1rem}
-.consent-row{display:flex;align-items:flex-start;gap:.6rem;font-size:.8rem;color:var(--dim);margin-bottom:.8rem}
-.consent-row input{accent-color:var(--lime);margin-top:3px}
-.consent-row a{color:var(--sky-2);text-decoration:underline}
-.sumcard{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:1rem 1.2rem;font-size:.85rem;display:grid;gap:.35rem;align-self:stretch;animation:pop .5s var(--ease) both}
-.sumcard div{display:flex;justify-content:space-between;gap:1rem}
-.sumcard span{color:var(--dim)}
-.sumcard b{color:var(--ice);font-weight:500;text-align:right}
-
-/* ---------- CTA + FOOTER ---------- */
-.final{padding:8rem 0 0;text-align:center;position:relative;overflow:clip}
-.final h2{font-family:var(--serif);font-weight:500;font-size:clamp(3rem,10vw,9.5rem);line-height:.92;color:var(--ice);letter-spacing:-.03em}
-.final h2 em{color:var(--sky-2)}
-.magnet{display:inline-grid;place-items:center;width:200px;height:200px;border-radius:50%;background:var(--lime);color:var(--bg);font-weight:600;margin:3rem auto 0;transition:transform .3s var(--ease);font-size:1rem}
-.magnet span{display:flex;flex-direction:column;align-items:center;gap:.4rem;pointer-events:none}
-.magnet svg{width:26px;height:26px}
-.contact-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:6rem;text-align:left}
-.c-box{border:1px solid var(--line);border-radius:22px;padding:1.6rem;transition:.4s var(--ease)}
-.c-box:hover{border-color:var(--sky);background:var(--bg-2)}
-.c-box small{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sky)}
-.c-box a,.c-box p{display:block;color:var(--ice);margin-top:.5rem;font-size:1rem}
-.c-box a:hover{color:var(--lime)}
-.map{margin-top:1rem;border-radius:22px;overflow:hidden;height:340px;border:1px solid var(--line)}
-.map iframe{width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.7) contrast(.9)}
-footer{margin-top:5rem;border-top:1px solid var(--line);padding:3rem 0 2rem;text-align:left}
-.f-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.3fr;gap:2.5rem}
-.f-cols h5{color:var(--ice);font-size:.9rem;margin-bottom:1rem;font-weight:600}
-.f-cols ul{list-style:none;display:grid;gap:.45rem;font-size:.9rem;color:var(--dim)}
-.f-cols a:hover{color:var(--lime)}
-.f-logo{display:inline-block;background:#fff;border-radius:14px;padding:.5rem .9rem;margin-bottom:1rem}
-.f-logo img{height:48px}
-.imp{font-size:.85rem;color:var(--dim);line-height:1.75}
-.imp strong{color:var(--ice);font-weight:500}
-.f-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.8rem;color:var(--dim)}
-.f-legal a:hover{color:#fff}
-.giant{font-family:var(--serif);font-weight:700;font-size:clamp(5rem,24vw,22rem);line-height:.78;letter-spacing:-.05em;text-align:center;background:linear-gradient(180deg,rgba(127,211,247,.25),transparent 85%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:3rem;user-select:none}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(50px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+/* Reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 
-/* sticky call bar (mobile) */
-.callbar{display:none}
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.collage{position:relative;height:600px}
+.collage .c1{position:absolute;left:0;top:0;width:74%;height:82%;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px rgba(15,31,69,.18)}
+.collage .c1 video{width:100%;height:100%;object-fit:cover}
+.collage .c2{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1;border-radius:var(--r);overflow:hidden;border:8px solid #fff;box-shadow:0 24px 50px rgba(15,31,69,.18)}
+.collage .c2 img{width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;left:58%;top:6%;width:132px;height:132px;border-radius:50%;background:var(--lime);display:grid;place-items:center;text-align:center;color:var(--royal);box-shadow:0 18px 40px rgba(15,31,69,.2);animation:bob 6s ease-in-out infinite}
+.seal svg{position:absolute;inset:0;animation:spin 22s linear infinite}
+.seal b{font-family:var(--script);font-weight:400;font-size:1.7rem;line-height:1;color:var(--royal)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.about-text p{color:#3a4866;margin-bottom:1.2rem}
+.about-text p.big{font-size:clamp(1.2rem,1.9vw,1.5rem);line-height:1.45;color:var(--ink);font-weight:700}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.2rem}
+.val{padding:1.3rem;border-radius:16px;background:var(--mist);border:1px solid var(--line);transition:.4s var(--ease)}
+.val:hover{background:#fff;box-shadow:0 18px 40px rgba(15,31,69,.08);transform:translateY(-4px)}
+.val .ic{width:40px;height:40px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;margin-bottom:.8rem}
+.val .ic svg{width:20px;height:20px}
+.val h4{font-size:.98rem;color:var(--royal);margin-bottom:.25rem}
+.val p{font-size:.88rem!important;color:var(--muted)!important;margin:0!important;line-height:1.5}
 
-/* ---------- responsive ---------- */
-@media (max-width:1080px){
-  .nav-links,.nav-cta .pill-line{display:none}
-  .menu-btn{display:grid}
-  .hero-bottom{grid-template-columns:1fr auto}
-  .hero-bottom .typer{grid-column:1/-1}
-  .bento{grid-template-columns:repeat(6,1fr)}
-  .t-video{grid-column:span 6;grid-row:span 2;min-height:460px}
-  .t-a,.t-e{grid-column:span 3}.t-b,.t-d{grid-column:span 3}.t-c{grid-column:span 6}
-  .ex-grid{grid-template-columns:1fr 1fr}
-  .proc-grid,.q-grid,.reviews{grid-template-columns:1fr}
-  .proc-sticky{position:relative;top:0}
-  .proc-sticky .big-n{display:none}
-  .svc-btn .tags{display:none}
-  .svc-btn{grid-template-columns:50px 1fr 56px}
-  .svc-panel-in{grid-template-columns:50px 1fr}
-  .svc-panel-in img{grid-column:2}
-  .contact-row{grid-template-columns:1fr 1fr}
-  .f-cols{grid-template-columns:1fr 1fr}
-  .cursor-img{display:none}
+/* Services showcase */
+.services{background:var(--mist)}
+.show{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:stretch}
+.tabs{display:flex;flex-direction:column;gap:.5rem}
+.tab{display:flex;align-items:center;gap:1rem;width:100%;text-align:left;padding:1.15rem 1.3rem;border-radius:16px;background:#fff;border:1.5px solid transparent;transition:.35s var(--ease);position:relative;overflow:hidden}
+.tab .no{font-size:.78rem;font-weight:700;color:var(--muted);min-width:1.8rem}
+.tab .t{font-weight:700;font-size:1.05rem;color:var(--ink);text-transform:uppercase;letter-spacing:-.01em}
+.tab .ar{margin-left:auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--mist);color:var(--royal);transition:.35s var(--ease);flex:none}
+.tab .ar svg{width:16px;height:16px}
+.tab:hover{border-color:rgba(31,163,224,.4)}
+.tab.on{background:var(--royal);border-color:var(--royal)}
+.tab.on .t{color:#fff}
+.tab.on .no{color:var(--lime)}
+.tab.on .ar{background:var(--blue);color:#fff;transform:rotate(-45deg)}
+.tab .bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--lime);transform:scaleX(0);transform-origin:0 50%}
+.tab.on .bar{animation:fill 7s linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.panel-wrap{position:relative;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(15,31,69,.1);min-height:560px}
+.panel{position:absolute;inset:0;display:grid;grid-template-rows:260px 1fr;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+.panel.on{opacity:1;visibility:visible;position:relative}
+.panel .pimg{position:relative;overflow:hidden}
+.panel .pimg img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.panel.on .pimg img{transform:scale(1)}
+.panel .pimg .lbl{position:absolute;left:1.2rem;bottom:1.2rem;background:rgba(255,255,255,.95);padding:.45rem .9rem;border-radius:999px;font-family:var(--script);color:var(--blue);font-size:1.05rem}
+.panel .pbody{padding:2.2rem 2.4rem}
+.panel h3{font-size:clamp(1.5rem,2.4vw,2rem);text-transform:uppercase;letter-spacing:-.02em;color:var(--royal);line-height:1.05;margin-bottom:.9rem}
+.panel p{color:var(--muted);margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin-bottom:1.6rem}
+.chips li{font-size:.78rem;font-weight:700;padding:.4rem .8rem;border-radius:8px;background:var(--ice);color:var(--royal)}
+.acc-body{display:none}
+
+/* Extras */
+.extras-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.ex{padding:2rem 1.6rem;border-radius:var(--r);border:1px solid var(--line);background:#fff;position:relative;overflow:hidden;transition:.5s var(--ease);min-height:260px;display:flex;flex-direction:column}
+.ex::after{content:"";position:absolute;right:-40px;bottom:-40px;width:140px;height:140px;border-radius:50%;background:var(--ice);transition:.6s var(--ease);z-index:0}
+.ex:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(15,31,69,.1);border-color:transparent}
+.ex:hover::after{transform:scale(4);background:var(--royal)}
+.ex > *{position:relative;z-index:1;transition:color .5s}
+.ex .ic{width:52px;height:52px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center;margin-bottom:auto}
+.ex .ic svg{width:24px;height:24px}
+.ex h4{font-size:1.15rem;text-transform:uppercase;color:var(--royal);margin:1.8rem 0 .4rem}
+.ex p{font-size:.9rem;color:var(--muted)}
+.ex:hover h4{color:#fff}.ex:hover p{color:#c7d6ef}
+.ex:hover .ic{background:var(--lime);color:var(--royal)}
+
+/* Process timeline */
+.process{background:var(--royal);color:#d4e0f5;overflow:hidden;position:relative}
+.process::before{content:"Pläster";position:absolute;right:-2vw;top:2rem;font-family:var(--script);font-size:clamp(6rem,18vw,16rem);color:rgba(255,255,255,.04);line-height:1;pointer-events:none}
+.process .h2{color:#fff}
+.process .kicker{color:var(--lime)}
+.process .lead{color:#b9c9e8}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:3.5rem}
+.tl::before{content:"";position:absolute;left:0;right:0;top:28px;height:2px;background:rgba(255,255,255,.14)}
+.tl .fillbar{position:absolute;left:0;top:28px;height:2px;width:100%;background:var(--lime);transform:scaleX(0);transform-origin:0 50%;transition:transform 1.8s var(--ease)}
+.tl.in .fillbar{transform:scaleX(1)}
+.st{position:relative;padding-top:4.2rem}
+.st .dot{position:absolute;top:8px;left:0;width:42px;height:42px;border-radius:50%;background:var(--royal);border:2px solid rgba(255,255,255,.3);display:grid;place-items:center;font-weight:700;color:#fff;font-size:.9rem;transition:.5s var(--ease)}
+.tl.in .st .dot{background:var(--lime);border-color:var(--lime);color:var(--royal)}
+.tl.in .st:nth-child(3) .dot{transition-delay:.4s}.tl.in .st:nth-child(4) .dot{transition-delay:.8s}.tl.in .st:nth-child(5) .dot{transition-delay:1.2s}
+.st h4{color:#fff;text-transform:uppercase;font-size:1.15rem;margin-bottom:.5rem}
+.st p{font-size:.93rem;color:#b9c9e8}
+.cta-band{margin-top:4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding:2.2rem 2.4rem;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.cta-band h3{color:#fff;font-size:clamp(1.3rem,2.4vw,1.9rem);text-transform:uppercase;letter-spacing:-.02em}
+.cta-band h3 .script{color:var(--lime);font-size:1.15em}
+
+/* Partners & reviews */
+.pgrid{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:1rem;align-items:stretch}
+.pc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:2rem;display:flex;flex-direction:column;gap:1.2rem;transition:.45s var(--ease)}
+.pc:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(15,31,69,.1)}
+.pc img{height:70px;width:150px;object-fit:contain;object-position:left;filter:grayscale(1);opacity:.75;transition:.45s}
+.pc:hover img{filter:none;opacity:1}
+.pc h4{text-transform:uppercase;color:var(--royal);font-size:1.02rem}
+.pc p{font-size:.9rem;color:var(--muted)}
+.pc .go{margin-top:auto;font-weight:700;font-size:.85rem;color:var(--blue);display:inline-flex;gap:.4rem;align-items:center}
+.rbox{background:var(--royal);color:#d4e0f5;border-radius:var(--r);padding:2rem;display:flex;flex-direction:column;justify-content:center}
+.rbox .stars{display:flex;gap:4px;color:var(--lime);margin:.8rem 0}
+.rbox .stars svg{width:22px;height:22px}
+.rbox h3{color:#fff;text-transform:uppercase;font-size:1.5rem;line-height:1.1;letter-spacing:-.02em}
+.rbox h3 .script{color:var(--lime);font-size:1.15em}
+.rbox p{font-size:.92rem;margin-top:.6rem}
+.reviews-widget{margin-top:1rem;border-radius:var(--r);background:var(--mist);padding:1rem;min-height:240px;overflow:hidden}
+
+/* Funnel */
+.offer{background:linear-gradient(180deg,#fff 0%,var(--ice) 100%)}
+.offer-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}
+.offer-aside{position:sticky;top:120px}
+.checks{list-style:none;margin-top:2rem;display:grid;gap:.8rem}
+.checks li{display:flex;gap:.8rem;align-items:center;font-weight:700;color:var(--ink);font-size:.95rem}
+.checks li i{width:26px;height:26px;border-radius:8px;background:var(--lime);display:grid;place-items:center;flex:none;color:var(--royal)}
+.checks li i svg{width:15px;height:15px}
+.hotline{margin-top:2rem;padding:1.3rem 1.4rem;border-radius:16px;background:#fff;border:1px solid var(--line);display:flex;gap:1rem;align-items:center}
+.hotline .ring{width:46px;height:46px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;flex:none}
+.hotline .ring svg{width:20px;height:20px}
+.hotline small{color:var(--muted);font-size:.8rem}
+.hotline a{display:block;font-weight:700;color:var(--royal);font-size:1.1rem}
+.funnel{background:#fff;border-radius:26px;padding:2.6rem;box-shadow:0 40px 90px rgba(15,31,69,.12);border:1px solid var(--line)}
+.f-top{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);margin-bottom:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.f-top b{color:var(--royal)}
+.f-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin-bottom:2rem}
+.f-steps i{height:6px;border-radius:6px;background:var(--ice);position:relative;overflow:hidden}
+.f-steps i::after{content:"";position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease)}
+.f-steps i.on::after{transform:scaleX(1)}
+.f-step{display:none;animation:sIn .55s var(--ease)}
+.f-step.active{display:block}
+.f-step.back{animation:sBack .55s var(--ease)}
+@keyframes sIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes sBack{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.f-step h3{font-size:clamp(1.3rem,2.2vw,1.65rem);text-transform:uppercase;letter-spacing:-.02em;color:var(--royal);line-height:1.15;margin-bottom:.3rem}
+.f-step > p{color:var(--muted);margin-bottom:1.5rem;font-size:.93rem}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;gap:.8rem;padding:.95rem 1rem;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;transition:.25s var(--ease);font-weight:700;font-size:.9rem;color:var(--ink);height:100%;background:#fff}
+.opt label .oi{width:38px;height:38px;border-radius:10px;background:var(--ice);color:var(--blue);display:grid;place-items:center;flex:none;transition:.25s}
+.opt label .oi svg{width:20px;height:20px}
+.opt label:hover{border-color:var(--blue);transform:translateY(-2px)}
+.opt input:checked + label{border-color:var(--royal);background:var(--ice);box-shadow:0 0 0 3px rgba(33,64,154,.12)}
+.opt input:checked + label .oi{background:var(--royal);color:#fff}
+.opt label .check{margin-left:auto;width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line);display:grid;place-items:center;transition:.25s;flex:none}
+.opt input:checked + label .check{background:var(--lime);border-color:var(--lime)}
+.opt input:checked + label .check::after{content:"";width:5px;height:9px;border:solid var(--royal);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.range-wrap{margin:1rem 0 2rem}
+.range-val{font-size:2.6rem;color:var(--royal);font-weight:700;letter-spacing:-.03em}
+.range-val small{font-size:1rem;color:var(--muted);font-weight:400}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:6px;background:var(--ice);outline:none;margin-top:.8rem}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:8px;background:var(--royal);border:4px solid var(--lime);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:8px;background:var(--royal);border:4px solid var(--lime);cursor:pointer}
+.f-label{font-weight:700;color:var(--royal);font-size:.85rem;margin:1.4rem 0 .7rem;display:block;text-transform:uppercase;letter-spacing:.06em}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.field{position:relative}
+.field.full{grid-column:1/-1}
+.field input,.field textarea{width:100%;padding:1.25rem 1rem .55rem;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:.95rem;color:var(--ink);background:#fff;transition:.25s;outline:none;resize:vertical}
+.field textarea{min-height:110px}
+.field label{position:absolute;left:1rem;top:.95rem;color:#8a97ad;font-size:.92rem;pointer-events:none;transition:.22s var(--ease)}
+.field input:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(31,163,224,.14)}
+.field input:focus + label,.field input:not(:placeholder-shown) + label,.field textarea:focus + label,.field textarea:not(:placeholder-shown) + label{top:.36rem;font-size:.7rem;color:var(--blue);font-weight:700}
+.field.err input{border-color:#e24b4b}
+.consent{display:flex;gap:.7rem;align-items:flex-start;font-size:.85rem;color:var(--muted);margin-top:1rem}
+.consent input{margin-top:.25rem;accent-color:var(--royal);width:16px;height:16px;flex:none}
+.consent a{color:var(--blue);text-decoration:underline}
+.f-nav{display:flex;justify-content:space-between;align-items:center;margin-top:2rem;gap:1rem}
+.f-back{color:var(--muted);font-weight:700;display:inline-flex;align-items:center;gap:.4rem;padding:.6rem 0}
+.f-back:hover{color:var(--royal)}
+.f-back[hidden]{visibility:hidden;display:inline-flex}
+.f-hint{font-size:.82rem;color:#e24b4b;min-height:1.2em;margin-top:.6rem;font-weight:700}
+.f-done{text-align:center;padding:1rem 0}
+.f-done .tick{width:90px;height:90px;margin:0 auto 1.2rem;border-radius:50%;background:var(--lime);display:grid;place-items:center}
+.f-done .tick svg{width:44px;height:44px;color:var(--royal);stroke-dasharray:40;stroke-dashoffset:40;animation:draw .8s .3s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.f-done h3 .script{font-size:1.2em}
+.summary{text-align:left;background:var(--mist);border-radius:16px;padding:1.3rem 1.5rem;margin:1.4rem 0;font-size:.9rem;display:grid;gap:.4rem}
+.summary div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.4rem}
+.summary div:last-child{border:none}
+.summary span{color:var(--muted)}
+.summary b{color:var(--royal);text-align:right}
+
+/* Contact */
+.contact{padding:7rem 0 0;background:var(--ink);color:#c5d3ea;position:relative;overflow:hidden}
+.contact .h2{color:#fff}
+.contact .kicker{color:var(--lime)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3rem}
+.c-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cc{border-radius:var(--r);padding:1.7rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:.4s var(--ease)}
+.cc:hover{background:rgba(31,163,224,.12);border-color:rgba(31,163,224,.5);transform:translateY(-4px)}
+.cc .ic{width:44px;height:44px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;margin-bottom:1.1rem}
+.cc .ic svg{width:21px;height:21px}
+.cc small{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;font-weight:700;color:var(--blue-2)}
+.cc a,.cc p{display:block;color:#fff;font-weight:700;margin-top:.3rem}
+.cc a:hover{color:var(--lime)}
+.map{border-radius:var(--r);overflow:hidden;min-height:380px;border:1px solid rgba(255,255,255,.1)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.5)}
+.bigname{text-align:center;font-family:var(--script);font-size:clamp(5rem,17vw,15rem);line-height:1.1;color:transparent;-webkit-text-stroke:1.5px rgba(92,196,240,.35);margin-top:4rem;user-select:none;padding-bottom:.2em}
+footer{border-top:1px solid rgba(255,255,255,.1);padding:3.5rem 0 2rem}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:2.5rem}
+.f-grid h5{color:#fff;font-size:.85rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:1rem}
+.f-grid ul{list-style:none;display:grid;gap:.5rem;font-size:.9rem}
+.f-grid a:hover{color:var(--lime)}
+.flogo{background:#fff;display:inline-block;padding:.5rem .8rem;border-radius:12px;margin-bottom:1rem}
+.flogo img{height:46px}
+.imp{font-size:.85rem;line-height:1.7;color:#98abcb}
+.f-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.08);font-size:.82rem;color:#8396b8}
+.f-bottom a:hover{color:#fff}
+
+/* FAB */
+.fab{position:fixed;right:1.3rem;bottom:1.3rem;z-index:80;display:flex;flex-direction:column;gap:.6rem;align-items:flex-end}
+.fab a{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff;box-shadow:0 12px 30px rgba(15,31,69,.25);transition:transform .3s var(--ease)}
+.fab a:hover{transform:translateY(-3px)}
+.fab .wa{background:#25d366}
+.fab .ph{background:var(--royal)}
+.fab .top{background:#fff;color:var(--royal);opacity:0;pointer-events:none;transform:translateY(10px)}
+.fab .top.show{opacity:1;pointer-events:auto;transform:none}
+.fab svg{width:23px;height:23px}
+
+/* Responsive */
+@media (max-width:1100px){
+  .menu,.call{display:none}
+  .burger{display:block}
+  .hero-in,.about-grid,.offer-grid,.c-grid{grid-template-columns:1fr}
+  .quick{max-width:520px}
+  .offer-aside{position:relative;top:0}
+  .extras-grid{grid-template-columns:repeat(2,1fr)}
+  .pgrid{grid-template-columns:1fr 1fr}
+  .rbox{grid-column:1/-1}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .collage{height:520px;max-width:620px}
 }
-@media (max-width:700px){
-  .nav-cta .pill-lime{display:none}
-  .hero{padding-top:7.5rem}
-  .hero-top{flex-direction:column}
-  .hero-top .meta{text-align:left}
-  .hero-title .row.r2{justify-content:flex-start}
-  .hero-bottom{grid-template-columns:1fr;justify-items:start}
-  .hero-stats{justify-content:flex-start}
-  .hero-stats div{text-align:left}
-  .circle-cta{width:120px;height:120px}
-  .strip{height:90vh}
-  .hero-title .row:first-child .pic{display:none}
-  .strip-cols{grid-template-columns:repeat(3,1fr)}
-  .strip-col:nth-child(4){display:none}
-  .bento{grid-template-columns:1fr}
-  .t-video,.t-a,.t-b,.t-c,.t-d,.t-e{grid-column:1/-1}
-  .checks{grid-template-columns:1fr}
-  .ex-grid,.p-grid,.contact-row,.f-cols{grid-template-columns:1fr}
-  .p-card{flex-wrap:wrap}
-  .svc-btn{grid-template-columns:36px 1fr 46px;gap:.8rem;padding:1.5rem 0}
-  .svc-btn .plus{width:44px;height:44px}
-  .svc-panel-in{grid-template-columns:1fr}
-  .svc-panel-in img{grid-column:auto}
-  .svc-panel-in > span{display:none}
-  .chat{height:600px}
-  .about,.services,.extras,.process,.partners,.quote-sec{padding-block:5.5rem}
-  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:90;gap:.5rem;padding:.5rem;border-radius:999px;background:rgba(11,27,48,.8);backdrop-filter:blur(14px);border:1px solid var(--line)}
-  .callbar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:600;font-size:.88rem}
-  .callbar a:first-child{background:var(--lime);color:var(--bg)}
-  .callbar a:last-child{border:1px solid var(--line);color:var(--ice)}
-  footer{padding-bottom:6rem}
+@media (max-width:860px){
+  .show{grid-template-columns:1fr}
+  .panel-wrap{display:none}
+  .acc-body{display:block;max-height:0;overflow:hidden;transition:max-height .6s var(--ease)}
+  .tab-item.on .acc-body{max-height:900px}
+  .acc-body .inner{background:#fff;border-radius:0 0 16px 16px;margin-top:-10px;padding:1.6rem 1.3rem 1.4rem}
+  .acc-body img{border-radius:12px;height:200px;width:100%;object-fit:cover;margin-bottom:1rem}
+  .acc-body p{color:var(--muted);margin-bottom:1rem;font-size:.95rem}
+  .tab .bar{display:none}
+  .trust{grid-template-columns:1fr 1fr}
+  .trust div:nth-child(2){border-right:none}
+  .trust div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .tl{grid-template-columns:1fr;gap:0}
+  .tl::before,.tl .fillbar{left:20px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .tl .fillbar{transform:scaleY(0);transform-origin:50% 0}
+  .tl.in .fillbar{transform:scaleY(1)}
+  .st{padding:0 0 2.2rem 4rem}
+  .st .dot{top:0}
+}
+@media (max-width:640px){
+  .sec{padding:5rem 0}
+  .hero{padding-top:.6rem}
+  .hero-frame{border-radius:22px;min-height:auto}
+  .hero-in{padding:2.2rem 1.4rem 1.6rem}
+  .qgrid{grid-template-columns:1fr}
+  .opts,.opts.three,.fields,.c-cards,.pgrid,.extras-grid,.vals{grid-template-columns:1fr}
+  .funnel{padding:1.6rem}
+  .collage{height:420px}
+  .seal{width:104px;height:104px;left:auto;right:2%;top:2%}
+  .seal b{font-size:1.3rem}
+  .f-grid{grid-template-columns:1fr}
+  .trust div{padding:1.4rem 1rem;flex-direction:column;align-items:flex-start;gap:.3rem}
+  .cta-band{padding:1.6rem}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}
-  .reveal-text .wd{opacity:1}
 }
 </style>
 </head>
 <body>
 
-<!-- Preloader -->
-<div class="loader" id="loader" aria-hidden="true">
-  <div class="loader-inner">
-    <div class="big"><span>Pläster</span></div>
-    <small>Gebäudereinigung · seit 1982</small>
-    <div class="loader-bar"><i></i></div>
-  </div>
-</div>
+<div class="progress" id="progress"></div>
 
-<!-- NAV -->
-<header class="nav" id="nav">
-  <a href="#top" class="logo" aria-label="Pläster Gebäudereinigung"><img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png" alt="Pläster Gebäudereinigung"></a>
-  <nav class="nav-links" aria-label="Hauptnavigation">
-    <a href="#ueber-uns">Über uns</a>
-    <a href="#services">Services</a>
-    <a href="#ablauf">Ablauf</a>
-    <a href="#partner">Partners</a>
-    <a href="#kontakt">Kontakt</a>
-  </nav>
-  <div class="nav-cta">
-    <a href="tel:+4925729586810" class="pill pill-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>02572 9586810</a>
-    <a href="#angebot" class="pill pill-lime">Angebot in 60 Sek. <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 8h16M4 16h16"/></svg></button>
+<!-- Header -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Pläster Gebäudereinigung – Startseite">
+      <img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png" alt="Pläster Gebäudereinigung – Qualität seit 1982">
+    </a>
+    <nav class="menu" aria-label="Hauptnavigation">
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#services">Leistungen</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#partner">Partner</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+4925729586810" class="call">
+      <span class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+      <span>Mo – Fr · 10–17 Uhr<b>02572 9586810</b></span>
+    </a>
+    <a href="#angebot" class="btn btn-blue" style="padding:.85rem 1.3rem">Angebot</a>
+    <button class="burger" id="burger" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<div class="drawer" id="drawer">
-  <nav>
-    <a href="#ueber-uns"><span>01</span>Über uns</a>
-    <a href="#services"><span>02</span>Services</a>
-    <a href="#ablauf"><span>03</span>Ablauf</a>
-    <a href="#partner"><span>04</span>Partners</a>
-    <a href="#angebot"><span>05</span>Angebot</a>
-    <a href="#kontakt"><span>06</span>Kontakt</a>
-  </nav>
-  <div style="color:var(--dim);font-size:.9rem">info@plaester.de · +49 2572 9586810<br>Wilmersstraße 16, 48282 Emsdetten</div>
+<div class="mnav" id="mnav">
+  <a href="#ueber-uns">Über uns</a>
+  <a href="#services">Leistungen</a>
+  <a href="#ablauf">Ablauf</a>
+  <a href="#partner">Partner</a>
+  <a href="#angebot">Angebot</a>
+  <a href="#kontakt">Kontakt</a>
+  <span class="script">Qualität seit 1982</span>
 </div>
 
 <main id="top">
 
-<!-- 1 · HERO -->
+<!-- HERO -->
 <section class="hero">
-  <div class="hero-glow"></div>
-  <div class="wrap hero-top">
-    <p>Die Firma Pläster Gebäudereinigung mit Sitz in Emsdetten ist Ihr kompetenter Partner in allen Dingen rund um Reinigungsdienstleistungen.</p>
-    <div class="meta"><strong>Mo – Fr · 10:00 – 17:00</strong><br>Wilmersstraße 16<br>48282 Emsdetten</div>
-  </div>
   <div class="wrap">
-    <h1 class="hero-title" aria-label="Qualität, die glänzt – seit 1982">
-      <div class="row"><span>Qualität,</span><span class="pic"><video src="https://cdn-media.f-static.net/uploads/9436126/normal_669198d5de7f1.mp4" poster="https://files.cdn-files-a.com/uploads/9436126/2000_669198d5de7f1-thumbnail.jpg" autoplay muted loop playsinline></video></span></div>
-      <div class="row r2"><span class="pic"><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35bbe044c.jpg" alt=""></span><span>die <em>glänzt</em></span></div>
-      <div class="row"><span>seit 1982.</span></div>
-    </h1>
-  </div>
-  <div class="wrap hero-bottom">
-    <div class="typer">Wir reinigen <span class="t" id="typer"></span></div>
-    <a href="#angebot" class="circle-cta" aria-label="Kostenloses Angebot anfragen">
-      <svg class="txt" viewBox="0 0 150 150"><defs><path id="cp" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text font-size="11" font-family="Inter" font-weight="600" letter-spacing="3.6" fill="#06111f"><textPath href="#cp">KOSTENLOSES ANGEBOT · JETZT ANFRAGEN · </textPath></text></svg>
-      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-    </a>
-    <div class="hero-stats">
-      <div><strong>130+</strong><small>Fachkräfte</small></div>
-      <div><strong>30+</strong><small>Jahre</small></div>
-      <div><strong>7</strong><small>Leistungen</small></div>
+    <div class="hero-frame">
+      <video src="https://cdn-media.f-static.net/uploads/9436126/normal_669198d5de7f1.mp4" poster="https://files.cdn-files-a.com/uploads/9436126/2000_669198d5de7f1-thumbnail.jpg" autoplay muted loop playsinline></video>
+      <div class="hero-in">
+        <div>
+          <span class="tag"><i></i>Gebäudereinigung · Emsdetten</span>
+          <h1>
+            <span class="ln"><span>Qualität,</span></span>
+            <span class="ln"><span>die man <span class="script">sieht</span></span></span>
+            <span class="ln"><span>seit 1982.</span></span>
+          </h1>
+          <p>Ihr kompetenter Partner in allen Dingen rund um Reinigungsdienstleistungen – mit <strong>über 130 Fachkräften</strong>, modernen Maschinen und umweltschonenden Mitteln.</p>
+          <div class="hero-ctas">
+            <a href="#angebot" class="btn btn-white">Kostenloses Angebot
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a href="#services" class="btn btn-line">Unsere Leistungen</a>
+          </div>
+        </div>
+        <div class="quick">
+          <h3><span class="script">Schnellstart</span>Was dürfen wir reinigen?</h3>
+          <p class="s">Leistung wählen – in 60 Sekunden zum Angebot.</p>
+          <div class="qgrid">
+            <button type="button" data-pick="Unterhaltsreinigung">Unterhalt</button>
+            <button type="button" data-pick="Glas- & Fassadenreinigung">Glas & Fassade</button>
+            <button type="button" data-pick="Reinraum Reinigung">Reinraum</button>
+            <button type="button" data-pick="Bauschlussreinigung">Bauschluss</button>
+            <button type="button" data-pick="Photovoltaik-Reinigung">Photovoltaik</button>
+            <button type="button" data-pick="Tatortreinigung">Tatort</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="rv"><strong><span class="count" data-to="1982" data-plain="1">1982</span></strong><span>gegründet –<br>Qualität mit Tradition</span></div>
+      <div class="rv d1"><strong><span class="count" data-to="130">130</span>+</strong><span>erfahrene<br>Fachkräfte</span></div>
+      <div class="rv d2"><strong><span class="count" data-to="30">30</span>+</strong><span>Jahre<br>Erfahrung</span></div>
+      <div class="rv d3"><strong><span class="count" data-to="7">7</span></strong><span>spezialisierte<br>Leistungsbereiche</span></div>
     </div>
   </div>
 </section>
@@ -476,276 +488,327 @@ footer{margin-top:5rem;border-top:1px solid var(--line);padding:3rem 0 2rem;text
 <!-- Ticker -->
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <div class="ticker-set"><span>Unterhaltsreinigung</span><i></i><span>Glas & Fassade</span><i></i><span>Reinraum</span><i></i><span>Bauschluss</span><i></i><span>Photovoltaik</span><i></i><span>Tatortreinigung</span><i></i><span>Gerätevermietung</span><i></i></div>
-    <div class="ticker-set"><span>Unterhaltsreinigung</span><i></i><span>Glas & Fassade</span><i></i><span>Reinraum</span><i></i><span>Bauschluss</span><i></i><span>Photovoltaik</span><i></i><span>Tatortreinigung</span><i></i><span>Gerätevermietung</span><i></i></div>
+    <div class="ticker-item"><span>Unterhaltsreinigung</span><span class="script">Pläster</span><span>Glas- & Fassadenreinigung</span><span class="script">Pläster</span><span>Reinraum Reinigung</span><span class="script">Pläster</span><span>Bauschlussreinigung</span><span class="script">Pläster</span><span>Photovoltaik-Reinigung</span><span class="script">Pläster</span><span>Tatortreinigung</span><span class="script">Pläster</span><span>Gerätevermietung</span><span class="script">Pläster</span></div>
+    <div class="ticker-item"><span>Unterhaltsreinigung</span><span class="script">Pläster</span><span>Glas- & Fassadenreinigung</span><span class="script">Pläster</span><span>Reinraum Reinigung</span><span class="script">Pläster</span><span>Bauschlussreinigung</span><span class="script">Pläster</span><span>Photovoltaik-Reinigung</span><span class="script">Pläster</span><span>Tatortreinigung</span><span class="script">Pläster</span><span>Gerätevermietung</span><span class="script">Pläster</span></div>
   </div>
 </div>
 
-<!-- 2 · ABOUT -->
-<section class="about" id="ueber-uns">
-  <div class="wrap">
-    <div class="about-head">
-      <span class="label"><b>01</b>Über uns</span>
-      <span class="label" style="color:var(--dim)">Familienunternehmen · Emsdetten</span>
+<!-- ÜBER UNS -->
+<section class="sec" id="ueber-uns">
+  <div class="wrap about-grid">
+    <div class="collage rv">
+      <div class="c1"><video src="https://cdn-media.f-static.net/uploads/9436126/normal_66919af399d5e.mp4" poster="https://files.cdn-files-a.com/uploads/9436126/2000_66919af399d5e-thumbnail.jpg" autoplay muted loop playsinline></video></div>
+      <div class="c2"><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d32b8a7f04.jpg" alt="Glas- und Fassadenreinigung durch Pläster" loading="lazy"></div>
+      <div class="seal">
+        <svg viewBox="0 0 132 132"><defs><path id="sc" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text fill="#21409a" font-family="Arial, Arimo, sans-serif" font-size="10" letter-spacing="3" font-weight="700"><textPath href="#sc">FAMILIENUNTERNEHMEN · EMSDETTEN · </textPath></text></svg>
+        <b>seit<br>1982</b>
+      </div>
     </div>
-    <p class="reveal-text" id="revealText">In mehr als 30 Jahren sind wir zu einem mittelständischen *Familienunternehmen* herangewachsen. Heute besteht unser Team aus über *130 erfahrenen* und zuverlässigen Fachkräften, die Ihnen mit Rat und Tat zur Seite stehen. Der *persönliche Kontakt* zu unseren Kunden ist uns sehr wichtig.</p>
-
-    <div class="bento">
-      <div class="tile t-video rv">
-        <video src="https://cdn-media.f-static.net/uploads/9436126/normal_66919af399d5e.mp4" poster="https://files.cdn-files-a.com/uploads/9436126/2000_66919af399d5e-thumbnail.jpg" autoplay muted loop playsinline></video>
-        <div class="cap"><i></i>Pläster im Einsatz – Arbeiten in der Höhe</div>
-      </div>
-      <div class="tile t-a rv d1">
-        <div class="num" data-count="130">0<sup>+</sup></div>
-        <p>erfahrene und zuverlässige Fachkräfte im Team</p>
-      </div>
-      <div class="tile t-b rv d2">
-        <div class="num" data-count="30">0<sup>+</sup></div>
-        <p>Jahre Erfahrung – Qualität seit 1982</p>
-      </div>
-      <div class="tile t-c rv">
-        <p class="t-quote">„Unser Ziel ist Ihre Zufriedenheit.“</p>
-        <div>
-          <p>Viele Unternehmen und Behörden sowie auch nicht gewerbliche Kunden aus der Region – und auch von außerhalb – vertrauen uns und unseren Leistungen. Schenken auch Sie uns Ihr Vertrauen!</p>
-          <div class="checks">
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Moderne Maschinen</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Umweltschonende Reinigungs- & Desinfektionsmittel</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Gut ausgebildete Mitarbeiter:innen</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Qualität, Sauberkeit und Ordnung</span>
-          </div>
-        </div>
-      </div>
-      <div class="tile t-d rv d1">
-        <div class="num" data-count="7">0</div>
-        <p>spezialisierte Leistungsbereiche aus einer Hand</p>
-      </div>
-      <div class="tile t-e rv d2">
-        <h4>Lösungen, wo andere aufhören.</h4>
-        <p>Wir bieten auch dort Problemlösungen an, wo Sie nicht weiterwissen – fragen Sie uns.</p>
+    <div class="about-text">
+      <span class="kicker">Über uns</span>
+      <h2 class="h2 rv">Ein Familien&shy;unternehmen, das <span class="script">mitgewachsen</span> ist.</h2>
+      <p class="big rv" style="margin-top:1.6rem">Die Firma Pläster Gebäudereinigung mit Sitz in Emsdetten ist Ihr kompetenter Partner in allen Dingen rund um Reinigungsdienstleistungen.</p>
+      <p class="rv">In mehr als 30 Jahren sind wir zu einem mittelständischen Familienunternehmen herangewachsen. Heute besteht unser Team aus über 130 erfahrenen und zuverlässigen Fachkräften, die Ihnen mit Rat und Tat zur Seite stehen. Der persönliche Kontakt zu unseren Kunden ist uns sehr wichtig.</p>
+      <p class="rv">Viele Unternehmen und Behörden sowie auch nicht gewerbliche Kunden aus der Region – und auch von außerhalb – vertrauen uns und unseren Leistungen. Schenken auch Sie uns Ihr Vertrauen!</p>
+      <div class="vals">
+        <div class="val rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span><h4>Moderne Maschinen</h4><p>Aktuelle Reinigungstechnik für gründliche und wirtschaftliche Ergebnisse.</p></div>
+        <div class="val rv d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></span><h4>Umweltschonende Mittel</h4><p>Umweltschonende Reinigungs- und Desinfektionsmittel.</p></div>
+        <div class="val rv d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><h4>Gut ausgebildetes Personal</h4><p>Geschultes Team für Qualität, Sauberkeit und Ordnung.</p></div>
+        <div class="val rv d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span><h4>Lösungen, wo andere aufhören</h4><p>Problemlösungen auch dort, wo Sie nicht weiterwissen.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Parallax photo strip -->
-<section class="strip" id="strip" aria-label="Eindrücke">
-  <div class="strip-cols">
-    <div class="strip-col" data-speed="-0.25">
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d321a2511e.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35a18a8f5.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-66b795fe447d6.jpg" alt="" loading="lazy"></figure>
-    </div>
-    <div class="strip-col" data-speed="0.18">
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d32b8a7f04.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/2000_669198d5de7f1-thumbnail.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d361099537.jpg" alt="" loading="lazy"></figure>
-    </div>
-    <div class="strip-col" data-speed="-0.3">
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-66b794fb1040c.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35bbe044c.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d321a2511e.jpg" alt="" loading="lazy"></figure>
-    </div>
-    <div class="strip-col" data-speed="0.22">
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/2000_66919af399d5e-thumbnail.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35a18a8f5.jpg" alt="" loading="lazy"></figure>
-      <figure><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d32b8a7f04.jpg" alt="" loading="lazy"></figure>
-    </div>
-  </div>
-  <div class="strip-overlay">
-    <div>
-      <h2 class="rv">Für den ersten Eindruck gibt es <span class="it">keine zweite Chance.</span></h2>
-      <p class="rv d1">Mit modernen Maschinen, umweltschonenden Mitteln und gut ausgebildetem Personal gewährleisten wir Qualität, Sauberkeit und Ordnung.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 3 · SERVICES -->
-<section class="services" id="services">
+<!-- LEISTUNGEN -->
+<section class="sec services" id="services">
   <div class="wrap">
-    <div class="svc-head">
+    <div class="sec-head">
       <div>
-        <span class="label"><b>02</b>Services</span>
-        <h2 class="h2" style="margin-top:1.2rem">Was wir <span class="it" style="color:#0f7fb4">für Sie</span> tun.</h2>
+        <span class="kicker">Leistungen</span>
+        <h2 class="h2 rv">Sieben Leistungen.<br><span class="script">Ein</span> Ansprechpartner.</h2>
       </div>
-      <p>Sieben spezialisierte Leistungen – von der täglichen Unterhaltsreinigung bis zum hochsensiblen Einsatz. Klicken Sie auf eine Leistung für Details.</p>
+      <p class="lead rv">Von der täglichen Unterhaltsreinigung bis zur hochsensiblen Reinraum- und Tatortreinigung – wir übernehmen, was andere nicht können.</p>
     </div>
 
-    <div class="svc-list" id="svcList">
-      <div class="svc-row" data-img="0">
-        <button class="svc-btn" aria-expanded="false"><span class="n">01</span><h3>Unterhaltsreinigung</h3><span class="tags"><span>Büro</span><span>Behörden</span><span>Praxen</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Eine regelmäßige oder periodische Gebäudereinigung durch geschultes Personal dient vor allem der nachhaltigen Werterhaltung Ihrer Immobilie. Wir erstellen einen festen Reinigungsplan – abgestimmt auf Ihre Räume, Arbeitszeiten und Anforderungen – mit festem Ansprechpartner.</p><a href="#angebot" class="go" data-pick="Unterhaltsreinigung">Angebot anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d321a2511e.jpg" alt="Unterhaltsreinigung" loading="lazy"></div></div></div>
-      </div>
-      <div class="svc-row" data-img="1">
-        <button class="svc-btn" aria-expanded="false"><span class="n">02</span><h3>Glas- & Fassadenreinigung</h3><span class="tags"><span>Fenster</span><span>Fassaden</span><span>Höhe</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Für den ersten Eindruck gibt es keine zweite Chance! Die Fenster und Fassaden Ihrer Gebäude sind Ihre Visitenkarte. Neben der klassischen Fensterreinigung reinigen wir Rahmen, Glasdächer, Wintergärten und ganze Fassaden – bei Bedarf mit Hubarbeitsbühne.</p><a href="#angebot" class="go" data-pick="Glas- & Fassadenreinigung">Angebot anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d32b8a7f04.jpg" alt="Glas- und Fassadenreinigung" loading="lazy"></div></div></div>
-      </div>
-      <div class="svc-row" data-img="2">
-        <button class="svc-btn" aria-expanded="false"><span class="n">03</span><h3>Reinraum Reinigung</h3><span class="tags"><span>Pharma</span><span>Biotech</span><span>Elektronik</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Reinraum Reinigung bietet spezialisierte Dienste für Pharma, Biotechnologie und Elektronik. Unser Team nutzt modernste Techniken, um höchste Sauberkeitsstandards zu sichern – exakt nach Ihren Vorgaben und nachvollziehbar dokumentiert.</p><a href="#angebot" class="go" data-pick="Reinraum Reinigung">Angebot anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-66b794fb1040c.jpg" alt="Reinraum Reinigung" loading="lazy"></div></div></div>
-      </div>
-      <div class="svc-row" data-img="3">
-        <button class="svc-btn" aria-expanded="false"><span class="n">04</span><h3>Bauschlussreinigung</h3><span class="tags"><span>Neubau</span><span>Umbau</span><span>Sanierung</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Nach der Sanierung eines Gebäudes, nach Neu- oder Umbau ist eine fachgerechte Bauschlussreinigung die Grundlage für eine saubere, schlüsselfertige Übergabe. Baustaub, Farb- und Mörtelreste verschwinden – pünktlich zur Abnahme.</p><a href="#angebot" class="go" data-pick="Bauschlussreinigung">Angebot anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35a18a8f5.jpg" alt="Bauschlussreinigung" loading="lazy"></div></div></div>
-      </div>
-      <div class="svc-row" data-img="4">
-        <button class="svc-btn" aria-expanded="false"><span class="n">05</span><h3>Photovoltaik-Reinigung</h3><span class="tags"><span>Mehr Ertrag</span><span>Längere Lebensdauer</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Die professionelle Reinigung einer Solar- bzw. Photovoltaik-Anlage bietet einige Vorteile. Neben der Steigerung des Ertrages verlängert eine Reinigung die Lebensdauer Ihrer Module – schonend und mit geeigneter Technik.</p><a href="#angebot" class="go" data-pick="Photovoltaik-Reinigung">Angebot anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35bbe044c.jpg" alt="Photovoltaik-Reinigung" loading="lazy"></div></div></div>
-      </div>
-      <div class="svc-row" data-img="5">
-        <button class="svc-btn" aria-expanded="false"><span class="n">06</span><h3>Tatortreinigung</h3><span class="tags"><span>Diskret</span><span>Einfühlsam</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Ein Todesfall bedeutet für die Angehörigen immer eine besonders emotionale Situation, egal ob natürlicher Tod, Unfall, Suizid oder Gewaltverbrechen. Wir handeln diskret, respektvoll und fachgerecht – und nehmen Ihnen diese belastende Aufgabe ab.</p><a href="#angebot" class="go" data-pick="Tatortreinigung">Vertraulich anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d361099537.jpg" alt="Tatortreinigung" loading="lazy"></div></div></div>
-      </div>
-      <div class="svc-row" data-img="6">
-        <button class="svc-btn" aria-expanded="false"><span class="n">07</span><h3>Gerätevermietung</h3><span class="tags"><span>Gewerbe</span><span>Privat</span></span><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
-        <div class="svc-panel"><div><div class="svc-panel-in"><span></span><div><p>Gerätevermietung erleichtert Ihnen den Zugriff auf modernste Ausrüstung ohne hohe Anschaffungskosten, perfekt für professionelle und private Anwendungen – von Reinigungsmaschinen bis Stromaggregat, Anhänger oder Stapler.</p><a href="#angebot" class="go" data-pick="Gerätevermietung">Gerät anfragen →</a></div><img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-66b795fe447d6.jpg" alt="Gerätevermietung" loading="lazy"></div></div></div>
-      </div>
+    <div class="show">
+      <div class="tabs" id="tabs"></div>
+      <div class="panel-wrap rv" id="panels"></div>
     </div>
-  </div>
-  <div class="cursor-img" id="cursorImg">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d321a2511e.jpg" alt="">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d32b8a7f04.jpg" alt="">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-66b794fb1040c.jpg" alt="">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35a18a8f5.jpg" alt="">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d35bbe044c.jpg" alt="">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-668d361099537.jpg" alt="">
-    <img src="https://files.cdn-files-a.com/uploads/9436126/800_gi-66b795fe447d6.jpg" alt="">
   </div>
 </section>
 
-<!-- 4 · EXTRAS -->
-<section class="extras">
+<!-- MEHR ALS REINIGUNG -->
+<section class="sec" style="padding-bottom:4rem">
   <div class="wrap">
-    <span class="label"><b>03</b>Mehr als Reinigung</span>
-    <h2 class="h2 rv" style="margin-top:1.2rem;max-width:900px">Technik, Know-how und <span class="it">Herz für die Region.</span></h2>
-    <div class="ex-grid">
-      <div class="ex rv"><span class="src">@instagram</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="7" width="15" height="10" rx="1"/><path d="M16 10h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><h4>Gerätevermietung</h4><p>Stromaggregate, Anhänger, Stapler & Reinigungstechnik – flexibel für Gewerbe und Privat.</p></div>
-      <div class="ex rv d1"><span class="src">@instagram</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><h4>Schulungen</h4><p>Regelmäßige Schulungen halten unser Team fachlich und in Sachen Sicherheit auf dem neuesten Stand.</p></div>
-      <div class="ex rv d2"><span class="src">@instagram</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span><h4>Verkauf</h4><p>Profi-Produkte und Ausrüstung direkt vom Fachbetrieb – fragen Sie nach dem aktuellen Angebot.</p></div>
-      <div class="ex rv d3"><span class="src">@instagram</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><h4>Sponsoring</h4><p>Verwurzelt in Emsdetten: Wir unterstützen lokale Vereine wie die SpVg Emsdetten 05.</p></div>
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Mehr als Reinigung</span>
+        <h2 class="h2 rv">Was uns <span class="script">außerdem</span> ausmacht.</h2>
+      </div>
+      <p class="lead rv">Neben der Reinigung bieten wir Technik, Know-how und Engagement für die Region – folgen Sie uns auf <a href="https://www.instagram.com/plaester_gebaeudereinigung/" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">Instagram</a>.</p>
+    </div>
+    <div class="extras-grid">
+      <div class="ex rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="10" rx="1"/><path d="M16 10h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><h4>Gerätevermietung</h4><p>Stromaggregate, Anhänger, Stapler und Reinigungstechnik – flexibel für Gewerbe und Privat.</p></div>
+      <div class="ex rv d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><h4>Schulungen</h4><p>Regelmäßige Schulungen für unser Team – damit Qualität und Sicherheit stimmen.</p></div>
+      <div class="ex rv d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span><h4>Verkauf</h4><p>Profi-Produkte und Ausrüstung direkt vom Fachbetrieb – fragen Sie nach dem aktuellen Angebot.</p></div>
+      <div class="ex rv d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><h4>Sponsoring</h4><p>In der Region verwurzelt – wir unterstützen lokale Vereine wie die SpVg Emsdetten 05.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 5 · PROCESS -->
-<section class="process" id="ablauf">
-  <div class="wrap proc-grid">
-    <div class="proc-sticky">
-      <span class="label"><b>04</b>Ablauf</span>
-      <h2 class="h2" style="margin-top:1.2rem">Vier Schritte zu <span class="it">echter Sauberkeit.</span></h2>
-      <div class="big-n" aria-hidden="true">0<span id="digits">1</span></div>
-    </div>
-    <div class="timeline" id="timeline">
-      <span class="fill" id="tlFill"></span>
-      <div class="tl-item"><span class="dot"></span><small>Schritt 01</small><h4>Anfrage stellen</h4><p>Telefon, E-Mail oder unser 60-Sekunden-Chat: Schildern Sie uns kurz Ihr Anliegen – ganz unverbindlich.</p></div>
-      <div class="tl-item"><span class="dot"></span><small>Schritt 02</small><h4>Besichtigung vor Ort</h4><p>Wir schauen uns Ihr Objekt persönlich an und klären Flächen, Intervalle und besondere Anforderungen.</p></div>
-      <div class="tl-item"><span class="dot"></span><small>Schritt 03</small><h4>Individuelles Angebot</h4><p>Gerne erstellen wir für Sie ein individuelles Angebot – transparent und ohne versteckte Kosten.</p></div>
-      <div class="tl-item"><span class="dot"></span><small>Schritt 04</small><h4>Reinigung & Betreuung</h4><p>Unser geschultes Team startet. Ein fester Ansprechpartner sorgt dafür, dass die Qualität dauerhaft stimmt.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 6 · PARTNERS & REVIEWS -->
-<section class="partners" id="partner">
+<!-- ABLAUF -->
+<section class="sec process" id="ablauf">
   <div class="wrap">
-    <span class="label"><b>05</b>Partners</span>
-    <h2 class="h2 rv" style="margin-top:1.2rem">Gemeinsam <span class="it">stärker.</span></h2>
-    <div class="p-grid">
-      <a class="p-card rv" href="https://www.handyklinikgreven.de/" target="_blank" rel="noopener">
-        <span class="lg"><img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_668d3f694db6f.png" alt="Handyklinik Greven & Münster" loading="lazy"></span>
-        <div><h4>Handyklinik Greven & Münster</h4><p>handyklinikgreven.de</p></div>
-        <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-      </a>
-      <a class="p-card rv d1" href="http://wiederneu.de/" target="_blank" rel="noopener">
-        <span class="lg"><img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_668d39c8749fd.png" alt="WIEDERNEU GmbH" loading="lazy"></span>
-        <div><h4>WIEDERNEU GmbH</h4><p>wiederneu.de</p></div>
-        <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-      </a>
+    <span class="kicker">So arbeiten wir</span>
+    <h2 class="h2 rv">In vier Schritten zu <span class="script" style="color:var(--lime)">glänzenden</span> Ergebnissen.</h2>
+    <p class="lead rv" style="margin-top:1rem">Transparent, persönlich und ohne versteckte Kosten – vom ersten Kontakt bis zur laufenden Betreuung.</p>
+    <div class="tl" id="tl">
+      <span class="fillbar"></span>
+      <div class="st"><span class="dot">01</span><h4>Anfrage</h4><p>Sie schildern uns Ihr Anliegen – telefonisch, per E-Mail oder in unter zwei Minuten über unser Angebotsformular.</p></div>
+      <div class="st"><span class="dot">02</span><h4>Besichtigung</h4><p>Wir schauen uns Ihr Objekt vor Ort an und besprechen Flächen, Intervalle und besondere Anforderungen persönlich.</p></div>
+      <div class="st"><span class="dot">03</span><h4>Individuelles Angebot</h4><p>Sie erhalten ein maßgeschneidertes, transparentes Angebot – zugeschnitten auf Ihr Budget und Ihre Ziele.</p></div>
+      <div class="st"><span class="dot">04</span><h4>Reinigung & Betreuung</h4><p>Unser geschultes Team legt los. Ein fester Ansprechpartner sorgt dafür, dass die Qualität dauerhaft stimmt.</p></div>
     </div>
+    <div class="cta-band rv">
+      <h3>Bereit für mehr <span class="script">Sauberkeit?</span></h3>
+      <a href="#angebot" class="btn btn-white">Jetzt Angebot anfragen
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
 
-    <div class="reviews" id="reviews">
-      <div class="rv">
-        <span class="label"><b>06</b>Reviews</span>
+<!-- PARTNER & REVIEWS -->
+<section class="sec" id="partner">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Partner & Bewertungen</span>
+        <h2 class="h2 rv">Starke <span class="script">Partner</span> an unserer Seite.</h2>
+      </div>
+    </div>
+    <div class="pgrid">
+      <a href="https://www.handyklinikgreven.de/" target="_blank" rel="noopener" class="pc rv">
+        <img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_668d3f694db6f.png" alt="Handyklinik Greven & Münster" loading="lazy">
+        <div><h4>Handyklinik Greven & Münster</h4><p>Reparatur & Service für Smartphones</p></div>
+        <span class="go">Website besuchen →</span>
+      </a>
+      <a href="http://wiederneu.de/" target="_blank" rel="noopener" class="pc rv d1">
+        <img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_668d39c8749fd.png" alt="WIEDERNEU GmbH" loading="lazy">
+        <div><h4>WIEDERNEU GmbH</h4><p>Partner für Aufbereitung & Instandsetzung</p></div>
+        <span class="go">Website besuchen →</span>
+      </a>
+      <div class="rbox rv d2" id="reviews">
+        <span class="kicker" style="color:var(--lime)">Bewertungen</span>
         <div class="stars">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
         </div>
-        <h3 class="h2" style="font-size:clamp(2rem,3.4vw,3rem)">Das sagen <span class="it">unsere Kunden.</span></h3>
-        <p style="color:var(--dim);margin-top:1rem">Echte Bewertungen von Unternehmen, Behörden und Privatkunden aus der Region.</p>
+        <h3>Was unsere <span class="script">Kunden</span> sagen.</h3>
+        <p>Viele Unternehmen, Behörden und Privatkunden aus der Region vertrauen uns. Lesen Sie echte Bewertungen – oder hinterlassen Sie selbst eine.</p>
       </div>
-      <div class="widget rv d1">
-        <!-- Same live CommonNinja reviews widget as on the current site -->
-        <div class="commonninja_component pid-5adde13c-4dec-4ead-b5dd-c1176d5233b6"></div>
-      </div>
+    </div>
+    <!-- Live reviews widget (same CommonNinja widget as on the current site) -->
+    <div class="reviews-widget rv">
+      <div class="commonninja_component pid-5adde13c-4dec-4ead-b5dd-c1176d5233b6"></div>
     </div>
   </div>
 </section>
 
-<!-- 7 · FUNNEL (chat) -->
-<section class="quote-sec" id="angebot">
-  <span class="orb"></span>
-  <div class="wrap q-grid">
-    <div class="q-left">
-      <span class="label"><b>07</b>Angebot</span>
-      <h2 class="h2">Ihr Angebot – <span class="it">so einfach wie ein Chat.</span></h2>
-      <p>Haben wir Ihr Interesse geweckt? Beantworten Sie ein paar kurze Fragen – wir erstellen Ihnen ein individuelles, kostenloses Angebot.</p>
-      <ol class="q-steps" id="qSteps">
-        <li class="on">Leistung wählen</li>
-        <li>Objekt & Fläche</li>
-        <li>Intervall & Start</li>
-        <li>Kontaktdaten</li>
-        <li>Fertig</li>
-      </ol>
+<!-- ANGEBOT -->
+<section class="sec offer" id="angebot">
+  <div class="wrap offer-grid">
+    <div class="offer-aside">
+      <span class="kicker">Kostenloses Angebot</span>
+      <h2 class="h2 rv">In 60 Sekunden zu Ihrem <span class="script">individuellen</span> Angebot.</h2>
+      <p class="lead rv" style="margin-top:1.2rem">Haben Sie noch weitere Fragen? Gerne helfen wir Ihnen weiter oder erstellen für Sie ein individuelles Angebot – unverbindlich und kostenlos.</p>
+      <ul class="checks rv">
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></i>100 % unverbindlich & kostenlos</li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></i>Persönlicher Ansprechpartner</li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></i>Schnelle Rückmeldung (Mo – Fr)</li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></i>Für Gewerbe, Behörden & Privat</li>
+      </ul>
+      <div class="hotline rv">
+        <span class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <div><small>Lieber persönlich?</small><a href="tel:+4925729586810">+49 2572 9586810</a></div>
+      </div>
     </div>
 
-    <div class="chat rv" id="chat">
-      <div class="chat-head">
-        <span class="av"><img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png" alt=""></span>
-        <div><b>Pläster Angebots-Assistent</b><small>Antwortet sofort</small></div>
-        <span class="prog"><i id="chatProg"></i></span>
+    <form class="funnel rv" id="funnel" novalidate>
+      <div class="f-top"><span>Schritt <b id="fNum">1</b> von 5</span><span id="fLbl">Leistung</span></div>
+      <div class="f-steps" id="fSteps"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+
+      <div class="f-step active" data-step="1">
+        <h3>Welche Leistung benötigen Sie?</h3>
+        <p>Wählen Sie die passende Leistung aus.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="leistung" id="l1" value="Unterhaltsreinigung"><label for="l1"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span>Unterhaltsreinigung<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l2" value="Glas- & Fassadenreinigung"><label for="l2"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/></svg></span>Glas & Fassade<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l3" value="Reinraum Reinigung"><label for="l3"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3"/></svg></span>Reinraum<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l4" value="Bauschlussreinigung"><label for="l4"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M10 20v-5h4v5"/></svg></span>Bauschlussreinigung<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l5" value="Photovoltaik-Reinigung"><label for="l5"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>Photovoltaik<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l6" value="Tatortreinigung"><label for="l6"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>Tatortreinigung<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l7" value="Gerätevermietung"><label for="l7"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span>Gerätevermietung<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l8" value="Sonstiges / Beratung"><label for="l8"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></span>Sonstiges / Beratung<span class="check"></span></label></div>
+        </div>
       </div>
-      <div class="chat-body" id="chatBody" aria-live="polite"></div>
-      <div class="chat-foot" id="chatFoot"></div>
-    </div>
+
+      <div class="f-step" data-step="2">
+        <h3>Um welches Objekt geht es?</h3>
+        <p>So können wir Ihr Angebot besser einschätzen.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="objekt" id="o1" value="Büro / Verwaltung"><label for="o1"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M8 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg></span>Büro / Verwaltung<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="objekt" id="o2" value="Praxis / Behörde"><label for="o2"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6v12M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></span>Praxis / Behörde<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="objekt" id="o3" value="Industrie / Halle"><label for="o3"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20V8l6 4V8l6 4V4h8v16z"/></svg></span>Industrie / Halle<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="objekt" id="o4" value="Wohnanlage / Treppenhaus"><label for="o4"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h4v-4h4v-4h4V9h4V5h2"/></svg></span>Wohnanlage<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="objekt" id="o5" value="Privathaus / Wohnung"><label for="o5"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>Privathaus<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="objekt" id="o6" value="Baustelle / Neubau"><label for="o6"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18h20v3H2zM4 18V9h16v9M12 9V3"/></svg></span>Baustelle / Neubau<span class="check"></span></label></div>
+        </div>
+      </div>
+
+      <div class="f-step" data-step="3">
+        <h3>Wie groß ist die Fläche?</h3>
+        <p>Eine grobe Schätzung reicht völlig aus.</p>
+        <div class="range-wrap">
+          <div class="range-val"><span id="areaOut">250</span> <small>m²</small></div>
+          <input type="range" min="20" max="5000" step="10" value="250" id="area" name="flaeche" aria-label="Fläche in Quadratmetern">
+          <div style="display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);margin-top:.4rem"><span>20 m²</span><span>5.000+ m²</span></div>
+        </div>
+        <span class="f-label">Wie oft soll gereinigt werden?</span>
+        <div class="opts three">
+          <div class="opt"><input type="radio" name="intervall" id="i1" value="Einmalig"><label for="i1">Einmalig<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="intervall" id="i2" value="Täglich"><label for="i2">Täglich<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="intervall" id="i3" value="Mehrmals pro Woche"><label for="i3">Mehrmals / Woche<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="intervall" id="i4" value="Wöchentlich"><label for="i4">Wöchentlich<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="intervall" id="i5" value="Monatlich"><label for="i5">Monatlich<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="intervall" id="i6" value="Nach Absprache"><label for="i6">Nach Absprache<span class="check"></span></label></div>
+        </div>
+      </div>
+
+      <div class="f-step" data-step="4">
+        <h3>Wann soll es losgehen?</h3>
+        <p>Und wo befindet sich das Objekt?</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="start" id="s1" value="So schnell wie möglich"><label for="s1"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span>So schnell wie möglich<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="start" id="s2" value="Innerhalb von 2 Wochen"><label for="s2"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>In 2 Wochen<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="start" id="s3" value="Im nächsten Monat"><label for="s3"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01"/></svg></span>Nächsten Monat<span class="check"></span></label></div>
+          <div class="opt"><input type="radio" name="start" id="s4" value="Flexibel"><label for="s4"><span class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>Flexibel<span class="check"></span></label></div>
+        </div>
+        <div class="fields" style="margin-top:1.2rem">
+          <div class="field"><input type="text" id="plz" name="plz" placeholder=" " inputmode="numeric" maxlength="5"><label for="plz">PLZ</label></div>
+          <div class="field"><input type="text" id="ort" name="ort" placeholder=" "><label for="ort">Ort</label></div>
+        </div>
+      </div>
+
+      <div class="f-step" data-step="5">
+        <h3>Fast geschafft! Wie erreichen wir Sie?</h3>
+        <p>Wir melden uns schnellstmöglich mit Ihrem individuellen Angebot.</p>
+        <div class="fields">
+          <div class="field"><input type="text" id="name" name="name" placeholder=" " autocomplete="name"><label for="name">Ihr Name *</label></div>
+          <div class="field"><input type="text" id="firma" name="firma" placeholder=" " autocomplete="organization"><label for="firma">Firma (optional)</label></div>
+          <div class="field"><input type="tel" id="tel" name="telefon" placeholder=" " autocomplete="tel"><label for="tel">Telefon *</label></div>
+          <div class="field"><input type="email" id="mail" name="email" placeholder=" " autocomplete="email"><label for="mail">E-Mail *</label></div>
+          <div class="field full"><textarea id="msg" name="nachricht" placeholder=" "></textarea><label for="msg">Ihre Nachricht (optional)</label></div>
+        </div>
+        <label class="consent"><input type="checkbox" id="consent"> Ich stimme zu, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Mehr in der <a href="https://www.plaester.de/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a>.</label>
+      </div>
+
+      <div class="f-step" data-step="6">
+        <div class="f-done">
+          <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3><span class="script">Vielen Dank,</span> <span id="doneName"></span>!</h3>
+          <p style="color:var(--muted)">Ihre Anfrage ist bei uns eingegangen. Wir melden uns schnellstmöglich bei Ihnen.</p>
+          <div class="summary" id="summary"></div>
+          <a href="tel:+491758498342" class="btn btn-blue">Lieber direkt anrufen</a>
+        </div>
+      </div>
+
+      <div class="f-hint" id="fHint" role="alert"></div>
+      <div class="f-nav" id="fNav">
+        <button type="button" class="f-back" id="fBack" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Zurück</button>
+        <button type="button" class="btn btn-blue" id="fNext">Weiter
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+      </div>
+    </form>
   </div>
 </section>
 
-<!-- 8 · FINAL CTA + CONTACT + FOOTER -->
-<section class="final" id="kontakt">
+<!-- KONTAKT + FOOTER -->
+<section class="contact" id="kontakt">
   <div class="wrap">
-    <span class="label"><b>08</b>Kontakt</span>
-    <h2 style="margin-top:2rem">Lassen Sie es<br><em class="it">glänzen.</em></h2>
-    <a href="tel:+4925729586810" class="magnet" id="magnet"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Jetzt anrufen</span></a>
-
-    <div class="contact-row">
-      <div class="c-box rv"><small>Telefon</small><a href="tel:+4925729586810">+49 2572 9586810</a><a href="tel:+491758498342">+49 175 8498342</a></div>
-      <div class="c-box rv d1"><small>E-Mail</small><a href="mailto:info@plaester.de">info@plaester.de</a></div>
-      <div class="c-box rv d2"><small>Adresse</small><p>Wilmersstraße 16<br>48282 Emsdetten, Germany</p></div>
-      <div class="c-box rv d3"><small>Öffnungszeiten</small><p>Mo – Fr<br>10:00 – 17:00 Uhr</p></div>
+    <span class="kicker">Kontakt</span>
+    <h2 class="h2 rv">Wir freuen uns auf <span class="script" style="color:var(--lime)">Ihre</span> Nachricht.</h2>
+    <div class="c-grid">
+      <div class="c-cards">
+        <div class="cc rv">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <small>Telefon</small>
+          <a href="tel:+4925729586810">+49 2572 9586810</a>
+          <a href="tel:+491758498342">+49 175 8498342</a>
+        </div>
+        <div class="cc rv d1">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <small>E-Mail</small>
+          <a href="mailto:info@plaester.de">info@plaester.de</a>
+        </div>
+        <div class="cc rv d2">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <small>Adresse</small>
+          <p>Wilmersstraße 16<br>48282 Emsdetten, Germany</p>
+        </div>
+        <div class="cc rv d3">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <small>Öffnungszeiten</small>
+          <p>Montag – Freitag<br>10:00 – 17:00 Uhr</p>
+        </div>
+      </div>
+      <div class="map rv">
+        <iframe title="Standort Pläster Gebäudereinigung" loading="lazy" src="https://maps.google.com/maps?q=Wilmersstra%C3%9Fe%2016%2C%2048282%20Emsdetten&z=15&output=embed"></iframe>
+      </div>
     </div>
-    <div class="map rv"><iframe title="Standort Pläster Gebäudereinigung" loading="lazy" src="https://maps.google.com/maps?q=Wilmersstra%C3%9Fe%2016%2C%2048282%20Emsdetten&z=15&output=embed"></iframe></div>
-
-    <footer>
-      <div class="f-cols">
-        <div>
-          <span class="f-logo"><img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png" alt="Pläster Gebäudereinigung"></span>
-          <p style="color:var(--dim);font-size:.9rem;max-width:290px">Qualität seit 1982 – Ihr kompetenter Partner rund um Reinigungsdienstleistungen in Emsdetten und Umgebung.</p>
-        </div>
-        <div><h5>Navigation</h5><ul><li><a href="#top">Home</a></li><li><a href="#ueber-uns">Über uns</a></li><li><a href="#services">Services</a></li><li><a href="#partner">Partners</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
-        <div><h5>Services</h5><ul><li>Unterhaltsreinigung</li><li>Glas- & Fassadenreinigung</li><li>Reinraum Reinigung</li><li>Bauschlussreinigung</li><li>Photovoltaik-Reinigung</li><li>Tatortreinigung</li><li>Gerätevermietung</li></ul></div>
-        <div id="impressum"><h5>Impressum</h5>
-          <p class="imp">Gesetzliche Anbieterkennung:<br><strong>Pläster Gebäudereinigung UG</strong><br>Wilmersstraße 16, 48282 Emsdetten<br>Vertreten durch Herr Hassan Hallal<br>Telefon: 01758498342<br>E-Mail: info@plaester.de<br>Steuernummer: 5311/5872/4211</p>
-        </div>
-      </div>
-      <div class="f-legal">
-        <span>Copyright © <span id="yr">2026</span> All rights reserved – Pläster</span>
-        <span><a href="https://www.plaester.de/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a> · <a href="https://www.plaester.de/terms" target="_blank" rel="noopener">AGBs</a> · <a href="https://www.instagram.com/plaester_gebaeudereinigung/" target="_blank" rel="noopener">Instagram</a></span>
-      </div>
-    </footer>
+    <div class="bigname" aria-hidden="true">Pläster</div>
   </div>
-  <div class="giant" aria-hidden="true">Pläster</div>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-grid">
+        <div>
+          <span class="flogo"><img src="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png" alt="Pläster Gebäudereinigung"></span>
+          <p style="font-size:.9rem;color:#98abcb;max-width:280px">Qualität seit 1982. Ihr kompetenter Partner für Reinigungsdienstleistungen in Emsdetten und Umgebung.</p>
+        </div>
+        <div>
+          <h5>Navigation</h5>
+          <ul><li><a href="#top">Home</a></li><li><a href="#ueber-uns">Über uns</a></li><li><a href="#services">Leistungen</a></li><li><a href="#partner">Partner</a></li><li><a href="#reviews">Bewertungen</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+        </div>
+        <div>
+          <h5>Leistungen</h5>
+          <ul><li><a href="#services">Unterhaltsreinigung</a></li><li><a href="#services">Glas- & Fassadenreinigung</a></li><li><a href="#services">Reinraum Reinigung</a></li><li><a href="#services">Bauschlussreinigung</a></li><li><a href="#services">Photovoltaik-Reinigung</a></li><li><a href="#services">Tatortreinigung</a></li><li><a href="#services">Gerätevermietung</a></li></ul>
+        </div>
+        <div id="impressum">
+          <h5>Impressum</h5>
+          <p class="imp">Gesetzliche Anbieterkennung:<br>
+            <strong style="color:#fff">Pläster Gebäudereinigung UG</strong><br>
+            Wilmersstraße 16, 48282 Emsdetten<br>
+            Vertreten durch Herr Hassan Hallal<br>
+            Telefon: 01758498342<br>
+            E-Mail: info@plaester.de<br>
+            Steuernummer: 5311/5872/4211</p>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <span>Copyright © <span id="year">2026</span> All rights reserved – Pläster</span>
+        <span><a href="https://www.plaester.de/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a> &nbsp;|&nbsp; <a href="https://www.plaester.de/terms" target="_blank" rel="noopener">AGBs</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/plaester_gebaeudereinigung/" target="_blank" rel="noopener">Instagram</a></span>
+      </div>
+    </div>
+  </footer>
 </section>
 </main>
 
-<div class="callbar"><a href="#angebot">Angebot</a><a href="tel:+4925729586810">Anrufen</a></div>
+<div class="fab">
+  <a href="#top" class="top" id="toTop" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <a href="https://wa.me/491758498342" class="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 12 23.7 11.8 11.8 0 0 0 20.5 3.5z"/></svg></a>
+  <a href="tel:+4925729586810" class="ph" aria-label="Anrufen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+</div>
 
 <script src="https://cdn.commoninja.com/sdk/latest/commonninja.js" defer></script>
 <script>
@@ -753,220 +816,183 @@ footer{margin-top:5rem;border-top:1px solid var(--line);padding:3rem 0 2rem;text
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fine = matchMedia('(pointer:fine)').matches;
-  $('#yr').textContent = new Date().getFullYear();
+  $('#year').textContent = new Date().getFullYear();
 
-  /* Preloader */
-  const finish = () => { $('#loader').classList.add('done'); document.body.classList.add('loaded'); };
-  setTimeout(finish, reduce ? 0 : 1300);
+  /* Header, progress, back-to-top */
+  const header = $('#header'), prog = $('#progress'), toTop = $('#toTop');
+  const onScroll = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    header.classList.toggle('scrolled', y > 30);
+    prog.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+    toTop.classList.toggle('show', y > 700);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  /* Nav hide on scroll down, active link */
-  const nav = $('#nav'); let lastY = 0;
-  addEventListener('scroll', () => {
-    const y = scrollY;
-    nav.classList.toggle('hide', y > lastY && y > 300 && !$('#drawer').classList.contains('open'));
-    lastY = y;
-  }, { passive: true });
-  const links = $$('.nav-links a');
-  const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-  ['ueber-uns','services','ablauf','partner','kontakt'].forEach(id => so.observe(document.getElementById(id)));
+  /* Mobile nav */
+  const burger = $('#burger'), mnav = $('#mnav');
+  burger.addEventListener('click', () => {
+    const o = burger.classList.toggle('open'); mnav.classList.toggle('open', o);
+    document.body.style.overflow = o ? 'hidden' : '';
+  });
+  $$('a', mnav).forEach(a => a.addEventListener('click', () => { burger.classList.remove('open'); mnav.classList.remove('open'); document.body.style.overflow = ''; }));
 
-  /* Drawer */
-  const dr = $('#drawer'), mb = $('#menuBtn');
-  mb.addEventListener('click', () => { const o = dr.classList.toggle('open'); document.body.style.overflow = o ? 'hidden' : ''; });
-  $$('a', dr).forEach(a => a.addEventListener('click', () => { dr.classList.remove('open'); document.body.style.overflow = ''; }));
+  /* Active menu link */
+  const links = $$('.menu a');
+  const so = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  ['ueber-uns','services','ablauf','partner','kontakt'].forEach(id => { const el = document.getElementById(id); el && so.observe(el); });
 
-  /* Typewriter */
-  const words = ['Büros & Verwaltungen.', 'Glas & Fassaden.', 'Reinräume.', 'Baustellen.', 'Photovoltaik-Anlagen.', 'Praxen & Behörden.'];
-  const tEl = $('#typer'); let wi = 0, ci = 0, del = false;
-  (function type() {
-    const w = words[wi];
-    tEl.textContent = w.slice(0, ci);
-    if (!del && ci < w.length) ci++;
-    else if (!del) { del = true; return setTimeout(type, 1600); }
-    else if (ci > 0) ci--;
-    else { del = false; wi = (wi + 1) % words.length; }
-    setTimeout(type, del ? 35 : 70);
-  })();
+  /* Services data */
+  const SVC = [
+    { t:'Unterhaltsreinigung', k:'Regelmäßig & zuverlässig', img:'800_gi-668d321a2511e.jpg',
+      p:'Eine regelmäßige oder periodische Gebäudereinigung durch geschultes Personal dient vor allem der nachhaltigen Werterhaltung Ihrer Immobilie. Wir erstellen einen individuellen Reinigungsplan – abgestimmt auf Ihre Räume, Zeiten und Anforderungen.',
+      c:['Büros & Verwaltung','Behörden','Praxen','Treppenhäuser','Sanitärbereiche'], b:'Angebot anfragen' },
+    { t:'Glas- & Fassadenreinigung', k:'Ihre Visitenkarte', img:'800_gi-668d32b8a7f04.jpg',
+      p:'Für den ersten Eindruck gibt es keine zweite Chance! Die Fenster und Fassaden Ihrer Gebäude sind Ihre Visitenkarte. Neben der klassischen Fensterreinigung übernehmen wir auch Rahmen, Wintergärten, Glasdächer und Fassaden – bei Bedarf mit Hubarbeitsbühne in großer Höhe.',
+      c:['Fenster & Rahmen','Glasdächer','Wintergärten','Fassaden','Arbeiten in der Höhe'], b:'Angebot anfragen' },
+    { t:'Reinraum Reinigung', k:'Höchste Standards', img:'800_gi-66b794fb1040c.jpg',
+      p:'Reinraum Reinigung bietet spezialisierte Dienste für Pharma, Biotechnologie und Elektronik. Unser Team nutzt modernste Techniken, um höchste Sauberkeitsstandards zu sichern – dokumentiert, nachvollziehbar und nach Ihren Vorgaben.',
+      c:['Pharma','Biotechnologie','Elektronik','Labore'], b:'Angebot anfragen' },
+    { t:'Bauschlussreinigung', k:'Schlüsselfertig übergeben', img:'800_gi-668d35a18a8f5.jpg',
+      p:'Nach der Sanierung eines Gebäudes, nach Neu- oder Umbau ist eine fachgerechte Bauschlussreinigung die Grundlage für eine saubere, schlüsselfertige Übergabe. Wir entfernen Baustaub, Farb- und Mörtelreste – termingerecht zur Abnahme.',
+      c:['Neubau','Umbau','Sanierung','Grob- & Feinreinigung'], b:'Angebot anfragen' },
+    { t:'Photovoltaik-Reinigung', k:'Mehr Ertrag', img:'800_gi-668d35bbe044c.jpg',
+      p:'Die professionelle Reinigung einer Solar- bzw. Photovoltaik-Anlage bietet einige Vorteile. Neben der Steigerung des Ertrages verlängert eine Reinigung die Lebensdauer Ihrer Module – schonend, ohne aggressive Mittel und mit geeigneter Technik.',
+      c:['Dachanlagen','Freiflächen','Gewerbe & Privat','Ertragssteigerung'], b:'Angebot anfragen' },
+    { t:'Tatortreinigung', k:'Diskret & einfühlsam', img:'800_gi-668d361099537.jpg',
+      p:'Ein Todesfall bedeutet für die Angehörigen immer eine besonders emotionale Situation, egal ob natürlicher Tod, Unfall, Suizid oder Gewaltverbrechen. Wir handeln diskret, respektvoll und fachgerecht – und nehmen Ihnen diese belastende Aufgabe ab.',
+      c:['Diskret','Desinfektion','Geruchsneutralisierung','Kurzfristig'], b:'Vertraulich anfragen' },
+    { t:'Gerätevermietung', k:'Profi-Technik leihen', img:'800_gi-66b795fe447d6.jpg',
+      p:'Gerätevermietung erleichtert Ihnen den Zugriff auf modernste Ausrüstung ohne hohe Anschaffungskosten, perfekt für professionelle und private Anwendungen. Fragen Sie uns nach Verfügbarkeit und Konditionen.',
+      c:['Reinigungsmaschinen','Stromaggregate','Anhänger','Stapler'], b:'Gerät anfragen' }
+  ];
+  const IMG = 'https://files.cdn-files-a.com/uploads/9436126/';
+  const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
+  const tabs = $('#tabs'), panels = $('#panels');
+  const body = s => `<h3>${s.t}</h3><p>${s.p}</p><ul class="chips">${s.c.map(x => `<li>${x}</li>`).join('')}</ul>
+    <a href="#angebot" class="btn btn-blue" data-service="${s.t}">${s.b} ${arrow}</a>`;
+  SVC.forEach((s, i) => {
+    const n = String(i + 1).padStart(2, '0');
+    tabs.insertAdjacentHTML('beforeend',
+      `<div class="tab-item"><button type="button" class="tab" data-i="${i}" aria-expanded="false"><span class="no">${n}</span><span class="t">${s.t}</span><span class="ar">${arrow}</span><span class="bar"></span></button>
+        <div class="acc-body"><div class="inner"><img src="${IMG + s.img}" alt="${s.t}" loading="lazy">${body(s)}</div></div></div>`);
+    panels.insertAdjacentHTML('beforeend',
+      `<article class="panel" data-i="${i}"><div class="pimg"><img src="${IMG + s.img}" alt="${s.t}" loading="lazy"><span class="lbl">${s.k}</span></div><div class="pbody">${body(s)}</div></article>`);
+  });
+  const tabBtns = $$('.tab', tabs), tabItems = $$('.tab-item', tabs), pnl = $$('.panel', panels);
+  let cur = 0, timer = null, userPicked = false;
+  const mobile = () => innerWidth <= 860;
+  const setTab = i => {
+    cur = i;
+    tabBtns.forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-expanded', k === i); });
+    tabItems.forEach((t, k) => t.classList.toggle('on', k === i));
+    pnl.forEach((p, k) => p.classList.toggle('on', k === i));
+    // restart progress bar
+    const bar = $('.bar', tabBtns[i]); bar.style.animation = 'none'; bar.offsetHeight; bar.style.animation = '';
+  };
+  const auto = () => { clearInterval(timer); if (userPicked || reduce || mobile()) return; timer = setInterval(() => setTab((cur + 1) % SVC.length), 7000); };
+  tabBtns.forEach(b => b.addEventListener('click', () => {
+    const i = +b.dataset.i;
+    if (mobile() && i === cur && tabItems[i].classList.contains('on')) { tabItems[i].classList.remove('on'); b.classList.remove('on'); return; }
+    userPicked = true; clearInterval(timer); setTab(i);
+  }));
+  setTab(0);
+  const svcObs = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? auto() : clearInterval(timer)), { threshold: .3 });
+  svcObs.observe($('#services'));
 
   /* Reveal + counters */
-  const runCount = el => {
-    const to = +el.dataset.count, sup = el.querySelector('sup'), t0 = performance.now();
-    const step = t => { const p = Math.min((t - t0) / 1600, 1), v = Math.round(to * (1 - Math.pow(1 - p, 4)));
-      el.firstChild.textContent = v; if (p < 1) requestAnimationFrame(step); };
-    if (!sup) el.textContent = '0';
-    requestAnimationFrame(step);
+  const counted = new WeakSet();
+  const count = el => {
+    if (counted.has(el)) return; counted.add(el);
+    const to = +el.dataset.to, from = el.dataset.plain ? to - 60 : 0, dur = 1800, t0 = performance.now();
+    const tick = t => { const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
+      el.textContent = Math.round(from + (to - from) * e); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
   };
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
-    e.target.classList.add('in');
-    $$('[data-count]', e.target).forEach(runCount);
+    e.target.classList.add('in'); $$('.count', e.target).forEach(count);
     io.unobserve(e.target);
-  }), { threshold: .15 });
-  $$('.rv').forEach(el => io.observe(el));
+  }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+  $$('.rv, #tl').forEach(el => io.observe(el));
 
-  /* Scroll-lit text */
-  const rt = $('#revealText');
-  rt.innerHTML = rt.textContent.split(/(\*[^*]+\*)/).map(chunk => {
-    const hl = chunk.startsWith('*');
-    return chunk.replace(/\*/g, '').split(/(\s+)/).map(w => /^\s+$/.test(w) || !w ? w : `<span class="wd${hl ? ' hl' : ''}">${w}</span>`).join('');
-  }).join('');
-  const wds = $$('.wd', rt);
+  /* ---------- Funnel ---------- */
+  const form = $('#funnel'), steps = $$('.f-step', form), total = 5;
+  const next = $('#fNext'), back = $('#fBack'), hint = $('#fHint');
+  const num = $('#fNum'), lbl = $('#fLbl'), bars = $$('#fSteps i');
+  const names = ['Leistung','Objekt','Umfang','Termin','Kontakt'];
+  let step = 1;
 
-  /* Strip parallax, timeline, lit text */
-  const cols = $$('.strip-col'), strip = $('#strip');
-  let lastActive = 0;
-  const tl = $('#timeline'), fill = $('#tlFill'), items = $$('.tl-item'), digits = $('#digits');
-  const onScroll = () => {
-    const vh = innerHeight;
-    // lit text
-    const r = rt.getBoundingClientRect();
-    const p = Math.min(Math.max((vh * 0.85 - r.top) / (r.height + vh * 0.35), 0), 1);
-    const n = Math.floor(p * wds.length);
-    wds.forEach((w, i) => w.classList.toggle('lit', i < n || reduce));
-    // strip
-    const sr = strip.getBoundingClientRect();
-    if (sr.bottom > 0 && sr.top < vh && !reduce) {
-      const sp = (vh - sr.top) / (vh + sr.height);
-      cols.forEach(c => c.style.transform = `translateY(${(sp - .5) * c.dataset.speed * 900}px)`);
+  const area = $('#area'), areaOut = $('#areaOut');
+  const fmt = v => (+v).toLocaleString('de-DE') + (+v >= 5000 ? '+' : '');
+  area.addEventListener('input', () => areaOut.textContent = fmt(area.value));
+
+  const val = n => (form.querySelector(`[name="${n}"]:checked`) || {}).value || '';
+  const validate = s => {
+    hint.textContent = '';
+    if (s === 1 && !val('leistung')) return 'Bitte wählen Sie eine Leistung aus.';
+    if (s === 2 && !val('objekt')) return 'Bitte wählen Sie eine Objektart aus.';
+    if (s === 3 && !val('intervall')) return 'Bitte wählen Sie ein Reinigungsintervall.';
+    if (s === 4 && !val('start')) return 'Bitte wählen Sie einen Startzeitpunkt.';
+    if (s === 5) {
+      let msg = '';
+      const req = [['#name', v => v.trim().length > 1], ['#tel', v => v.replace(/\D/g,'').length >= 6], ['#mail', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)]];
+      req.forEach(([sel, ok]) => { const f = $(sel); const bad = !ok(f.value); f.parentElement.classList.toggle('err', bad); if (bad) msg = 'Bitte füllen Sie alle Pflichtfelder (*) korrekt aus.'; });
+      if (!msg && !$('#consent').checked) msg = 'Bitte stimmen Sie der Datenverarbeitung zu.';
+      return msg;
     }
-    // timeline
-    const tr = tl.getBoundingClientRect();
-    const tp = Math.min(Math.max((vh * 0.6 - tr.top) / tr.height, 0), 1);
-    fill.style.height = (tp * (tr.height - 16)) + 'px';
-    let active = 0;
-    items.forEach((it, i) => { const on = it.getBoundingClientRect().top < vh * 0.62; it.classList.toggle('active', on); if (on) active = i; });
-    const nd = String(active + 1);
-    if (digits.textContent !== nd && !digits.classList.contains('swap')) { digits.classList.add('swap'); setTimeout(() => { digits.textContent = String(lastActive + 1); digits.classList.remove('swap'); }, 300); }
-    lastActive = active;
+    return '';
   };
-  addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
 
-  /* Services accordion + cursor image */
-  const rows = $$('.svc-row'), cImg = $('#cursorImg'), cimgs = $$('img', cImg);
-  rows.forEach(row => {
-    const btn = $('.svc-btn', row);
-    btn.addEventListener('click', () => {
-      const open = !row.classList.contains('open');
-      rows.forEach(r => { r.classList.remove('open'); $('.svc-btn', r).setAttribute('aria-expanded', 'false'); });
-      if (open) { row.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
-      cImg.classList.remove('show');
-    });
-    if (fine) {
-      row.addEventListener('mouseenter', () => { if (row.classList.contains('open')) return; cimgs.forEach((im, i) => im.classList.toggle('on', i == row.dataset.img)); cImg.classList.add('show'); });
-      row.addEventListener('mouseleave', () => cImg.classList.remove('show'));
-      $('.svc-panel', row).addEventListener('mouseenter', () => cImg.classList.remove('show'));
-    }
+  const show = (n, dir = 1) => {
+    steps.forEach(s => s.classList.remove('active', 'back'));
+    const el = steps[n - 1]; el.classList.add('active'); if (dir < 0) el.classList.add('back');
+    const shown = Math.min(n, total);
+    num.textContent = shown; lbl.textContent = names[shown - 1];
+    bars.forEach((b, i) => b.classList.toggle('on', i < shown));
+    back.hidden = n === 1;
+    next.innerHTML = n === total ? 'Anfrage senden <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>' : 'Weiter ' + arrow;
+    if (n > total) { $('#fNav').style.display = 'none'; $('.f-top', form).style.display = 'none'; $('#fSteps').style.display = 'none'; }
+    step = n;
+  };
+
+  $$('input[name="leistung"], input[name="objekt"]', form).forEach(r =>
+    r.addEventListener('change', () => setTimeout(() => { if (!validate(step)) show(step + 1); }, 320)));
+
+  next.addEventListener('click', () => {
+    const err = validate(step); if (err) { hint.textContent = err; return; }
+    if (step < total) { show(step + 1); return; }
+    submit();
   });
-  if (fine) {
-    let x = 0, y = 0, cx = 0, cy = 0;
-    addEventListener('mousemove', e => { x = e.clientX; y = e.clientY; });
-    (function loop() { cx += (x - cx) * .14; cy += (y - cy) * .14; cImg.style.left = cx + 'px'; cImg.style.top = cy + 'px'; requestAnimationFrame(loop); })();
-  }
+  back.addEventListener('click', () => { hint.textContent = ''; if (step > 1) show(step - 1, -1); });
 
-  /* Tilt cards */
-  if (fine && !reduce) $$('.ex').forEach(c => {
-    c.addEventListener('mousemove', e => {
-      const r = c.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-      c.style.transform = `rotateY(${(px - .5) * 14}deg) rotateX(${(.5 - py) * 14}deg)`;
-      c.style.setProperty('--mx', px * 100 + '%'); c.style.setProperty('--my', py * 100 + '%');
-    });
-    c.addEventListener('mouseleave', () => c.style.transform = '');
-  });
+  /* Preselect a service (hero quick-start + service buttons) */
+  const pick = name => {
+    const r = form.querySelector(`input[name="leistung"][value="${name}"]`);
+    if (r) { r.checked = true; show(2); }
+  };
+  $$('[data-pick]').forEach(b => b.addEventListener('click', () => { pick(b.dataset.pick); $('#angebot').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }));
+  document.addEventListener('click', e => { const a = e.target.closest('[data-service]'); if (a) pick(a.dataset.service); });
 
-  /* Magnetic button */
-  const mg = $('#magnet');
-  if (fine && !reduce) {
-    mg.addEventListener('mousemove', e => { const r = mg.getBoundingClientRect(); mg.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .35}px,${(e.clientY - r.top - r.height / 2) * .35}px)`; });
-    mg.addEventListener('mouseleave', () => mg.style.transform = '');
-  }
-
-  /* ---------- Chat funnel ---------- */
-  const body = $('#chatBody'), foot = $('#chatFoot'), prog = $('#chatProg'), steps = $$('#qSteps li');
-  const data = {};
-  const flow = [
-    { key: 'Leistung', q: ['Hallo! 👋 Schön, dass Sie da sind.', 'Welche Leistung benötigen Sie?'], type: 'choice', stage: 0,
-      opts: ['Unterhaltsreinigung','Glas- & Fassadenreinigung','Reinraum Reinigung','Bauschlussreinigung','Photovoltaik-Reinigung','Tatortreinigung','Gerätevermietung','Etwas anderes'] },
-    { key: 'Objekt', q: ['Alles klar. Um welche Art von Objekt geht es?'], type: 'choice', stage: 1,
-      opts: ['Büro / Verwaltung','Praxis / Behörde','Industrie / Halle','Wohnanlage / Treppenhaus','Privathaus','Baustelle'] },
-    { key: 'Fläche', q: ['Wie groß ist die Fläche ungefähr?'], type: 'choice', stage: 1,
-      opts: ['bis 100 m²','100 – 500 m²','500 – 1.500 m²','über 1.500 m²','Weiß ich nicht genau'] },
-    { key: 'Intervall', q: ['Wie oft soll gereinigt werden?'], type: 'choice', stage: 2,
-      opts: ['Einmalig','Täglich','Mehrmals pro Woche','Wöchentlich','Monatlich'] },
-    { key: 'Start', q: ['Und wann soll es losgehen?'], type: 'choice', stage: 2,
-      opts: ['So schnell wie möglich','In 2 Wochen','Nächsten Monat','Flexibel'] },
-    { key: 'Ort', q: ['In welchem Ort bzw. welcher PLZ befindet sich das Objekt?'], type: 'text', stage: 2, ph: 'z. B. 48282 Emsdetten', test: v => v.trim().length >= 2, err: 'Bitte geben Sie einen Ort oder eine PLZ an.' },
-    { key: 'Name', q: ['Super, fast geschafft! 🙌', 'Wie dürfen wir Sie ansprechen?'], type: 'text', stage: 3, ph: 'Vor- und Nachname', test: v => v.trim().length >= 2, err: 'Bitte geben Sie Ihren Namen an.' },
-    { key: 'Telefon', q: n => [`Danke, ${n.split(' ')[0]}! Unter welcher Telefonnummer erreichen wir Sie?`], type: 'text', stage: 3, ph: '+49 …', inputType: 'tel', test: v => v.replace(/\D/g, '').length >= 6, err: 'Bitte geben Sie eine gültige Telefonnummer an.' },
-    { key: 'E-Mail', q: ['Und Ihre E-Mail-Adresse für das schriftliche Angebot?'], type: 'text', stage: 3, ph: 'name@firma.de', inputType: 'email', consent: true, test: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), err: 'Bitte geben Sie eine gültige E-Mail-Adresse an.' }
-  ];
-  let idx = 0, started = false;
-
-  const scrollDown = () => body.scrollTop = body.scrollHeight;
-  const add = (html, who = 'bot') => { const m = document.createElement('div'); m.className = 'msg ' + who; m.innerHTML = html; body.appendChild(m); scrollDown(); return m; };
-  const typing = () => { const t = add('<i></i><i></i><i></i>'); t.classList.add('typing'); return t; };
-  const wait = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
-  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-  const setStage = s => { steps.forEach((li, i) => { li.classList.toggle('on', i === s); li.classList.toggle('ok', i < s); }); };
-
-  async function ask() {
-    const st = flow[idx]; foot.innerHTML = '';
-    setStage(st.stage); prog.style.width = (idx / flow.length * 100) + '%';
-    const lines = typeof st.q === 'function' ? st.q(data.Name || '') : st.q;
-    for (const l of lines) { const t = typing(); await wait(650); t.remove(); add(esc(l)); await wait(150); }
-    if (st.type === 'choice') {
-      const box = document.createElement('div'); box.className = 'choices';
-      st.opts.forEach(o => { const b = document.createElement('button'); b.className = 'choice'; b.type = 'button'; b.textContent = o; b.onclick = () => answer(o); box.appendChild(b); });
-      foot.appendChild(box);
-    } else {
-      foot.innerHTML = (st.consent ? `<label class="consent-row"><input type="checkbox" id="cConsent"> Ich stimme zu, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden (<a href="https://www.plaester.de/privacy" target="_blank" rel="noopener">Datenschutz</a>).</label>` : '') +
-        `<form class="inrow" id="inForm"><input id="inField" type="${st.inputType || 'text'}" placeholder="${st.ph}" autocomplete="on"><button class="send" aria-label="Senden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button></form><div class="err-t" id="inErr"></div>`;
-      const f = $('#inForm'), inp = $('#inField');
-      if (started) inp.focus({ preventScroll: true });
-      f.onsubmit = e => {
-        e.preventDefault();
-        if (!st.test(inp.value)) { $('#inErr').textContent = st.err; return; }
-        if (st.consent && !$('#cConsent').checked) { $('#inErr').textContent = 'Bitte stimmen Sie der Datenverarbeitung zu.'; return; }
-        answer(inp.value.trim());
-      };
-    }
-  }
-  async function answer(v) {
-    started = true;
-    data[flow[idx].key] = v; foot.innerHTML = '';
-    add(esc(v), 'me'); idx++;
-    await wait(300);
-    if (idx < flow.length) ask(); else done();
-  }
-  async function done() {
-    prog.style.width = '100%'; setStage(4); steps[4].classList.add('ok');
-    const t = typing(); await wait(900); t.remove();
-    add(`Vielen Dank, ${esc(data.Name.split(' ')[0])}! ✅ Ihre Anfrage ist vollständig. Wir melden uns schnellstmöglich (Mo – Fr, 10–17 Uhr).`);
-    const card = document.createElement('div'); card.className = 'sumcard';
-    card.innerHTML = Object.entries(data).map(([k, v]) => `<div><span>${k}</span><b>${esc(v)}</b></div>`).join('');
-    body.appendChild(card); scrollDown();
-    foot.innerHTML = `<div class="choices"><a class="choice" href="tel:+491758498342">Lieber direkt anrufen</a><button class="choice" type="button" id="restart">Neue Anfrage</button></div>`;
-    $('#restart').onclick = () => { body.innerHTML = ''; idx = 0; for (const k in data) delete data[k]; ask(); };
-
-    /* Versand: ohne Backend öffnet sich eine vorausgefüllte E-Mail an info@plaester.de.
-       Für den Live-Betrieb hier per fetch() an einen Form-Endpoint (eigenes PHP, Formspree o. ä.) senden. */
-    const text = Object.entries(data).map(([k, v]) => `${k}: ${v}`).join('\n');
-    setTimeout(() => location.href = `mailto:info@plaester.de?subject=${encodeURIComponent('Angebotsanfrage: ' + data.Leistung)}&body=${encodeURIComponent(text)}`, 1200);
-  }
-
-  // start chat when visible
-  const chatObs = new IntersectionObserver(es => { if (es[0].isIntersecting) { ask(); chatObs.disconnect(); } }, { threshold: .3 });
-  chatObs.observe($('#chat'));
-
-  // service links preselect
-  $$('[data-pick]').forEach(a => a.addEventListener('click', () => {
-    const wantd = a.dataset.pick;
-    const tryPick = () => {
-      const b = $$('.choice', foot).find(x => x.textContent === wantd);
-      if (b && idx === 0) b.click(); else if (idx === 0) setTimeout(tryPick, 300);
+  function submit() {
+    const data = {
+      'Leistung': val('leistung'), 'Objekt': val('objekt'), 'Fläche': fmt(area.value) + ' m²',
+      'Intervall': val('intervall'), 'Start': val('start'),
+      'Ort': [$('#plz').value, $('#ort').value].filter(Boolean).join(' ') || '–',
+      'Name': $('#name').value, 'Firma': $('#firma').value || '–',
+      'Telefon': $('#tel').value, 'E-Mail': $('#mail').value
     };
-    setTimeout(tryPick, 700);
-  }));
+    $('#summary').innerHTML = ['Leistung','Objekt','Fläche','Intervall','Start','Ort']
+      .map(k => `<div><span>${k}</span><b>${data[k].replace(/</g,'&lt;')}</b></div>`).join('');
+    $('#doneName').textContent = data.Name.split(' ')[0];
+    /* Without a backend the request opens as a pre-filled e-mail to info@plaester.de.
+       For live use, connect a form endpoint (own PHP script, Formspree, Netlify Forms …) via fetch(). */
+    const bodyTxt = Object.entries(data).map(([k, v]) => `${k}: ${v}`).join('\n') + '\n\nNachricht:\n' + ($('#msg').value || '–');
+    const mailto = `mailto:info@plaester.de?subject=${encodeURIComponent('Angebotsanfrage: ' + data.Leistung)}&body=${encodeURIComponent(bodyTxt)}`;
+    show(6);
+    setTimeout(() => { location.href = mailto; }, 900);
+  }
 })();
 </script>
 </body>

@@ -8,7 +8,8 @@
 <link rel="icon" href="https://files.cdn-files-a.com/uploads/9436126/400_filter_nobg_6786738646efc.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<!-- Only the two logo typefaces: the "Pläster" brush script (Pacifico = closest free match) and Arial (Arimo = metric-identical web version of Arial) -->
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,700;1,700&family=Pacifico&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0b2447;
@@ -22,8 +23,9 @@
   --muted:#5b6b82;
   --line:rgba(11,36,71,.12);
   --radius:22px;
-  --serif:'Playfair Display',Georgia,serif;
-  --sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --serif:Arial,'Arimo',sans-serif;
+  --sans:Arial,'Arimo',sans-serif;
+  --script:'Pacifico',cursive;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -170,7 +172,7 @@ section{position:relative}
 .stat{background:var(--cream);border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;transition:transform .5s var(--ease),background .5s}
 .stat:hover{transform:translateY(-6px);background:var(--sky-soft)}
 .stat strong{font-family:var(--serif);font-size:3.2rem;color:var(--navy);font-weight:600;line-height:1;display:block}
-.stat span{color:var(--muted);font-size:.92rem}
+.stat > span{color:var(--muted);font-size:.92rem}
 .stat::after{content:"";position:absolute;right:-30px;top:-30px;width:100px;height:100px;border-radius:50%;border:1.5px dashed rgba(30,167,228,.35)}
 .values{display:grid;gap:1rem;margin-top:1rem}
 .value{display:flex;gap:1.1rem;padding:1.3rem 0;border-top:1px solid var(--line)}
@@ -419,6 +421,30 @@ footer{border-top:1px solid rgba(255,255,255,.1);padding:3.5rem 0 2rem;margin-to
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .reveal,.split .w > span{opacity:1;transform:none}
 }
+
+/* ---------- Logo-typography overrides: Arial (bold, logo style) + Pläster script ---------- */
+.hero h1,.sec-title,.svc-body h3,.extra h4,.step h4,.partner h4,.reviews-box h3,.f-step h3,.mobile-menu a{font-weight:700;letter-spacing:-.03em}
+.hero h1{text-transform:uppercase;line-height:.98;letter-spacing:-.035em}
+.sec-title{text-transform:uppercase;line-height:1.02;letter-spacing:-.03em}
+.svc-body h3,.step h4,.extra h4,.f-step h3{text-transform:uppercase;letter-spacing:-.02em}
+.svc-body h3{font-size:clamp(1.6rem,2.6vw,2.3rem)}
+.extra h4{font-size:1.2rem}.step h4{font-size:1.4rem}.partner h4{font-size:1.15rem}.reviews-box h3{font-size:1.8rem}.f-step h3{font-size:1.55rem}
+.mobile-menu a{text-transform:uppercase;font-size:2rem}
+.hero-trust strong,.stat strong,.range-val{font-weight:700;letter-spacing:-.04em}
+.about-text p.big{font-weight:700;font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.45}
+.marquee-item{font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(1rem,1.8vw,1.35rem)}
+.big-marquee .marquee-item{font-weight:700;text-transform:uppercase;letter-spacing:-.03em}
+.step .snum{font-weight:700}
+em.accent,.accent{font-family:var(--script);font-style:normal;font-weight:400;text-transform:none;letter-spacing:0;display:inline-block;line-height:.85;padding:0 .06em;transform:rotate(-3deg)}
+.sec-title em.accent,.hero h1 em.accent{font-size:1.1em}
+.rotator{font-family:var(--script);font-style:normal;font-size:1.15em;line-height:1.2}
+.badge-spin .core,.value .n,.quote p,.big-marquee .marquee-item em{font-family:var(--script);font-style:normal;font-weight:400}
+.badge-spin .core{font-size:1.5rem}
+.value .n{font-size:1.25rem}
+.quote p{font-size:1.6rem!important}
+.svc-img .num{font-style:normal;font-weight:700;font-size:.9rem}
+.about .sec-title{font-size:clamp(2rem,3.4vw,3.1rem)}
+.foot-big{font-family:var(--script);font-weight:400;line-height:1.15;letter-spacing:0;padding-bottom:.15em}
 </style>
 </head>
 <body>
@@ -510,7 +536,7 @@ footer{border-top:1px solid rgba(255,255,255,.1);padding:3.5rem 0 2rem;margin-to
       <div class="badge-spin" data-depth="0.14">
         <svg class="ring" viewBox="0 0 128 128">
           <defs><path id="circ" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
-          <text fill="#5cc6f2" font-family="Inter" font-size="10.5" letter-spacing="3.2" font-weight="600"><textPath href="#circ">QUALITÄT SEIT 1982 · PLÄSTER · </textPath></text>
+          <text fill="#5cc6f2" font-family="Arial, Arimo, sans-serif" font-size="10.5" letter-spacing="3.2" font-weight="700"><textPath href="#circ">QUALITÄT SEIT 1982 · PLÄSTER · </textPath></text>
         </svg>
         <span class="core">1982</span>
       </div>
