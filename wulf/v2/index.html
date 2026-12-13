@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rechtsanwälte Wulf &amp; Collegen | Magdeburg · Stendal</title>
+<meta name="description" content="Rechtsanwälte Wulf & Collegen in Magdeburg und Stendal: Arbeitsrecht, Familienrecht, Immobilienrecht, Erbrecht, Strafrecht und Mediation. Persönlich, telefonisch und per Video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#173f53;
+  --navy-d:#0d2633;
+  --navy-l:#e8eff2;
+  --wine:#970d32;
+  --wine-d:#7a0a28;
+  --gold:#a79563;
+  --gold-l:#f3efe4;
+  --paper:#ffffff;
+  --mist:#f4f6f7;
+  --ink:#1d2830;
+  --muted:#56636b;
+  --line:rgba(23,63,83,.13);
+  --f:'Open Sans',Arial,sans-serif;
+  --r:16px;
+  --ease:cubic-bezier(.25,.8,.3,1);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+html[data-size="l"]{font-size:112.5%}
+body{font-family:var(--f);color:var(--ink);background:var(--paper);line-height:1.7;font-size:1.0625rem;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.label{display:inline-flex;align-items:center;gap:.7rem;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.label::before{content:"";width:30px;height:2px;background:var(--gold)}
+h1,h2,h3{line-height:1.2;letter-spacing:-.01em;color:var(--navy)}
+.h2{font-size:clamp(1.9rem,3.4vw,2.75rem);font-weight:800;margin-top:.8rem}
+.lead{font-size:1.1rem;color:var(--muted);max-width:640px}
+.sec{padding:6.5rem 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;padding:1rem 1.6rem;border-radius:999px;font-weight:700;font-size:1rem;transition:background .3s,color .3s,transform .3s var(--ease),box-shadow .3s;border:2px solid transparent;text-align:center}
+.btn svg{width:18px;height:18px;transition:transform .3s var(--ease);flex:none}
+.btn:hover svg{transform:translateX(3px)}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-wine:hover{background:var(--wine-d);transform:translateY(-2px);box-shadow:0 12px 26px rgba(151,13,50,.3)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-d);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+
+/* Header (over hero, then solid) */
+.topbar{background:var(--navy-d);color:#c7d5dc;font-size:.9rem;position:relative;z-index:110}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar ul{list-style:none;display:flex;gap:1.5rem;flex-wrap:wrap}
+.topbar a:hover{color:#fff;text-decoration:underline}
+.topbar b{color:var(--gold);font-weight:700}
+.size{display:flex;align-items:center;gap:.35rem}
+.size button{width:34px;height:30px;border-radius:6px;border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:700;font-size:.85rem}
+.size button.on{background:var(--gold);border-color:var(--gold);color:var(--navy-d)}
+header{position:sticky;top:0;z-index:100;background:rgba(13,38,51,.0);transition:background .35s,box-shadow .35s;margin-bottom:-94px}
+header.scrolled{background:var(--navy);box-shadow:0 8px 26px rgba(13,38,51,.3)}
+.nav{display:flex;align-items:center;gap:2rem;padding:1rem 0;transition:padding .3s}
+header.scrolled .nav{padding:.6rem 0}
+.logo img{height:60px;width:auto;transition:height .3s}
+header.scrolled .logo img{height:46px}
+.menu{display:flex;gap:.4rem;margin-left:auto;font-weight:600;font-size:.98rem;color:#fff}
+.menu a{padding:.5rem .9rem;border-radius:999px;transition:background .3s}
+.menu a:hover,.menu a.on{background:rgba(255,255,255,.14)}
+.burger{display:none;margin-left:auto;align-items:center;gap:.6rem;color:#fff;font-weight:700;padding:.6rem .9rem;border:1.5px solid rgba(255,255,255,.4);border-radius:999px}
+.burger i{display:grid;gap:4px}
+.burger i span{display:block;width:20px;height:2px;background:#fff}
+.mnav{display:none;background:var(--navy);padding:.6rem 4vw 1.4rem}
+.mnav.open{display:grid}
+.mnav a{color:#fff;font-weight:600;font-size:1.15rem;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.mnav .btn{margin-top:1rem;border-bottom:none}
+
+/* Hero */
+.hero{position:relative;min-height:min(820px,100vh);display:flex;align-items:center;color:#fff;overflow:hidden;padding:9rem 0 9rem;background:var(--navy-d)}
+.hero .bg{position:absolute;inset:0;background:url('https://kanzlei-wulf.de/wp-content/uploads/2026/09/Header-RA-Team_01-2024-1600.jpg') 75% 35%/cover no-repeat;transform:scale(1.04);animation:settle 2.5s var(--ease) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,38,51,.96) 0%,rgba(13,38,51,.86) 38%,rgba(13,38,51,.35) 70%,rgba(13,38,51,.15) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-copy{max-width:640px}
+.hero .label{color:#d8c79a}
+.hero .label::before{background:#d8c79a}
+.hero h1{color:#fff;font-size:clamp(2.4rem,5vw,4.2rem);font-weight:800;margin:1.2rem 0 1.4rem;line-height:1.12}
+.hero h1 .u{position:relative;white-space:nowrap}
+.hero h1 .u::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.12em;background:var(--wine);transform:scaleX(0);transform-origin:left;animation:draw 1s 1s var(--ease) forwards}
+@keyframes draw{to{transform:scaleX(1)}}
+.hero p{font-size:1.15rem;color:#d7e2e7;margin-bottom:1rem}
+.hero .small{font-size:1rem;color:#b7c8d0;display:flex;gap:.6rem;align-items:flex-start}
+.hero .small svg{width:20px;height:20px;color:var(--gold);flex:none;margin-top:.2rem}
+.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.fx{opacity:0;transform:translateY(14px);animation:inF .9s var(--ease) forwards}
+.fx.d1{animation-delay:.15s}.fx.d2{animation-delay:.3s}.fx.d3{animation-delay:.45s}.fx.d4{animation-delay:.6s}
+@keyframes inF{to{opacity:1;transform:none}}
+.rating{position:absolute;right:4vw;bottom:9.5rem;z-index:3;background:#fff;color:var(--ink);border-radius:18px;padding:1.2rem 1.4rem;box-shadow:0 24px 50px rgba(0,0,0,.25);display:flex;gap:1rem;align-items:center;animation:float 7s ease-in-out infinite}
+.rating .score{width:62px;height:62px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.15rem}
+.rating b{display:block;color:var(--navy);font-size:1.05rem}
+.rating small{color:var(--muted);font-size:.88rem}
+.rating .stars{color:#e0a92a;letter-spacing:2px}
+@keyframes float{50%{transform:translateY(-8px)}}
+
+/* Stats overlap */
+.stats{position:relative;z-index:5;margin-top:-4.5rem}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(13,38,51,.14);overflow:hidden}
+.stat{padding:1.8rem 1.6rem;border-right:1px solid var(--line);display:flex;gap:1rem;align-items:center}
+.stat:last-child{border-right:none}
+.stat .ic{width:52px;height:52px;border-radius:14px;background:var(--navy-l);color:var(--navy);display:grid;place-items:center;flex:none}
+.stat .ic svg{width:24px;height:24px}
+.stat b{display:block;font-size:1.5rem;font-weight:800;color:var(--navy);line-height:1.15;white-space:nowrap}
+.stat small{color:var(--muted);font-size:.92rem;line-height:1.35;display:block}
+
+/* Marquee */
+.marquee{padding:1.4rem 0;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:5rem}
+.track{display:flex;width:max-content;animation:mq 70s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{display:flex;align-items:center;gap:2.4rem;padding-right:2.4rem;font-size:clamp(1.3rem,2.4vw,1.9rem);font-weight:800;white-space:nowrap;color:var(--navy)}
+.track span em{font-style:normal;color:transparent;-webkit-text-stroke:1.2px var(--navy)}
+.track span i{width:10px;height:10px;border-radius:50%;background:var(--wine);display:inline-block}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* Schwerpunkte (list + sticky panel) */
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.sp-list{display:grid;gap:.6rem}
+.sp-item{width:100%;display:grid;grid-template-columns:52px 1fr 40px;gap:1rem;align-items:center;text-align:left;padding:1.15rem 1.3rem;border-radius:14px;border:2px solid var(--line);background:#fff;transition:border-color .3s,background .3s,transform .3s var(--ease)}
+.sp-item:hover{border-color:var(--navy);transform:translateX(4px)}
+.sp-item .ic{width:52px;height:52px;border-radius:12px;background:var(--mist);color:var(--navy);display:grid;place-items:center;transition:.3s}
+.sp-item .ic svg{width:25px;height:25px}
+.sp-item b{font-size:1.2rem;color:var(--navy);display:block}
+.sp-item small{color:var(--muted);font-size:.9rem;display:block}
+.sp-item .ar{width:40px;height:40px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:var(--navy);transition:.3s}
+.sp-item .ar svg{width:16px;height:16px}
+.sp-item.on{background:var(--navy);border-color:var(--navy)}
+.sp-item.on b{color:#fff}.sp-item.on small{color:#bfd0d8}
+.sp-item.on .ic{background:rgba(255,255,255,.12);color:#fff}
+.sp-item.on .ar{background:var(--wine);border-color:var(--wine);color:#fff}
+.sp-panel-wrap{position:sticky;top:120px}
+.sp-panel{display:none;background:var(--mist);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.sp-panel.on{display:block;animation:pIn .45s var(--ease)}
+@keyframes pIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sp-panel .top{background:var(--navy);color:#fff;padding:2rem 2.2rem;position:relative;overflow:hidden}
+.sp-panel .top::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(167,149,99,.4)}
+.sp-panel .top small{color:#d8c79a;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.sp-panel .top h3{color:#fff;font-size:2rem;margin-top:.4rem}
+.sp-panel .body{padding:2rem 2.2rem 2.2rem}
+.sp-panel p{color:var(--slate,#394a54);font-size:1.08rem}
+.sp-panel ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem}
+.sp-panel li{font-size:.88rem;font-weight:700;padding:.4rem .85rem;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--navy)}
+.sp-acc{display:none}
+.sp-note{margin-top:1.4rem;font-size:1rem;color:var(--muted);background:var(--gold-l);border-radius:14px;padding:1.2rem 1.4rem}
+.sp-note a{color:var(--wine);font-weight:700;text-decoration:underline}
+
+/* Arbeitsweise */
+.how{background:var(--mist)}
+.how-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative;margin-top:3rem}
+.how-steps::before{content:"";position:absolute;left:8%;right:8%;top:38px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 10px,transparent 10px 18px)}
+.hs{position:relative;background:#fff;border-radius:20px;padding:2.2rem 2rem;border:1px solid var(--line);transition:transform .35s var(--ease),box-shadow .35s}
+.hs:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(13,38,51,.1)}
+.hs .n{width:76px;height:76px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:1.7rem;font-weight:800;border:6px solid var(--mist);margin:-4.6rem 0 1.2rem;position:relative}
+.hs:nth-child(2) .n{background:var(--wine)}
+.hs:nth-child(3) .n{background:var(--gold)}
+.hs h3{font-size:1.35rem;margin-bottom:.5rem}
+.hs p{color:var(--muted)}
+.how-intro{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end}
+.how-img{border-radius:20px;overflow:hidden;height:300px;margin-top:4rem;position:relative}
+.how-img img{width:100%;height:122%;object-fit:cover;object-position:50% 0%}
+.how-img .txt{position:absolute;inset:auto 0 0 0;padding:1.6rem 2rem;background:linear-gradient(transparent,rgba(13,38,51,.9));color:#fff;font-size:1.15rem;font-weight:600}
+
+/* Team */
+.team-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:3.5rem;align-items:start}
+.team-photo{position:sticky;top:120px;border-radius:22px;overflow:hidden;aspect-ratio:4/4.6}
+.team-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.team-photo .q{position:absolute;left:1.2rem;right:1.2rem;bottom:1.2rem;background:rgba(13,38,51,.88);color:#fff;border-radius:14px;padding:1.2rem 1.3rem;font-size:1rem;line-height:1.55}
+.team-photo .q b{color:#d8c79a}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0}
+.person{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem;transition:border-color .3s,box-shadow .3s,transform .3s var(--ease)}
+.person:hover{border-color:var(--navy);box-shadow:0 16px 34px rgba(13,38,51,.1);transform:translateY(-4px)}
+.person .mono{width:52px;height:52px;border-radius:50%;background:var(--navy-l);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:1.05rem;margin-bottom:.9rem;transition:.3s}
+.person:hover .mono{background:var(--wine);color:#fff}
+.person b{display:block;color:var(--navy);font-size:1.08rem}
+.person small{display:block;color:var(--muted);font-size:.88rem;line-height:1.45;margin:.2rem 0 .7rem}
+.person .tags{display:flex;flex-wrap:wrap;gap:.3rem}
+.person .tags span{font-size:.75rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;background:var(--mist);color:var(--navy)}
+.mediation{background:var(--gold-l);border-radius:16px;padding:1.4rem 1.6rem;margin-bottom:1.8rem}
+.mediation b{color:var(--navy)}
+.mediation p{color:var(--muted);font-size:1rem;margin-top:.3rem}
+
+/* Trust */
+.trust{background:var(--wine);color:#fff;position:relative;overflow:hidden}
+.trust::before{content:"§";position:absolute;right:4%;top:50%;transform:translateY(-50%);font-size:24rem;font-weight:800;color:rgba(255,255,255,.05);line-height:1}
+.trust .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.trust .label{color:#f2d7a8}
+.trust .label::before{background:#f2d7a8}
+.trust h2{color:#fff}
+.trust p{color:#f5dbe2;font-size:1.12rem;margin-top:1rem}
+.trust .big{background:#fff;color:var(--ink);border-radius:20px;padding:2rem;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.2)}
+.trust .big .val{font-size:3.4rem;font-weight:800;color:var(--navy);line-height:1}
+.trust .big .stars{color:#e0a92a;font-size:1.4rem;letter-spacing:3px;margin:.4rem 0}
+.trust .big small{color:var(--muted)}
+.trust .big .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.trust .big .row b{display:block;font-size:1.6rem;color:var(--wine)}
+
+/* Standorte tabs */
+.loc-tabs{display:inline-flex;background:var(--mist);border-radius:999px;padding:.35rem;gap:.3rem;margin-bottom:2rem}
+.loc-tabs button{padding:.8rem 1.6rem;border-radius:999px;font-weight:700;color:var(--navy);transition:.3s}
+.loc-tabs button.on{background:var(--navy);color:#fff}
+.loc{display:none;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:stretch}
+.loc.on{display:grid;animation:pIn .45s var(--ease)}
+.loc .info{background:var(--navy);color:#dbe6eb;border-radius:20px;padding:2.4rem;display:flex;flex-direction:column}
+.loc .info small{color:#d8c79a;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+.loc .info h3{color:#fff;font-size:1.8rem;margin:.4rem 0 1.2rem}
+.loc address{font-style:normal;font-size:1.08rem;line-height:1.75}
+.loc .rows{display:grid;gap:.7rem;margin:1.6rem 0}
+.loc .rows a{display:flex;gap:.8rem;align-items:center;font-weight:700;color:#fff;font-size:1.08rem}
+.loc .rows a:hover{text-decoration:underline}
+.loc .rows svg{width:20px;height:20px;color:var(--gold);flex:none}
+.loc .hours{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;font-size:.98rem}
+.loc .info .btn{margin-top:auto;align-self:flex-start}
+.loc .map{border-radius:20px;overflow:hidden;min-height:380px;background:var(--mist);border:1px solid var(--line)}
+.loc .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3)}
+.loc-formats{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.loc-formats span{display:inline-flex;gap:.5rem;align-items:center;padding:.65rem 1.1rem;border-radius:999px;background:var(--mist);font-weight:600;color:var(--navy);font-size:.95rem}
+.loc-formats svg{width:18px;height:18px;color:var(--wine)}
+
+/* Funnel */
+.contact{background:var(--navy-d);color:#dbe6eb}
+.contact .label{color:#d8c79a}
+.contact .label::before{background:#d8c79a}
+.contact h2{color:#fff}
+.contact .lead{color:#b7c8d0}
+.c-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem;align-items:start}
+.stepper{list-style:none;margin:2rem 0;display:grid;gap:.5rem;counter-reset:s}
+.stepper li{display:flex;gap:.9rem;align-items:center;padding:.75rem 1rem;border-radius:12px;color:#9fb3bd;font-weight:600;transition:.3s}
+.stepper li::before{counter-increment:s;content:counter(s);width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.25);display:grid;place-items:center;font-weight:800;flex:none;transition:.3s}
+.stepper li.on{background:rgba(255,255,255,.07);color:#fff}
+.stepper li.on::before{background:var(--wine);border-color:var(--wine);color:#fff}
+.stepper li.done{color:#dbe6eb}
+.stepper li.done::before{content:"✓";background:var(--gold);border-color:var(--gold);color:var(--navy-d)}
+.hint{background:rgba(151,13,50,.18);border:1px solid rgba(151,13,50,.5);border-radius:14px;padding:1.2rem 1.3rem;font-size:.98rem}
+.hint b{color:#fff;display:block;margin-bottom:.3rem}
+.hint a{color:#fff;font-weight:700;text-decoration:underline}
+.funnel{background:#fff;color:var(--ink);border-radius:22px;padding:2.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.f-top{display:flex;justify-content:space-between;font-weight:700;color:var(--muted);font-size:.95rem;margin-bottom:.8rem}
+.f-top b{color:var(--navy)}
+.f-bar{height:8px;border-radius:8px;background:var(--mist);overflow:hidden;margin-bottom:2rem}
+.f-bar i{display:block;height:100%;width:20%;background:var(--wine);border-radius:8px;transition:width .5s var(--ease)}
+.f-step{display:none;animation:pIn .45s var(--ease)}
+.f-step.active{display:block}
+.f-step h3{font-size:1.6rem;margin-bottom:.4rem}
+.f-step > p{color:var(--muted);margin-bottom:1.5rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;gap:.9rem;padding:1.05rem 1.15rem;border:2px solid var(--line);border-radius:14px;cursor:pointer;font-weight:600;font-size:1rem;color:var(--navy);transition:.25s;height:100%}
+.opt label::before{content:"";width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;transition:.25s}
+.opt label:hover{border-color:var(--navy)}
+.opt input:checked + label{border-color:var(--navy);background:var(--navy-l)}
+.opt input:checked + label::before{border:7px solid var(--wine)}
+.opt input:focus-visible + label{outline:3px solid var(--gold);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-weight:700;font-size:.95rem;margin-bottom:.4rem;color:var(--navy)}
+.field input,.field textarea{width:100%;padding:.95rem 1rem;border:2px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;color:var(--ink);outline:none;transition:.25s;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--navy)}
+.field.err input,.field.err textarea{border-color:var(--wine)}
+.consent{display:flex;gap:.7rem;align-items:flex-start;margin-top:1rem;font-size:.95rem;color:var(--muted)}
+.consent input{margin-top:.3rem;width:20px;height:20px;accent-color:var(--navy);flex:none}
+.consent a{color:var(--navy);text-decoration:underline}
+.f-note{min-height:1.4em;margin-top:.8rem;color:var(--wine);font-weight:700}
+.f-nav{display:flex;justify-content:space-between;align-items:center;margin-top:1.2rem;gap:1rem}
+.f-back{font-weight:700;color:var(--navy);padding:.8rem .4rem}
+.f-back[hidden]{visibility:hidden;display:inline-block}
+.f-warn{margin-top:1rem;background:#fdf3f6;border-left:4px solid var(--wine);border-radius:8px;padding:.9rem 1rem;color:var(--wine-d);font-weight:600}
+.f-warn a{text-decoration:underline}
+.done{text-align:center;padding:1rem 0}
+.done .tick{width:84px;height:84px;margin:0 auto 1.2rem;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center}
+.done .tick svg{width:40px;height:40px}
+.done p{color:var(--muted);margin:.6rem auto 1.6rem;max-width:460px}
+
+/* Footer */
+footer{background:#081b25;color:#a9bcc5;padding:4.5rem 0 2rem;font-size:.98rem}
+.f-cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.5rem}
+.f-cols h5{color:#fff;font-size:1rem;margin-bottom:1rem}
+.f-cols ul{list-style:none;display:grid;gap:.5rem}
+.f-cols a:hover{color:#fff;text-decoration:underline}
+.f-cols .logo img{height:62px}
+.f-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.1);font-size:.9rem}
+.f-bottom div{display:flex;gap:1.2rem}
+
+/* Sticky phone */
+.side-cta{position:fixed;right:1.2rem;bottom:1.2rem;z-index:90;display:flex;flex-direction:column;gap:.5rem;opacity:0;transform:translateY(20px);pointer-events:none;transition:.4s var(--ease)}
+.side-cta.show{opacity:1;transform:none;pointer-events:auto}
+.side-cta a{display:flex;align-items:center;gap:.6rem;padding:.85rem 1.2rem;border-radius:999px;font-weight:700;box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.side-cta a svg{width:19px;height:19px}
+.side-cta .a1{background:var(--wine);color:#fff}
+.side-cta .a2{background:#fff;color:var(--navy)}
+
+/* Responsive */
+@media (max-width:1060px){
+  .menu,.nav > .btn{display:none}
+  .burger{display:inline-flex}
+  header{margin-bottom:0;background:var(--navy)}
+  .hero{padding-top:4.5rem}
+  .rating{display:none}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:none}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .sp-grid,.team-wrap,.c-grid,.trust .wrap,.how-intro{grid-template-columns:1fr;gap:2.5rem}
+  .sp-panel-wrap{display:none}
+  .sp-acc{display:block;max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+  .sp-acc .in{padding:1.2rem .4rem .6rem}
+  .sp-acc p{color:var(--muted);margin-bottom:1rem}
+  .sp-wrap.on .sp-acc{max-height:600px}
+  .team-photo{position:relative;top:0;aspect-ratio:16/11}
+  .how-steps{grid-template-columns:1fr;gap:3.4rem}
+  .how-steps::before{display:none}
+  .f-cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  .sec{padding:4.5rem 0}
+  .topbar ul li:nth-child(3){display:none}
+  .hero{padding:8rem 0 7rem;min-height:auto}
+  .hero::after{background:linear-gradient(180deg,rgba(13,38,51,.85) 0%,rgba(13,38,51,.92) 100%)}
+  .stats .wrap{grid-template-columns:1fr}
+  .stat{border-right:none!important;border-bottom:1px solid var(--line)}
+  .stat:last-child{border-bottom:none}
+  .cards,.opts,.fields,.f-cols,.loc.on{grid-template-columns:1fr}
+  .loc .map{min-height:260px}
+  .loc .map iframe{min-height:260px}
+  .funnel{padding:1.6rem}
+  .side-cta a span{display:none}
+  .trust::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,.fx{opacity:1;transform:none}
+  .hero h1 .u::after{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <ul>
+      <li><b>Magdeburg</b> <a href="tel:+4939173746100">0391 73746100</a></li>
+      <li><b>Stendal</b> <a href="tel:+4939312527222">03931 2527222</a></li>
+      <li><a href="mailto:info@kanzlei-wulf.de">info@kanzlei-wulf.de</a> · Mo–Fr 08:00–20:00 Uhr</li>
+    </ul>
+    <div class="size" aria-label="Schriftgröße"><span style="margin-right:.3rem">Schrift:</span><button type="button" data-size="n" class="on" aria-label="Normale Schriftgröße">A</button><button type="button" data-size="l" aria-label="Große Schriftgröße">A+</button></div>
+  </div>
+</div>
+
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Rechtsanwälte Wulf &amp; Collegen – Startseite"><img src="https://kanzlei-wulf.de/wp-content/uploads/2022/05/Logo_ohne_Rand.webp" alt="Wulf &amp; Collegen" width="614" height="219"></a>
+    <nav class="menu" aria-label="Hauptnavigation">
+      <a href="#schwerpunkte">Schwerpunkte</a>
+      <a href="#arbeitsweise">Arbeitsweise</a>
+      <a href="#team">Team</a>
+      <a href="#standorte">Standorte</a>
+    </nav>
+    <a href="#kontakt" class="btn btn-wine">Online-Anfrage</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav"><i><span></span><span></span><span></span></i>Menü</button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile Navigation">
+    <a href="#schwerpunkte">Schwerpunkte</a>
+    <a href="#arbeitsweise">Arbeitsweise</a>
+    <a href="#team">Team</a>
+    <a href="#standorte">Standorte</a>
+    <a href="#kontakt" class="btn btn-wine">Online-Anfrage</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- 1 HERO -->
+<section class="hero">
+  <div class="bg" role="img" aria-label="Das Anwaltsteam von Wulf &amp; Collegen"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="label fx">Magdeburg · Stendal · Persönlich und digital</span>
+      <h1 class="fx d1">Klar beraten.<br><span class="u">Vorausschauend</span> begleitet.</h1>
+      <p class="fx d2">Wir unterstützen Privatpersonen, Unternehmen und Freiberufler bei rechtlichen Entscheidungen. Dabei verbinden wir eine verständliche Einschätzung mit einem Vorgehen, das zu Ihren persönlichen oder wirtschaftlichen Zielen passt.</p>
+      <p class="small fx d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>An unseren Standorten in Magdeburg und Stendal sowie telefonisch und per Video. Arbeitgeber beraten und vertreten wir bundesweit.</p>
+      <div class="hero-ctas fx d4">
+        <a href="#kontakt" class="btn btn-wine">Ihr Anliegen schildern <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="#schwerpunkte" class="btn btn-ghost">Beratungsbereich finden</a>
+      </div>
+    </div>
+  </div>
+  <div class="rating fx d4"><span class="score">4,88</span><div><span class="stars">★★★★★</span><b>Sehr gut</b><small>1.310 Bewertungen auf ProvenExpert</small></div></div>
+</section>
+
+<!-- stats -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><div><b>4,88 / 5</b><small>ProvenExpert-Bewertung</small></div></div>
+    <div class="stat rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b><span class="count" data-to="1310">1.310</span></b><small>Mandanten&shy;bewertungen</small></div></div>
+    <div class="stat rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.3a2 2 0 0 0 2-1.7l1.4-9A2 2 0 0 0 19.7 9zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg></span><div><b><span class="count" data-to="96">96</span> %</b><small>Weiterempfehlung</small></div></div>
+    <div class="stat rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>2 Standorte</b><small>Magdeburg &amp; Stendal</small></div></div>
+  </div>
+</div>
+
+<!-- marquee -->
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Arbeitsrecht <i></i> <em>Familienrecht</em> <i></i> Immobilienrecht <i></i> <em>Erbrecht</em> <i></i> Strafrecht <i></i> <em>Mediation</em> <i></i></span>
+  <span>Arbeitsrecht <i></i> <em>Familienrecht</em> <i></i> Immobilienrecht <i></i> <em>Erbrecht</em> <i></i> Strafrecht <i></i> <em>Mediation</em> <i></i></span>
+</div></div>
+
+<!-- 2 SCHWERPUNKTE -->
+<section class="sec" id="schwerpunkte">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="label">Die passende Unterstützung für Ihre Situation</span>
+        <h2 class="h2 rv">Unsere Schwerpunkte</h2>
+      </div>
+      <p class="lead rv">Ob berufliche Frage, familiäre Veränderung oder rechtlicher Konflikt: Wählen Sie den Bereich, der zu Ihrem Anliegen passt.</p>
+    </div>
+    <div class="sp-grid">
+      <div class="sp-list" id="spList"></div>
+      <div class="sp-panel-wrap" id="spPanels"></div>
+    </div>
+    <p class="sp-note rv">Ihre Frage betrifft mehrere Rechtsgebiete oder ist hier nicht ausdrücklich genannt? <a href="#kontakt">Sprechen Sie uns an.</a> Gemeinsam klären wir, ob und wie wir Sie unterstützen können.</p>
+  </div>
+</section>
+
+<!-- 3 ARBEITSWEISE -->
+<section class="sec how" id="arbeitsweise">
+  <div class="wrap">
+    <div class="how-intro">
+      <div>
+        <span class="label">Verständliche Einschätzung und gemeinsame Entscheidungen</span>
+        <h2 class="h2 rv">So gehen wir Ihr Anliegen an</h2>
+      </div>
+      <p class="lead rv">Rechtliche Entscheidungen brauchen eine nachvollziehbare Grundlage. Wir prüfen Ihren Sachverhalt, erläutern Handlungsmöglichkeiten und machen Chancen und Risiken verständlich. Dabei behalten wir Ihre persönlichen und wirtschaftlichen Ziele im Blick.</p>
+    </div>
+    <div class="how-steps" style="margin-top:5rem">
+      <div class="hs rv"><span class="n">1</span><h3>Ihr Anliegen verstehen</h3><p>Wir klären, was geschehen ist, welche Fragen offen sind und was Sie erreichen möchten. Relevante Unterlagen und bekannte Fristen beziehen wir in die Prüfung ein.</p></div>
+      <div class="hs rv"><span class="n">2</span><h3>Möglichkeiten erläutern</h3><p>Wir ordnen Ihre Situation rechtlich ein und besprechen mögliche Wege, deren Risiken und die damit verbundenen Kosten.</p></div>
+      <div class="hs rv"><span class="n">3</span><h3>Das Vorgehen abstimmen</h3><p>Gemeinsam legen wir die nächsten Schritte fest – von der Vertragsgestaltung über Verhandlungen bis zur gerichtlichen Vertretung.</p></div>
+    </div>
+    <div class="how-img rv"><img src="https://kanzlei-wulf.de/wp-content/uploads/2026/04/kanzlei_wulf_default-scaled.jpg" alt="Schreibtisch mit Waage in der Kanzlei" loading="lazy"><div class="txt">Persönlich, verständlich und konsequent – Kosten und nächste Schritte besprechen wir immer vorab.</div></div>
+  </div>
+</section>
+
+<!-- 4 TEAM -->
+<section class="sec" id="team">
+  <div class="wrap team-wrap">
+    <div class="team-photo rv">
+      <img src="https://kanzlei-wulf.de/wp-content/uploads/2023/02/Wulf-und-Collegen_Mitarbeiterportraits-16-scaled.jpg" alt="Rechtsanwalt von Wulf &amp; Collegen in den Kanzleiräumen" loading="lazy">
+      <div class="q"><b>Ihr Anliegen. Der passende Ansprechpartner.</b><br>Sie sind unsicher, wer zu Ihrem Anliegen passt? Schildern Sie uns Ihre Situation – gemeinsam klären wir, wer Sie unterstützen kann.</div>
+    </div>
+    <div>
+      <span class="label">Die Menschen hinter unserer Beratung</span>
+      <h2 class="h2 rv">Unser Anwaltsteam</h2>
+      <p class="lead rv" style="margin-top:1rem">Unsere Rechtsanwälte und Fachanwälte bringen unterschiedliche fachliche Schwerpunkte ein. Lernen Sie die Personen kennen, die Sie bei Ihrem Anliegen unterstützen können.</p>
+      <div class="cards">
+        <div class="person rv"><span class="mono">SW</span><b>Sandro Wulf</b><small>Rechtsanwalt · Fachanwalt für Arbeitsrecht · Gründer der Kanzlei</small><div class="tags"><span>Arbeitsrecht</span><span>Kündigungsschutz</span></div></div>
+        <div class="person rv"><span class="mono">HL</span><b>Hendrik Lippmann</b><small>Rechtsanwalt · Fachanwalt für Familienrecht</small><div class="tags"><span>Familienrecht</span><span>Erbrecht</span></div></div>
+        <div class="person rv"><span class="mono">JS</span><b>Jan Steinmetz</b><small>Fachanwalt für Arbeitsrecht sowie für Miet- und Wohnungseigentumsrecht</small><div class="tags"><span>Arbeitsrecht</span><span>Mietrecht</span><span>WEG-Recht</span></div></div>
+        <div class="person rv"><span class="mono">LH</span><b>Lars Hänig</b><small>Rechtsanwalt</small><div class="tags"><span>Arbeitsrecht</span><span>IT-Recht</span><span>Online-Handel</span></div></div>
+        <div class="person rv"><span class="mono">MS</span><b>Maximilian Scholze</b><small>Rechtsanwalt · Fachanwalt für Strafrecht</small><div class="tags"><span>Strafrecht</span><span>Bußgeldrecht</span><span>Arbeitsrecht</span></div></div>
+        <div class="person rv"><span class="mono">SW</span><b>Sebastian Weise</b><small>Rechtsanwalt</small><div class="tags"><span>Familienrecht</span></div></div>
+      </div>
+      <div class="mediation rv"><b>Mediation – eine andere Rolle:</b><p>Sandro Wulf, Jan Steinmetz und die zertifizierte Mediatorin Heidi Wulf begleiten als neutrale Mediatoren eine gemeinsame, außergerichtliche Konfliktklärung.</p></div>
+      <a href="https://kanzlei-wulf.de/ihre-fach-und-rechtsanwaelte-in-magdeburg-stendal/" class="btn btn-navy">Unser Anwaltsteam kennenlernen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 TRUST -->
+<section class="sec trust">
+  <div class="wrap">
+    <div>
+      <span class="label">Rechtsberatung ist Vertrauenssache</span>
+      <h2 class="h2 rv">Seit vielen Jahren an der Seite unserer Mandanten</h2>
+      <p class="rv">Als Rechtsanwälte Wulf &amp; Collegen begleiten wir Mandanten seit vielen Jahren in wichtigen Rechtsfragen – persönlich, verständlich und konsequent. Mehr als 1.200 Mandantenbewertungen bestätigen unsere Arbeit.</p>
+    </div>
+    <div class="big rv">
+      <div class="val">4,88<span style="font-size:.45em;color:var(--muted)"> / 5</span></div>
+      <div class="stars">★★★★★</div>
+      <small>ProvenExpert-Bewertung</small>
+      <div class="row"><div><b>1.310</b><small>Mandantenbewertungen</small></div><div><b>96 %</b><small>Weiterempfehlung</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 STANDORTE -->
+<section class="sec" id="standorte">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="label">Persönlich vor Ort und digital erreichbar</span>
+        <h2 class="h2 rv">Unsere Kanzleistandorte</h2>
+      </div>
+      <p class="lead rv">Für eine persönliche Beratung vereinbaren Sie bitte vorab einen Termin. Alternativ sind telefonische Beratung und Videoberatung möglich. Die passende Form stimmen wir mit Ihnen ab.</p>
+    </div>
+    <div class="loc-tabs" role="tablist">
+      <button type="button" class="on" data-loc="0" role="tab" aria-selected="true">Magdeburg</button>
+      <button type="button" data-loc="1" role="tab" aria-selected="false">Stendal</button>
+    </div>
+    <div class="loc on">
+      <div class="info">
+        <small>Standort Magdeburg</small>
+        <h3>Rechtsanwälte in Magdeburg</h3>
+        <address>Rechtsanwälte Wulf &amp; Collegen<br>Katharinenturm<br>Breiter Weg 31<br>39104 Magdeburg</address>
+        <div class="rows">
+          <a href="tel:+4939173746100"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>0391 73746100</a>
+          <a href="mailto:info@kanzlei-wulf.de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@kanzlei-wulf.de</a>
+        </div>
+        <div class="hours">Öffnungszeiten: Montag bis Freitag, 08:00–20:00 Uhr.<br>Persönliche Beratung nach Terminvereinbarung.</div>
+        <a href="https://kanzlei-wulf.de/rechtsanwalt-magdeburg/" class="btn btn-ghost" style="margin-top:1.6rem">Standort Magdeburg ansehen</a>
+      </div>
+      <div class="map"><iframe title="Karte Standort Magdeburg" loading="lazy" src="https://maps.google.com/maps?q=Breiter%20Weg%2031%2C%2039104%20Magdeburg&z=16&output=embed"></iframe></div>
+    </div>
+    <div class="loc">
+      <div class="info">
+        <small>Standort Stendal</small>
+        <h3>Rechtsanwälte in Stendal</h3>
+        <address>Rechtsanwälte Wulf &amp; Collegen<br>Breite Straße 54<br>39576 Stendal</address>
+        <div class="rows">
+          <a href="tel:+4939312527222"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>03931 2527222</a>
+          <a href="mailto:info@kanzlei-wulf.de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@kanzlei-wulf.de</a>
+        </div>
+        <div class="hours">Öffnungszeiten: Montag bis Freitag, 08:00–20:00 Uhr.<br>Persönliche Beratung nach Terminvereinbarung.</div>
+        <a href="https://kanzlei-wulf.de/rechtsanwalt-stendal/" class="btn btn-ghost" style="margin-top:1.6rem">Standort Stendal ansehen</a>
+      </div>
+      <div class="map"><iframe title="Karte Standort Stendal" loading="lazy" src="https://maps.google.com/maps?q=Breite%20Stra%C3%9Fe%2054%2C%2039576%20Stendal&z=16&output=embed"></iframe></div>
+    </div>
+    <div class="loc-formats rv">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg>Persönlich vor Ort</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7"/></svg>Telefonische Beratung</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/></svg>Videoberatung</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Arbeitgeber bundesweit</span>
+    </div>
+  </div>
+</section>
+
+<!-- 7 FUNNEL -->
+<section class="sec contact" id="kontakt">
+  <div class="wrap c-grid">
+    <div>
+      <span class="label">Ihr nächster Schritt</span>
+      <h2 class="h2 rv">Wie können wir Sie unterstützen?</h2>
+      <p class="lead rv" style="margin-top:1rem">Beschreiben Sie kurz Ihre Situation und wobei Sie rechtliche Unterstützung benötigen. Für den ersten Kontakt genügt eine kurze Zusammenfassung.</p>
+      <ol class="stepper" id="stepper">
+        <li class="on">Rechtsgebiet</li>
+        <li>Ihre Rolle</li>
+        <li>Fristen &amp; Termine</li>
+        <li>Beratungsform</li>
+        <li>Kontaktdaten</li>
+      </ol>
+      <div class="hint"><b>Was passiert nach Ihrer Anfrage?</b>Wir sehen uns Ihre Angaben an und melden uns bei Ihnen. Einen möglichen Beratungstermin und die damit verbundenen Kosten besprechen wir vorab. Ihre Anfrage ist unverbindlich und noch keine Beauftragung. Bei kurzfristig ablaufenden Fristen rufen Sie uns bitte zusätzlich an: <a href="tel:+4939173746100">0391 73746100</a></div>
+    </div>
+
+    <form class="funnel rv" id="funnel" novalidate>
+      <div class="f-top"><span>Schritt <b id="fNum">1</b> von 5</span><span id="fPct">20 %</span></div>
+      <div class="f-bar"><i id="fBar"></i></div>
+
+      <div class="f-step active" data-step="1">
+        <h3>Worum geht es?</h3>
+        <p>Wählen Sie das Rechtsgebiet, das am ehesten passt.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="gebiet" id="g1" value="Arbeitsrecht"><label for="g1">Arbeitsrecht</label></div>
+          <div class="opt"><input type="radio" name="gebiet" id="g2" value="Familienrecht"><label for="g2">Familienrecht</label></div>
+          <div class="opt"><input type="radio" name="gebiet" id="g3" value="Immobilienrecht"><label for="g3">Immobilienrecht</label></div>
+          <div class="opt"><input type="radio" name="gebiet" id="g4" value="Erbrecht"><label for="g4">Erbrecht</label></div>
+          <div class="opt"><input type="radio" name="gebiet" id="g5" value="Strafrecht"><label for="g5">Strafrecht</label></div>
+          <div class="opt"><input type="radio" name="gebiet" id="g6" value="Mediation"><label for="g6">Mediation</label></div>
+          <div class="opt" style="grid-column:1/-1"><input type="radio" name="gebiet" id="g7" value="Sonstiges / mehrere Rechtsgebiete"><label for="g7">Sonstiges / mehrere Rechtsgebiete</label></div>
+        </div>
+      </div>
+
+      <div class="f-step" data-step="2">
+        <h3>Sie sind …</h3>
+        <p>So können wir Ihr Anliegen besser zuordnen.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="wer" id="w1" value="Privatperson"><label for="w1">Privatperson</label></div>
+          <div class="opt"><input type="radio" name="wer" id="w2" value="Arbeitnehmer/in"><label for="w2">Arbeitnehmer/in</label></div>
+          <div class="opt"><input type="radio" name="wer" id="w3" value="Arbeitgeber / Unternehmen"><label for="w3">Arbeitgeber / Unternehmen</label></div>
+          <div class="opt"><input type="radio" name="wer" id="w4" value="Freiberufler/in"><label for="w4">Freiberufler/in</label></div>
+        </div>
+      </div>
+
+      <div class="f-step" data-step="3">
+        <h3>Gibt es Fristen oder Termine?</h3>
+        <p>Zum Beispiel eine Kündigungsfrist, ein Schreiben vom Gericht oder eine Vorladung.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="frist" id="f1" value="Ja, eine Frist läuft bald ab"><label for="f1">Ja, eine Frist läuft bald ab</label></div>
+          <div class="opt"><input type="radio" name="frist" id="f2" value="Ja, ein Gerichtstermin steht an"><label for="f2">Ja, ein Gerichtstermin steht an</label></div>
+          <div class="opt"><input type="radio" name="frist" id="f3" value="Nein, keine bekannten Fristen"><label for="f3">Nein, keine bekannten Fristen</label></div>
+          <div class="opt"><input type="radio" name="frist" id="f4" value="Weiß ich nicht"><label for="f4">Weiß ich nicht</label></div>
+        </div>
+        <p class="f-warn" id="fWarn" hidden>Bitte rufen Sie uns bei kurzfristigen Fristen zusätzlich an: Magdeburg <a href="tel:+4939173746100">0391 73746100</a> · Stendal <a href="tel:+4939312527222">03931 2527222</a></p>
+      </div>
+
+      <div class="f-step" data-step="4">
+        <h3>Wie möchten Sie beraten werden?</h3>
+        <p>Die passende Form stimmen wir anschließend mit Ihnen ab.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="form" id="o1" value="Persönlich in Magdeburg"><label for="o1">Persönlich in Magdeburg</label></div>
+          <div class="opt"><input type="radio" name="form" id="o2" value="Persönlich in Stendal"><label for="o2">Persönlich in Stendal</label></div>
+          <div class="opt"><input type="radio" name="form" id="o3" value="Telefonisch"><label for="o3">Telefonisch</label></div>
+          <div class="opt"><input type="radio" name="form" id="o4" value="Per Video"><label for="o4">Per Video</label></div>
+        </div>
+      </div>
+
+      <div class="f-step" data-step="5">
+        <h3>Ihre Kontaktdaten</h3>
+        <p>Bitte nennen Sie auch bestehende Fristen oder anstehende Gerichtstermine.</p>
+        <div class="fields">
+          <div class="field"><label for="nm">Name *</label><input id="nm" type="text" autocomplete="name"></div>
+          <div class="field"><label for="tl">Telefon *</label><input id="tl" type="tel" autocomplete="tel"></div>
+          <div class="field full"><label for="ml">E-Mail *</label><input id="ml" type="email" autocomplete="email"></div>
+          <div class="field full"><label for="ms">Ihre Situation in Kürze *</label><textarea id="ms" rows="4" placeholder="Was ist passiert, und wobei benötigen Sie Unterstützung?"></textarea></div>
+        </div>
+        <label class="consent"><input type="checkbox" id="ok"> Ich akzeptiere die <a href="https://kanzlei-wulf.de/datenschutz/" target="_blank" rel="noopener">Datenschutzerklärung</a>. Ihre Angaben behandeln wir vertraulich.</label>
+      </div>
+
+      <div class="f-step" data-step="6">
+        <div class="done">
+          <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3>Vielen Dank, <span id="dn"></span>.</h3>
+          <p>Ihre Anfrage öffnet sich jetzt in Ihrem E-Mail-Programm – bitte dort noch auf „Senden“ klicken. Wir melden uns bei Ihnen.</p>
+          <a href="tel:+4939173746100" class="btn btn-navy">Lieber direkt anrufen</a>
+        </div>
+      </div>
+
+      <div class="f-note" id="fNote" role="alert"></div>
+      <div class="f-nav" id="fNav">
+        <button type="button" class="f-back" id="fBack" hidden>← Zurück</button>
+        <button type="button" class="btn btn-wine" id="fNext">Weiter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-cols">
+      <div>
+        <a href="#top" class="logo"><img src="https://kanzlei-wulf.de/wp-content/uploads/2022/05/Logo_ohne_Rand.webp" alt="Wulf &amp; Collegen" loading="lazy"></a>
+        <p style="margin-top:1rem;max-width:320px">Rechtsanwälte und Mediatoren in Magdeburg und Stendal – persönlich, verständlich und konsequent.</p>
+      </div>
+      <div>
+        <h5>Schwerpunkte</h5>
+        <ul>
+          <li><a href="https://kanzlei-wulf.de/fachanwalt-arbeitsrecht/">Arbeitsrecht</a></li>
+          <li><a href="https://kanzlei-wulf.de/fachanwalt-familienrecht/">Familienrecht</a></li>
+          <li><a href="https://kanzlei-wulf.de/immobilienrecht/">Immobilienrecht</a></li>
+          <li><a href="https://kanzlei-wulf.de/erbrecht/">Erbrecht</a></li>
+          <li><a href="https://kanzlei-wulf.de/strafrecht/">Strafrecht</a></li>
+          <li><a href="https://kanzlei-wulf.de/mediation/">Mediation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Magdeburg</h5>
+        <ul><li>Katharinenturm<br>Breiter Weg 31<br>39104 Magdeburg</li><li><a href="tel:+4939173746100">0391 73746100</a></li></ul>
+      </div>
+      <div>
+        <h5>Stendal</h5>
+        <ul><li>Breite Straße 54<br>39576 Stendal</li><li><a href="tel:+4939312527222">03931 2527222</a></li><li><a href="mailto:info@kanzlei-wulf.de">info@kanzlei-wulf.de</a></li></ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> Rechtsanwälte Wulf &amp; Collegen</span>
+      <div><a href="https://kanzlei-wulf.de/impressum/">Impressum</a><a href="https://kanzlei-wulf.de/datenschutz/">Datenschutz</a></div>
+    </div>
+  </div>
+</footer>
+
+<div class="side-cta" id="sideCta">
+  <a href="#kontakt" class="a1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Online-Anfrage</span></a>
+  <a href="tel:+4939173746100" class="a2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Anrufen</span></a>
+</div>
+
+<script>
+(() => {
+  const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+
+  /* Text size */
+  const root = document.documentElement;
+  const setSize = s => { root.dataset.size = s; $$('.size button').forEach(b => b.classList.toggle('on', b.dataset.size === s)); try { localStorage.setItem('wc-size', s); } catch (e) {} };
+  try { const s = localStorage.getItem('wc-size'); if (s) setSize(s); } catch (e) {}
+  $$('.size button').forEach(b => b.addEventListener('click', () => setSize(b.dataset.size)));
+
+  /* Header + side CTA */
+  const header = $('#header'), side = $('#sideCta');
+  const onScroll = () => {
+    header.classList.toggle('scrolled', scrollY > 60);
+    const k = $('#kontakt').getBoundingClientRect();
+    side.classList.toggle('show', scrollY > 700 && k.top > innerHeight * .8);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* Mobile menu */
+  const burger = $('#burger'), mnav = $('#mnav');
+  burger.addEventListener('click', () => { const o = mnav.classList.toggle('open'); burger.setAttribute('aria-expanded', o); header.classList.add('scrolled'); });
+  $$('a', mnav).forEach(a => a.addEventListener('click', () => { mnav.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+
+  const links = $$('.menu a');
+  const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  ['schwerpunkte','arbeitsweise','team','standorte'].forEach(id => so.observe(document.getElementById(id)));
+
+  /* Schwerpunkte data */
+  const AREAS = [
+    ['Arbeitsrecht','Für Arbeitnehmer und Arbeitgeber','Für Arbeitnehmer und Arbeitgeber bei Kündigung, Aufhebungsvertrag, Arbeitsvertrag, Vergütung und weiteren Fragen zum Arbeitsverhältnis. Mit getrennten Beratungsbereichen für beide Zielgruppen.',['Kündigung','Aufhebungsvertrag','Arbeitsvertrag','Vergütung'],'https://kanzlei-wulf.de/fachanwalt-arbeitsrecht/','Zur Arbeitsrechtsberatung','<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>'],
+    ['Familienrecht','Trennung, Scheidung, Unterhalt','Beratung und Vertretung bei Trennung und Scheidung, Unterhalt und Vermögensfragen sowie bei Entscheidungen zu Sorgerecht und Umgang.',['Trennung & Scheidung','Unterhalt','Sorgerecht','Umgang'],'https://kanzlei-wulf.de/fachanwalt-familienrecht/','Zur Familienrechtsberatung','<circle cx="8" cy="6" r="3"/><circle cx="16" cy="6" r="3"/><path d="M2 21c0-4 2.7-7 6-7s6 3 6 7M12 21c0-4 1.5-7 4-7s6 3 6 7"/>'],
+    ['Immobilienrecht','Miete, Eigentum, Kauf & Verkauf','Für Vermieter, Eigentümer, Immobilienverwalter und gewerbliche Mandanten bei Mietverhältnissen, Wohnungseigentum sowie beim Kauf und Verkauf von Immobilien.',['Mietverhältnisse','Wohnungseigentum','Kauf & Verkauf'],'https://kanzlei-wulf.de/immobilienrecht/','Zur Immobilienrechtsberatung','<path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>'],
+    ['Erbrecht','Testament, Pflichtteil, Erbfall','Unterstützung bei Testament und Nachlassplanung sowie nach einem Erbfall – etwa bei Pflichtteil, Erbenstellung und Auseinandersetzungen in einer Erbengemeinschaft.',['Testament','Nachlassplanung','Pflichtteil','Erbengemeinschaft'],'https://kanzlei-wulf.de/erbrecht/','Zur Erbrechtsberatung','<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>'],
+    ['Strafrecht','Beratung und Verteidigung','Beratung und Verteidigung bei strafrechtlichen Vorwürfen. Von der Vorladung über den Strafbefehl bis zur Verteidigung im Ermittlungsverfahren und vor Gericht.',['Vorladung','Strafbefehl','Ermittlungsverfahren','Gericht'],'https://kanzlei-wulf.de/strafrecht/','Zur Strafrechtsberatung','<path d="M12 3v18M5 7h14M5 7l-3 7a4 4 0 0 0 6 0zM19 7l-3 7a4 4 0 0 0 6 0zM8 21h8"/>'],
+    ['Mediation','Außergerichtliche Konfliktklärung','Neutrale Begleitung bei der außergerichtlichen Konfliktklärung. Die Beteiligten suchen freiwillig und eigenverantwortlich nach einer einvernehmlichen Lösung.',['Neutral','Freiwillig','Einvernehmlich'],'https://kanzlei-wulf.de/mediation/','Zum Mediationsangebot','<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>']
+  ];
+  const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
+  const list = $('#spList'), panels = $('#spPanels');
+  AREAS.forEach(([t, s, p, tags, url, cta, ic], i) => {
+    list.insertAdjacentHTML('beforeend', `<div class="sp-wrap${i === 0 ? ' on' : ''}"><button type="button" class="sp-item${i === 0 ? ' on' : ''}" data-i="${i}" aria-expanded="${i === 0}"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${ic}</svg></span><span><b>${t}</b><small>${s}</small></span><span class="ar">${arrow}</span></button><div class="sp-acc"><div class="in"><p>${p}</p><a class="btn btn-navy" href="${url}">${cta} ${arrow}</a></div></div></div>`);
+    panels.insertAdjacentHTML('beforeend', `<div class="sp-panel${i === 0 ? ' on' : ''}"><div class="top"><small>Schwerpunkt</small><h3>${t}</h3></div><div class="body"><p>${p}</p><ul>${tags.map(x => `<li>${x}</li>`).join('')}</ul><a class="btn btn-wine" href="${url}">${cta} ${arrow}</a></div></div>`);
+  });
+  const items = $$('.sp-item'), wraps = $$('.sp-wrap'), pans = $$('.sp-panel');
+  const setArea = i => { items.forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-expanded', k === i); }); wraps.forEach((w, k) => w.classList.toggle('on', k === i)); pans.forEach((p, k) => p.classList.toggle('on', k === i)); };
+  items.forEach(b => { b.addEventListener('click', () => setArea(+b.dataset.i)); b.addEventListener('mouseenter', () => { if (matchMedia('(pointer:fine)').matches && innerWidth > 1060) setArea(+b.dataset.i); }); });
+
+  /* Locations tabs */
+  const lt = $$('.loc-tabs button'), locs = $$('.loc');
+  lt.forEach(b => b.addEventListener('click', () => { const i = +b.dataset.loc; lt.forEach((x, k) => { x.classList.toggle('on', k === i); x.setAttribute('aria-selected', k === i); }); locs.forEach((l, k) => l.classList.toggle('on', k === i)); }));
+
+  /* Reveal + counters */
+  const fmt = n => n.toLocaleString('de-DE');
+  const count = el => { const to = +el.dataset.to, t0 = performance.now(); const tick = t => { const p = Math.min((t - t0) / 1400, 1); el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); };
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add('in'); $$('.count', e.target).forEach(count); io.unobserve(e.target); }), { threshold: .12 });
+  $$('.rv').forEach(el => io.observe(el));
+
+  /* Funnel */
+  const form = $('#funnel'), steps = $$('.f-step', form), sl = $$('#stepper li'), total = 5;
+  const next = $('#fNext'), back = $('#fBack'), note = $('#fNote');
+  let step = 1;
+  const val = n => (form.querySelector(`[name="${n}"]:checked`) || {}).value || '';
+  const check = s => {
+    if (s === 1 && !val('gebiet')) return 'Bitte wählen Sie ein Rechtsgebiet aus.';
+    if (s === 2 && !val('wer')) return 'Bitte wählen Sie eine Angabe aus.';
+    if (s === 3 && !val('frist')) return 'Bitte wählen Sie eine Angabe aus.';
+    if (s === 4 && !val('form')) return 'Bitte wählen Sie eine Beratungsform aus.';
+    if (s === 5) {
+      let m = '';
+      [['#nm', v => v.trim().length > 1], ['#tl', v => v.replace(/\D/g, '').length >= 6], ['#ml', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)], ['#ms', v => v.trim().length > 5]].forEach(([sel, ok]) => { const f = $(sel); const bad = !ok(f.value); f.parentElement.classList.toggle('err', bad); if (bad) m = 'Bitte füllen Sie alle Pflichtfelder (*) aus.'; });
+      if (!m && !$('#ok').checked) m = 'Bitte akzeptieren Sie die Datenschutzerklärung.';
+      return m;
+    }
+    return '';
+  };
+  const go = n => {
+    steps.forEach(s => s.classList.remove('active')); steps[n - 1].classList.add('active');
+    const shown = Math.min(n, total);
+    $('#fNum').textContent = shown; $('#fPct').textContent = Math.round(shown / total * 100) + ' %';
+    $('#fBar').style.width = (shown / total * 100) + '%';
+    sl.forEach((li, i) => { li.classList.toggle('on', i === shown - 1 && n <= total); li.classList.toggle('done', i < shown - 1 || n > total); });
+    back.hidden = n === 1; note.textContent = '';
+    next.innerHTML = n === total ? 'Unverbindlich anfragen ' + arrow : 'Weiter ' + arrow;
+    if (n > total) { $('#fNav').style.display = 'none'; $('.f-top', form).style.display = 'none'; $('.f-bar', form).style.display = 'none'; }
+    step = n;
+    form.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+  $$('input[name="frist"]', form).forEach(r => r.addEventListener('change', () => { $('#fWarn').hidden = !/Frist|Gerichtstermin/.test(val('frist')); }));
+  next.addEventListener('click', () => { const e = check(step); if (e) { note.textContent = e; return; } if (step < total) go(step + 1); else send(); });
+  back.addEventListener('click', () => { if (step > 1) go(step - 1); });
+  function send() {
+    const d = { Rechtsgebiet: val('gebiet'), 'Sie sind': val('wer'), 'Fristen / Termine': val('frist'), Beratungsform: val('form'), Name: $('#nm').value, Telefon: $('#tl').value, 'E-Mail': $('#ml').value };
+    const body = Object.entries(d).map(([k, v]) => `${k}: ${v}`).join('\n') + '\n\nSituation:\n' + $('#ms').value;
+    $('#dn').textContent = d.Name.trim();
+    go(6);
+    /* No backend: opens a pre-filled e-mail to the office. For live use connect the existing form handler via fetch(). */
+    setTimeout(() => { location.href = `mailto:info@kanzlei-wulf.de?subject=${encodeURIComponent('Online-Anfrage: ' + d.Rechtsgebiet)}&body=${encodeURIComponent(body)}`; }, 900);
+  }
+})();
+</script>
+</body>
+</html>
