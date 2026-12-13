@@ -8,7 +8,8 @@
 <link rel="icon" href="https://heart-impulse.ch/wp-content/uploads/2026/02/cropped-68783371295b7_LogoHeartImpulserund-1-270x270.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<!-- One brand typeface only: Manrope (the font used on heart-impulse.ch) -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   /* Heart Impulse brand palette (taken from heart-impulse.ch) */
@@ -24,8 +25,8 @@
   --line:rgba(17,16,20,.1);
   --white:#fff;
   --radius:22px;
-  --serif:'Playfair Display',Georgia,serif;
-  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --serif:'Manrope',system-ui,-apple-system,sans-serif;
+  --sans:'Manrope',system-ui,-apple-system,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -463,6 +464,25 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
 }
+
+/* ---------- Manrope-only typography (as on heart-impulse.ch) ---------- */
+*{font-synthesis:none}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1.04}
+em.it{font-style:normal;font-weight:300;letter-spacing:-.04em}
+.rotator span,.track span:nth-child(even),.svc-no,.cta-band .bg-txt,.step .big,.f-big em{font-style:normal}
+.rotator span{font-weight:300}
+.track span{font-weight:800;text-transform:uppercase;letter-spacing:-.02em}
+.track span:nth-child(even){font-weight:200}
+.mobile-menu a{font-weight:800;letter-spacing:-.03em}
+.about-media .tag b,.faq-side .card h4{font-weight:800;letter-spacing:-.02em}
+.stat .num,.svc-counter{font-weight:800;letter-spacing:-.05em}
+.svc-no{font-weight:700}
+.cta-band .bg-txt,.step .big{font-weight:800;letter-spacing:-.05em}
+.t-card .q{font-weight:800}
+.t-card blockquote{font-weight:500;letter-spacing:-.01em}
+.acc button{font-weight:700;letter-spacing:-.02em}
+.f-big{font-weight:800;letter-spacing:-.06em}
+.f-big em{font-weight:200}
 </style>
 </head>
 <body>
@@ -548,7 +568,7 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem}
       <div class="spin-badge">
         <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
           <circle cx="100" cy="100" r="98" fill="#ffffff"/>
-          <text fill="#1b149b" font-family="Inter" font-size="15.5" font-weight="700" letter-spacing="4.4"><textPath href="#circ">RECRUITING AGENTUR · SCHWEIZ · </textPath></text>
+          <text fill="#1b149b" font-family="Manrope, sans-serif" font-size="15.5" font-weight="700" letter-spacing="4.4"><textPath href="#circ">RECRUITING AGENTUR · SCHWEIZ · </textPath></text>
         </svg>
         <div class="heart"><img src="https://heart-impulse.ch/wp-content/uploads/2023/04/HeartImpulse-logo.webp" alt=""></div>
       </div>
