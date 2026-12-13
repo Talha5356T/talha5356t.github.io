@@ -175,9 +175,13 @@ header.scrolled .logo img{height:46px}
 .hs h3{font-size:1.35rem;margin-bottom:.5rem}
 .hs p{color:var(--muted)}
 .how-intro{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end}
-.how-img{border-radius:20px;overflow:hidden;height:300px;margin-top:4rem;position:relative}
-.how-img img{width:100%;height:122%;object-fit:cover;object-position:50% 0%}
-.how-img .txt{position:absolute;inset:auto 0 0 0;padding:1.6rem 2rem;background:linear-gradient(transparent,rgba(13,38,51,.9));color:#fff;font-size:1.15rem;font-weight:600}
+.how-band{display:grid;grid-template-columns:1fr 1fr;margin-top:4rem;background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.how-img{min-height:340px;position:relative}
+.how-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.how-txt{padding:3rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem}
+.how-txt h3{font-size:1.7rem}
+.how-txt p{color:var(--muted)}
+@media (max-width:860px){.how-band{grid-template-columns:1fr}.how-img{min-height:240px}.how-txt{padding:2rem 1.5rem}}
 
 /* Team */
 .team-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:3.5rem;align-items:start}
@@ -349,6 +353,9 @@ footer{background:#081b25;color:#a9bcc5;padding:4.5rem 0 2rem;font-size:.98rem}
   .rv,.fx{opacity:1;transform:none}
   .hero h1 .u::after{transform:scaleX(1)}
 }
+
+html,body{max-width:100%}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 </style>
 </head>
 <body>
@@ -454,7 +461,15 @@ footer{background:#081b25;color:#a9bcc5;padding:4.5rem 0 2rem;font-size:.98rem}
       <div class="hs rv"><span class="n">2</span><h3>Möglichkeiten erläutern</h3><p>Wir ordnen Ihre Situation rechtlich ein und besprechen mögliche Wege, deren Risiken und die damit verbundenen Kosten.</p></div>
       <div class="hs rv"><span class="n">3</span><h3>Das Vorgehen abstimmen</h3><p>Gemeinsam legen wir die nächsten Schritte fest – von der Vertragsgestaltung über Verhandlungen bis zur gerichtlichen Vertretung.</p></div>
     </div>
-    <div class="how-img rv"><img src="https://kanzlei-wulf.de/wp-content/uploads/2026/04/kanzlei_wulf_default-scaled.jpg" alt="Schreibtisch mit Waage in der Kanzlei" loading="lazy"><div class="txt">Persönlich, verständlich und konsequent – Kosten und nächste Schritte besprechen wir immer vorab.</div></div>
+    <div class="how-band rv">
+      <div class="how-img"><img src="https://kanzlei-wulf.de/wp-content/uploads/2023/02/Wulf-und-Collegen_Mitarbeiterportraits-12_3840x2160-scaled.jpg" alt="Beratungsgespräch in der Kanzlei Wulf &amp; Collegen" loading="lazy"></div>
+      <div class="how-txt">
+        <span class="label">Transparenz von Anfang an</span>
+        <h3>Kosten und nächste Schritte besprechen wir immer vorab.</h3>
+        <p>Sie wissen jederzeit, woran Sie sind: Wir erklären, welche Wege möglich sind, was sie voraussichtlich kosten und welche Unterlagen wir benötigen.</p>
+        <a href="#kontakt" class="btn btn-wine">Ersteinschätzung anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -776,7 +791,7 @@ footer{background:#081b25;color:#a9bcc5;padding:4.5rem 0 2rem;font-size:.98rem}
     next.innerHTML = n === total ? 'Unverbindlich anfragen ' + arrow : 'Weiter ' + arrow;
     if (n > total) { $('#fNav').style.display = 'none'; $('.f-top', form).style.display = 'none'; $('.f-bar', form).style.display = 'none'; }
     step = n;
-    form.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    form.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); if (scrollX) scrollTo(0, scrollY);
   };
   $$('input[name="frist"]', form).forEach(r => r.addEventListener('change', () => { $('#fWarn').hidden = !/Frist|Gerichtstermin/.test(val('frist')); }));
   next.addEventListener('click', () => { const e = check(step); if (e) { note.textContent = e; return; } if (step < total) go(step + 1); else send(); });

@@ -313,6 +313,9 @@ footer{background:var(--navy-d);color:#b9c8cf;padding:4.5rem 0 2rem;font-size:.9
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv,.in-fade{opacity:1;transform:none}
 }
+
+html,body{max-width:100%}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 </style>
 </head>
 <body>
@@ -719,7 +722,7 @@ footer{background:var(--navy-d);color:#b9c8cf;padding:4.5rem 0 2rem;font-size:.9
     next.innerHTML = n === total ? 'Unverbindlich anfragen ' + arrow : 'Weiter ' + arrow;
     if (n > total) { $('#fNav').style.display = 'none'; $('.f-top', form).style.display = 'none'; $('#fBar').style.display = 'none'; }
     step = n;
-    form.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    form.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); if (scrollX) scrollTo(0, scrollY);
   };
   /* Steps advance only with the "Weiter" button – calmer for older visitors */
   $$('input[name="frist"]', form).forEach(r => r.addEventListener('change', () => { $('#fWarn').hidden = !/Frist|Gerichtstermin/.test(val('frist')); }));
