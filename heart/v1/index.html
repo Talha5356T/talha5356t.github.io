@@ -116,7 +116,7 @@ section{position:relative}
 .hero h1 .line:nth-child(2) > span{animation-delay:.12s}
 .hero h1 .line:nth-child(3) > span{animation-delay:.24s}
 @keyframes rise{to{transform:translateY(0)}}
-.rotator{display:inline-grid;vertical-align:bottom;overflow:hidden;height:1.15em}
+.rotator,.hero h1 .line > span.rotator{display:inline-grid;vertical-align:bottom;overflow:hidden;height:1.2em;justify-items:start}
 .rotator span{grid-area:1/1;font-style:italic;color:var(--blue-l);transform:translateY(110%);transition:transform .9s var(--ease),opacity .9s;opacity:0;white-space:nowrap}
 .rotator span.on{transform:translateY(0);opacity:1}
 .rotator span.out{transform:translateY(-110%);opacity:0}
@@ -483,6 +483,17 @@ em.it{font-style:normal;font-weight:300;letter-spacing:-.04em}
 .acc button{font-weight:700;letter-spacing:-.02em}
 .f-big{font-weight:800;letter-spacing:-.06em}
 .f-big em{font-weight:200}
+
+/* ---------- Process: fit the pinned area on any screen height ---------- */
+.process{height:300vh}
+.process-pin{padding:clamp(96px,13vh,130px) 0 clamp(1rem,3vh,2.5rem);justify-content:center}
+.process-head{margin-bottom:clamp(1.2rem,3.5vh,3.2rem)}
+.process-head h2{font-size:clamp(1.9rem,2.6vw + 2.2vh,3.6rem)}
+.step{height:clamp(250px,44vh,400px);padding:clamp(1.6rem,3.4vh,2.6rem)}
+.step h3{font-size:clamp(1.5rem,1.2vw + 1.6vh,2.1rem);margin:.6rem 0 .7rem}
+.step .big{font-size:clamp(5rem,10vh,9rem)}
+.p-bar{margin-top:clamp(1.2rem,3.5vh,3rem)}
+@media (max-width:760px){.step{height:clamp(260px,46vh,380px)}.process-head .lead{display:none}}
 </style>
 </head>
 <body>
@@ -565,16 +576,6 @@ em.it{font-style:normal;font-weight:300;letter-spacing:-.04em}
       <div class="ring"></div>
       <div class="disc"></div>
       <img class="people" id="heroPeople" src="https://heart-impulse.ch/wp-content/uploads/2026/05/Croped-1536x1337.webp" alt="Fabian Sifringer und Jasmin Falk – Geschäftsführung Heart Impulse">
-      <div class="spin-badge">
-        <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-          <circle cx="100" cy="100" r="98" fill="#ffffff"/>
-          <text fill="#1b149b" font-family="Manrope, sans-serif" font-size="15.5" font-weight="700" letter-spacing="4.4"><textPath href="#circ">RECRUITING AGENTUR · SCHWEIZ · </textPath></text>
-        </svg>
-        <div class="heart"><img src="https://heart-impulse.ch/wp-content/uploads/2023/04/HeartImpulse-logo.webp" alt=""></div>
-      </div>
-      <div class="float f1"><div class="ic">✉</div><div><b>Neue Bewerbung</b><small>Fachkraft · vor 2 Min.</small></div></div>
-      <div class="float f2"><div class="ic">↗</div><div><b>Reichweite steigt</b><small>Kampagne läuft live</small></div></div>
-      <div class="float f3"><div class="ic">★</div><div><b>Qualifizierter Lead</b><small>an Ihr Team übergeben</small></div></div>
     </div>
   </div>
   <div class="scroll-hint"></div>
@@ -657,7 +658,6 @@ em.it{font-style:normal;font-weight:300;letter-spacing:-.04em}
   <div class="container">
     <div class="about-grid">
       <div class="about-media reveal">
-        <img class="logo-chip" src="https://heart-impulse.ch/wp-content/uploads/2023/04/HeartImpulse-logo.webp" alt="">
         <div class="main"><img src="https://heart-impulse.ch/wp-content/uploads/2026/06/Nummer-4-2048x1365-1-1536x966.png" alt="Fabian Sifringer und Jasmin Falk"></div>
         <div class="tag"><b>Mit System statt Zufall.</b><small>Ihr Partner für Social-Media in der Schweiz</small></div>
       </div>
@@ -780,7 +780,6 @@ em.it{font-style:normal;font-weight:300;letter-spacing:-.04em}
     <div class="h-track" id="hTrack">
       <div class="step"><div><span class="s-lab">Schritt 01</span><h3>Strategiegespräch</h3><p>Im kostenlosen Erstgespräch lernen wir Ihr Unternehmen, Ihre Ziele und Ihre Zielgruppe kennen – und zeigen, was möglich ist.</p></div><span class="big">01</span></div>
       <div class="step"><div><span class="s-lab">Schritt 02</span><h3>Basis liefern</h3><p>Sie stellen uns lediglich grundlegende Informationen zur Verfügung: Logo, Fotos und Stellenanforderungen. Mehr braucht es nicht.</p></div><span class="big">02</span></div>
-      <div class="step photo"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/fw.jpg" alt="Fabian Sifringer bei der Arbeit"></div>
       <div class="step"><div><span class="s-lab">Schritt 03</span><h3>Kampagne &amp; Content</h3><p>Wir übernehmen den gesamten technischen und kreativen Aufbau Ihrer Kampagne auf Instagram und Facebook.</p></div><span class="big">03</span></div>
       <div class="step"><div><span class="s-lab">Schritt 04</span><h3>Qualifizieren</h3><p>Mit gezielten Qualifikationsfragen erhalten Sie ausschliesslich Bewerbungen, die fachlich und menschlich zu Ihrem Profil passen.</p></div><span class="big">04</span></div>
       <div class="step"><div><span class="s-lab">Schritt 05</span><h3>Laufende Optimierung</h3><p>Von der Kampagnenstruktur bis zur laufenden Optimierung – wir messen, verbessern und halten Sie transparent auf dem Laufenden.</p></div><span class="big">05</span></div>
@@ -889,7 +888,6 @@ em.it{font-style:normal;font-weight:300;letter-spacing:-.04em}
       <span class="eyebrow">Bereit für Ihren nächsten Wachstumsschritt?</span>
       <h2>Lassen Sie uns gemeinsam durchstarten.</h2>
       <p class="lead">Lassen Sie uns gemeinsam Ihre Social-Media-Präsenz auf das nächste Level bringen. Vier kurze Fragen – wir melden uns persönlich bei Ihnen.</p>
-      <div class="f-photo reveal"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/fabian.webp" alt="Fabian Sifringer und Jasmin Falk am Laptop"></div>
       <ul class="perks">
         <li>Kostenlos &amp; unverbindlich</li>
         <li>Transparentes Preismodell ohne versteckte Kosten</li>
