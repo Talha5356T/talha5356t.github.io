@@ -326,6 +326,141 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel="icon" href="wp-content/uploads/2024/07/cropped-kinder-kompass-1-192x192.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="wp-content/uploads/2024/07/cropped-kinder-kompass-1-180x180.png" />
 <meta name="msapplication-TileImage" content="wp-content/uploads/2024/07/cropped-kinder-kompass-1-270x270.png" />
+
+<style id="kk-funnel-css">
+/* section: intro on top, funnel full width below */
+.elementor-element-2c0dce9d > .elementor-container{flex-wrap:wrap}
+.elementor-element-2c0dce9d > .elementor-container > .elementor-element-785e940d{width:100%!important}
+.elementor-element-2c0dce9d > .elementor-container > .kf-col{flex:0 0 100%;width:100%;max-width:100%;padding:10px}
+.elementor-element-2c0dce9d .elementor-element-785e940d .elementor-heading-title,.elementor-element-2c0dce9d .elementor-element-36596c86{text-align:center}
+.elementor-element-2c0dce9d .elementor-element-36596c86{max-width:860px;margin-left:auto!important;margin-right:auto!important}
+#anfrage{width:100%;--b:#00AFF0;--b2:#008EC2;--b3:#007AA7;--o:#F4AE00;--o2:#CC9200;--cream:#FFFAEF;--sky:#F4F7FF;--ink:#151515;--txt:#414141;--mut:#787878;--line:#E3E8F2;--err:#D84315;
+ scroll-margin-top:110px;font-family:"Prompt",sans-serif;color:var(--txt);margin-top:30px}
+#anfrage *{box-sizing:border-box}
+#anfrage [hidden]{display:none!important}
+.kf{display:grid;grid-template-columns:minmax(280px,.34fr) 1fr;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 24px 60px rgba(0,142,194,.16),0 4px 14px rgba(0,0,0,.05);border:1px solid #DCEFF9}
+/* sidebar */
+.kf-side{background:linear-gradient(165deg,var(--b) 0%,var(--b2) 60%,var(--b3) 100%);color:#fff;padding:40px 32px 32px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.kf-side::after{content:"";position:absolute;right:-70px;bottom:-70px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.08)}
+.kf-side-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.kf-side-title{margin:0;font-family:"Amaranth",sans-serif;font-weight:700;font-size:24px;line-height:1.15;color:#fff}
+.kf-count{flex:none;font-family:"Amaranth",sans-serif;font-weight:700;font-size:15px;background:rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.kf-track{display:flex;gap:5px;margin:18px 0 14px}
+.kf-track i{flex:1;height:5px;border-radius:9px;background:rgba(255,255,255,.28);transition:background .3s}
+.kf-track i.on{background:var(--o)}
+.kf-side-copy{margin:0 0 22px;font-size:14px;line-height:1.55;color:rgba(255,255,255,.88)}
+.kf-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;position:relative;z-index:1}
+.kf-s{display:flex;align-items:center;gap:14px;padding:11px 12px;border-radius:16px;color:rgba(255,255,255,.72);transition:background .25s,color .25s}
+.kf-n{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.45);font-family:"Amaranth",sans-serif;font-weight:700;font-size:14px}
+.kf-st{font-family:"Amaranth",sans-serif;font-weight:700;font-size:16px;line-height:1.25}
+.kf-s.cur{background:rgba(255,255,255,.16);color:#fff}
+.kf-s.cur .kf-n{background:var(--o);border-color:var(--o);color:#fff;box-shadow:0 0 0 5px rgba(244,174,0,.28)}
+.kf-s.done .kf-n{background:#fff;border-color:#fff;color:var(--b2)}
+.kf-s.done{color:#fff}
+.kf-note{margin-top:auto;display:flex;gap:12px;align-items:center;background:rgba(0,0,0,.14);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:14px 16px;position:relative;z-index:1}
+.kf-steps{margin-bottom:26px}
+.kf-note-i{flex:none;width:34px;height:34px;border-radius:12px;background:var(--o);display:grid;place-items:center;font-family:"Amaranth",sans-serif;font-weight:700;font-size:18px;color:#fff}
+.kf-note p{margin:0;font-size:13.5px;line-height:1.45;color:#fff}
+/* main */
+.kf-main{background:var(--cream);padding:40px 46px 34px;min-width:0}
+.kf-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.kf-label{font-family:"Amaranth",sans-serif;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--b2)}
+.kf-badge{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:500;color:var(--txt)}
+.kf-badge svg{width:17px;height:17px;fill:none;stroke:var(--o);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#anfrage h2{margin:0 0 8px;font-family:"Amaranth",sans-serif;font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.1;color:var(--b);outline:none}
+.kf-sub{margin:0 0 24px;font-size:15px;color:var(--mut)}
+.kf-stage>h2+.kf-field,.kf-stage>h2+fieldset{margin-top:22px}
+.kf-field{border:0;margin:0 0 18px;padding:0;min-width:0}
+#anfrage .kf-field>label,#anfrage legend{display:block;width:100%;margin:0 0 7px;padding:0;font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.kf-opt{color:var(--mut);font-weight:400;font-size:.88em;white-space:nowrap}
+.kf-hint{margin:-2px 0 10px;font-size:13px;color:var(--mut);line-height:1.4}
+.kf-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kf-row .kf-field{margin-bottom:18px}
+.kf-street{grid-template-columns:2.3fr 1fr}.kf-loc{grid-template-columns:1fr 1.8fr}
+#anfrage input:not([type=radio]):not([type=checkbox]),#anfrage select,#anfrage textarea{display:block;width:100%;min-height:50px;padding:11px 16px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font:400 15px/1.35 "Prompt",sans-serif;color:var(--ink);transition:border-color .2s,box-shadow .2s;box-shadow:none}
+#anfrage textarea{min-height:76px;resize:vertical}
+#anfrage input::placeholder,#anfrage textarea::placeholder{color:#A7A7A7}
+#anfrage input:focus,#anfrage select:focus,#anfrage textarea:focus{outline:none;border-color:var(--b);box-shadow:0 0 0 4px rgba(0,175,240,.15)}
+/* choice cards */
+.kf-cards{display:grid;gap:14px}
+.kf-c4{grid-template-columns:repeat(4,1fr)}.kf-c3{grid-template-columns:repeat(3,1fr)}.kf-c2{grid-template-columns:repeat(2,1fr)}
+.kf-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-height:128px;padding:18px 18px 16px;background:#fff;border:1.5px solid var(--line);border-radius:20px;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s;margin:0}
+.kf-card:hover{border-color:#9ADDF7;box-shadow:0 10px 24px rgba(0,142,194,.10);transform:translateY(-2px)}
+.kf-card input{position:absolute;opacity:0;pointer-events:none}
+.kf-ico{width:46px;height:46px;border-radius:14px;background:var(--sky);display:grid;place-items:center;color:var(--b2);transition:background .2s,color .2s}
+.kf-ico svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.kf-card-t{font-family:"Amaranth",sans-serif;font-weight:700;font-size:16.5px;line-height:1.25;color:var(--ink)}
+.kf-tick{position:absolute;top:14px;right:14px;width:22px;height:22px;border-radius:50%;border:1.5px solid #CBD5E1;transition:all .2s}
+.kf-card:has(input:checked){border-color:var(--b);box-shadow:0 0 0 3px rgba(0,175,240,.14)}
+.kf-card:has(input:checked) .kf-ico{background:var(--b);color:#fff}
+.kf-card:has(input:checked) .kf-tick{background:var(--o) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8'/%3E%3C/svg%3E") center/13px no-repeat;border-color:var(--o)}
+.kf-card:has(input:focus-visible){outline:2px solid var(--b);outline-offset:3px}
+.kf-small .kf-card{min-height:0;flex-direction:row;align-items:center;padding:12px 44px 12px 12px}
+.kf-small .kf-ico{width:38px;height:38px;border-radius:12px}
+/* checkbox line, disclosure pills */
+.kf-check{display:flex!important;align-items:center;gap:10px;min-height:44px;margin:-6px 0 12px;font-size:14.5px;font-weight:500!important;color:var(--txt)!important;cursor:pointer}
+.kf-check input{accent-color:var(--b);width:19px;height:19px;flex:none;margin:0}
+.kf-more{margin:4px 0 10px;border:1.5px dashed #9ADDF7;border-radius:22px;background:rgba(255,255,255,.6)}
+.kf-more>summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;list-style:none;cursor:pointer;font-weight:500;font-size:15px;color:var(--ink)}
+.kf-more>summary::-webkit-details-marker{display:none}
+.kf-more>summary svg{display:none}
+.kf-more>summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--b);color:var(--b);display:grid;place-items:center;font:600 16px/1 "Prompt",sans-serif;transition:transform .2s}
+.kf-more[open]>summary::before{content:"–"}
+.kf-more[open]{border-style:solid;border-color:var(--line);background:#fff}
+.kf-more-b{padding:4px 18px 4px}
+.kf-sub-more{background:var(--sky)}
+.kf-branch{margin:4px 0 16px;padding:16px 18px 2px;border-left:4px solid var(--o);background:#fff;border-radius:0 18px 18px 0}
+.kf-branch h3{margin:0 0 4px;font-family:"Amaranth",sans-serif;font-size:18px;color:var(--ink)}
+.kf-privacy{margin-top:12px;padding:14px 18px 6px;border-radius:18px;background:var(--sky);font-size:14px}
+.kf-privacy p{margin:0}
+#anfrage .kf-link,#kf-privacy-dialog .kf-link{display:inline-flex;gap:7px;align-items:center;min-height:40px;padding:0;background:none;border:0;color:var(--b2);font:600 14px "Prompt",sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.kf-priv-f{margin:0}.kf-priv-f .kf-check{margin:0}
+.kf-err{margin:6px 0 0;color:var(--err);font-size:13px;font-weight:500}
+.kf-field.has-err input:not([type=radio]):not([type=checkbox]),.kf-field.has-err select,.kf-field.has-err .kf-card{border-color:var(--err)!important}
+/* actions */
+.kf-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:26px;padding-top:24px;border-top:1px solid #EDE6D3}
+#anfrage .kf-next,#kf-privacy-dialog .kf-next{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 34px;border:0;border-radius:999px;background:var(--o);color:#fff;font:700 17px "Amaranth",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 22px rgba(244,174,0,.32);transition:background .2s,transform .2s}
+#anfrage .kf-next:hover,#kf-privacy-dialog .kf-next:hover{background:var(--o2);transform:translateY(-1px)}
+#anfrage .kf-back{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--b2);font:600 15px "Prompt",sans-serif;cursor:pointer}
+#anfrage .kf-back:hover{border-color:var(--b);background:var(--sky)}
+/* confirmation */
+.kf-done{padding:30px 0 10px;max-width:620px}
+.kf-done-ic{width:70px;height:70px;border-radius:50%;background:var(--o);display:grid;place-items:center;margin-bottom:22px;box-shadow:0 0 0 8px rgba(244,174,0,.2)}
+.kf-done-ic span{width:22px;height:11px;transform:translateY(-2px) rotate(-45deg);border:solid #fff;border-width:0 0 3.5px 3.5px}
+.kf-done-p{margin:0;color:var(--txt);font-size:16px}
+.kf-done-box{margin:22px 0 14px;padding:16px 20px;background:#fff;border-radius:18px;border:1px solid var(--line)}
+.kf-done-box h3{margin:0 0 4px;font-family:"Amaranth",sans-serif;color:var(--ink);font-size:17px}
+.kf-done-box p{margin:0;font-size:14.5px}
+#kf-privacy-dialog{width:min(460px,calc(100% - 28px));padding:28px;border:0;border-radius:24px;font-family:"Prompt",sans-serif;color:#414141}
+#kf-privacy-dialog::backdrop{background:rgba(0,122,167,.55)}
+#kf-privacy-dialog h2{margin:0 0 12px;font-family:"Amaranth",sans-serif;color:#00AFF0;font-size:30px}
+#kf-privacy-dialog form{margin-top:18px}
+/* responsive */
+@media (max-width:1100px){.kf{grid-template-columns:260px 1fr}.kf-main{padding:34px 30px 28px}.kf-c4{grid-template-columns:repeat(2,1fr)}.kf-side{padding:32px 22px 24px}}
+@media (max-width:820px){
+ .kf{grid-template-columns:1fr;border-radius:24px}
+ .kf-side{padding:22px 20px 18px}
+ .kf-steps,.kf-note,.kf-side::after{display:none}
+ .kf-side-copy{margin:0;font-size:13px}
+ .kf-side-title{font-size:20px}
+ .kf-main{padding:24px 18px 22px}
+ .kf-top{flex-direction:column;align-items:flex-start;gap:6px}
+ .kf-c3{grid-template-columns:repeat(2,1fr)}
+ .kf-card{min-height:112px;padding:14px;gap:10px;border-radius:16px}
+ .kf-card-t{font-size:15px}
+ .kf-ico{width:40px;height:40px}
+ .kf-tick{top:12px;right:12px;width:20px;height:20px}
+}
+@media (max-width:520px){
+ .kf-row,.kf-street,.kf-loc{grid-template-columns:1fr;gap:0}
+ .kf-c3,.kf-c4,.kf-c2{grid-template-columns:1fr 1fr;gap:10px}
+ .kf-small{grid-template-columns:1fr}
+ #anfrage h2{font-size:27px}
+ .kf-actions{gap:8px}
+ #anfrage .kf-next{flex:1;padding:0 18px;min-height:52px;font-size:15px}
+ #anfrage .kf-back{padding:0 14px}
+}
+</style>
 </head>
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-32 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor onetap-root onetap-accessibility-plugin onetap-body-class onetap-custom-class onetap-classes onetap_hide_text_magnifier onetap_hide_dyslexic_font onetap_hide_dark_contrast onetap_hide_saturation onetap_hide_read_page onetap_hide_keyboard_navigation onetap_hide_mute_sounds onetap_hide_highlight_titles hello-elementor-default elementor-default elementor-template-full-width elementor-kit-16 elementor-page elementor-page-32">
 
@@ -340,7 +475,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-db31b59 elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="db31b59" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-																<a href="/">
+																<a href="https://kinderkompass24.de/">
 							<img width="800" height="334" src="wp-content/uploads/2024/06/Kinder-Kompass-24-UI-Logo.svg" class="attachment-large size-large wp-image-184" alt="KinderKompass24 Logo mit stilisiertem Kompass und freundlichem Kindergesicht – Symbol für Orientierung und Unterstützung im schulischen Alltag." />								</a>
 															</div>
 				</div>
@@ -393,7 +528,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-17d0b123 elementor-align-right elementor-widget__width-auto elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-button" data-id="17d0b123" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Jetzt anfragen</span>
 					</span>
@@ -474,7 +609,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-4be06d20 elementor-align-right elementor-mobile-align-right elementor-widget__width-auto elementor-widget elementor-widget-button" data-id="4be06d20" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
 				<i aria-hidden="true" class="icon icon-arrow-right"></i>			</span>
@@ -487,7 +622,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-193663cb elementor-align-left elementor-mobile-align-left elementor-widget__width-auto elementor-widget elementor-widget-button" data-id="193663cb" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Kontakt</span>
 					</span>
@@ -547,7 +682,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-be0184b elementor-align-left elementor-mobile-align-left elementor-widget__width-auto elementor-widget elementor-widget-button" data-id="be0184b" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Kontakt</span>
 					</span>
@@ -558,7 +693,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-882d727 elementor-align-right elementor-mobile-align-right elementor-widget__width-auto elementor-widget elementor-widget-button" data-id="882d727" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
 				<i aria-hidden="true" class="icon icon-arrow-right"></i>			</span>
@@ -949,7 +1084,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-2f61c0a5 elementor-align-center elementor-widget elementor-widget-button" data-id="2f61c0a5" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
 				<i aria-hidden="true" class="icon icon-right-arrow"></i>			</span>
@@ -1037,7 +1172,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-1204ccd9 elementor-align-center elementor-widget elementor-widget-button" data-id="1204ccd9" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/kontakt/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="#anfrage">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
 				<i aria-hidden="true" class="icon icon-arrow-right"></i>			</span>
@@ -1413,53 +1548,178 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				</div>
 					</div>
 		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-6acc01c" data-id="6acc01c" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-421a4653 elementor-widget elementor-widget-heading" data-id="421a4653" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h3 class="elementor-heading-title elementor-size-default">Jetzt Kontakt aufnehmen!</h3>				</div>
-				</div>
-				<div class="elementor-element elementor-element-2c6e0976 elementor-button-align-stretch elementor-widget elementor-widget-form" data-id="2c6e0976" data-element_type="widget" data-e-type="widget" data-settings="{&quot;step_next_label&quot;:&quot;Next&quot;,&quot;step_previous_label&quot;:&quot;Previous&quot;,&quot;button_width&quot;:&quot;100&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}" data-widget_type="form.default">
-				<div class="elementor-widget-container">
-							<form class="elementor-form" method="post" id="form_id_1" name="Sign Up Form" aria-label="Sign Up Form">
-			<input type="hidden" name="post_id" value="32"/>
-			<input type="hidden" name="form_id" value="2c6e0976"/>
-			<input type="hidden" name="referer_title" value="KinderKompass24 - Inklusion &amp; Betreuung Services" />
+				<div class="elementor-column kf-col elementor-top-column elementor-element">
+<div id="anfrage" class="kf-wrap">
+<div class="kf">
+ <aside class="kf-side">
+  <div class="kf-side-top">
+   <p class="kf-side-title">Schul- oder Kitabegleitung anfragen</p>
+   <span class="kf-count" id="kf-count">1 von 5</span>
+  </div>
+  <div class="kf-track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="kf-side-copy">Wir melden uns bei Ihnen und klären gemeinsam, welche Begleitung passt.</p>
+  <ol class="kf-steps"><li class="kf-s" data-i="0"><span class="kf-n">01</span><span class="kf-st">Wer braucht Begleitung?</span></li><li class="kf-s" data-i="1"><span class="kf-n">02</span><span class="kf-st">Wo findet die Begleitung statt?</span></li><li class="kf-s" data-i="2"><span class="kf-n">03</span><span class="kf-st">Was hilft im Alltag?</span></li><li class="kf-s" data-i="3"><span class="kf-n">04</span><span class="kf-st">Antrag und Bewilligung</span></li><li class="kf-s" data-i="4"><span class="kf-n">05</span><span class="kf-st">Wie erreichen wir Sie?</span></li></ol>
+  <div class="kf-note"><span class="kf-note-i">i</span><p>Unterlagen können Sie bei Bedarf später nachreichen.</p></div>
+ </aside>
 
-							<input type="hidden" name="queried_id" value="32"/>
-			
-			<div class="elementor-form-fields-wrapper elementor-labels-">
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-100">
-												<label for="form-field-name" class="elementor-field-label elementor-screen-only">
-								Name							</label>
-														<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Name">
-											</div>
-								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-100 elementor-field-required">
-												<label for="form-field-email" class="elementor-field-label elementor-screen-only">
-								E-Mail							</label>
-														<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="E-Mail" required="required">
-											</div>
-								<div class="elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100">
-												<label for="form-field-message" class="elementor-field-label elementor-screen-only">
-								Nachricht							</label>
-						<textarea class="elementor-field-textual elementor-field  elementor-size-sm" name="form_fields[message]" id="form-field-message" rows="4" placeholder="Nachricht"></textarea>				</div>
-								<div class="elementor-field-type-recaptcha_v3 elementor-field-group elementor-column elementor-field-group-field_08ac256 elementor-col-100 recaptcha_v3-bottomright">
-					<div class="elementor-field" id="form-field-field_08ac256"><div class="elementor-g-recaptcha" data-sitekey="6LeRL2UqAAAAAH3WUlAPct3B7LKRWszFnJ5ZwHeg" data-type="v3" data-action="Form" data-badge="bottomright" data-size="invisible"></div></div>				</div>
-								<div class="elementor-field-type-text">
-					<input size="1" type="text" name="form_fields[field_d708566]" id="form-field-field_d708566" class="elementor-field elementor-size-sm " style="display:none !important;">				</div>
-								<div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
-					<button class="elementor-button elementor-size-sm" type="submit">
-						<span class="elementor-button-content-wrapper">
-																						<span class="elementor-button-text">Senden</span>
-													</span>
-					</button>
-				</div>
-			</div>
-		</form>
-						</div>
-				</div>
-					</div>
-		</div>
+ <section class="kf-main" aria-label="Anfrageformular für eine Begleitung">
+  <form id="kf-form" novalidate>
+   <div class="kf-top"><span class="kf-label" id="kf-label">1 von 5</span><span class="kf-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.5L16 9.5"/></svg>Die Anfrage ist unverbindlich.</span></div>
+
+   <section class="kf-stage" aria-labelledby="kf-h1">
+    <h2 id="kf-h1" tabindex="-1">Wer braucht Begleitung?</h2>
+    <p class="kf-sub">Hier geht es um die Person, für die Sie Begleitung suchen.</p>
+    <div class="kf-row"><div class="kf-field"><label for="person-first">Vorname</label><input id="person-first" name="person-first" required></div>
+     <div class="kf-field"><label for="person-last">Nachname</label><input id="person-last" name="person-last" required></div></div>
+    <div class="kf-row"><div class="kf-field"><label for="person-salutation">Anrede</label><select id="person-salutation" name="person-salutation" required><option value="">Bitte wählen</option><option>Herr</option><option>Frau</option><option>Ohne Anrede</option></select></div>
+     <div class="kf-field"><label for="person-birth">Geburtsdatum</label><input id="person-birth" name="person-birth" type="date" required></div></div>
+    <details class="kf-more"><summary>Privatadresse ergänzen <span class="kf-opt">(freiwillig)</span></summary><div class="kf-more-b">
+     <div class="kf-row kf-street"><div class="kf-field"><label for="home-street">Straße</label><input id="home-street" name="home-street" autocomplete="address-line1"></div>
+      <div class="kf-field"><label for="home-number">Hausnr.</label><input id="home-number" name="home-number"></div></div>
+     <div class="kf-row kf-loc"><div class="kf-field"><label for="home-zip">PLZ</label><input id="home-zip" name="home-zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code"></div>
+      <div class="kf-field"><label for="home-city">Ort</label><input id="home-city" name="home-city" autocomplete="address-level2"></div></div>
+    </div></details>
+   </section>
+
+   <section class="kf-stage" aria-labelledby="kf-h2" hidden>
+    <h2 id="kf-h2" tabindex="-1">Wo findet die Begleitung statt?</h2>
+    <div class="kf-field"><label for="facility-type">Welche Art von Einrichtung ist es? <span class="kf-opt" data-open-facility hidden>(freiwillig)</span></label>
+     <select id="facility-type" name="facility-type" data-known-facility required><option value="">Bitte wählen</option>
+      <optgroup label="Kita und Betreuung"><option>Krippe</option><option>Kindergarten</option><option>Haus für Kinder</option><option>Hort</option></optgroup>
+      <optgroup label="Schule"><option>Grundschule</option><option>Mittelschule</option><option>Realschule</option><option>Gesamtschule</option><option>Gymnasium</option><option>Fördereinrichtung</option></optgroup>
+      <optgroup label="Weitere Einrichtungen"><option>Ausbildung / Beruf</option><option>Universität / Hochschule</option><option>Sonstiges</option></optgroup></select></div>
+    <label class="kf-check"><input id="facility-open" type="checkbox" name="facility-open"><span>Die Einrichtung steht noch nicht fest.</span></label>
+    <div id="facility-known">
+     <div class="kf-field"><label for="facility-name">Name der Einrichtung</label><input id="facility-name" name="facility-name" autocomplete="off" data-known-facility required></div>
+     <div class="kf-row kf-street"><div class="kf-field"><label for="facility-street">Straße</label><input id="facility-street" name="facility-street" autocomplete="off" data-known-facility required></div>
+      <div class="kf-field"><label for="facility-number">Hausnr.</label><input id="facility-number" name="facility-number" autocomplete="off" data-known-facility required></div></div>
+    </div>
+    <p class="kf-hint" id="facility-open-hint" hidden>Wenn der Ort schon bekannt ist, tragen Sie ihn hier ein.</p>
+    <div class="kf-row kf-loc"><div class="kf-field"><label for="facility-zip">PLZ <span class="kf-opt" data-open-facility hidden>(freiwillig)</span></label><input id="facility-zip" name="facility-zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="off" data-known-facility required></div>
+     <div class="kf-field"><label for="facility-city">Ort <span class="kf-opt" data-open-facility hidden>(freiwillig)</span></label><input id="facility-city" name="facility-city" autocomplete="off" data-known-facility required></div></div>
+    <details class="kf-more" id="facility-extra"><summary>Klasse, Gruppe oder Ansprechperson ergänzen</summary><div class="kf-more-b">
+     <div class="kf-row"><div class="kf-field"><label for="facility-group">Klasse oder Gruppe <span class="kf-opt">(freiwillig)</span></label><input id="facility-group" name="facility-group"></div>
+      <div class="kf-field"><label for="facility-contact">Ansprechperson in der Einrichtung <span class="kf-opt">(freiwillig)</span></label><input id="facility-contact" name="facility-contact" autocomplete="off"></div></div>
+     <div class="kf-row"><div class="kf-field"><label for="facility-email">E-Mail der Ansprechperson <span class="kf-opt">(freiwillig)</span></label><input id="facility-email" name="facility-email" type="email" autocomplete="off"></div>
+      <div class="kf-field"><label for="facility-phone">Telefon der Ansprechperson <span class="kf-opt">(freiwillig)</span></label><input id="facility-phone" name="facility-phone" type="tel" autocomplete="off"></div></div>
+    </div></details>
+   </section>
+
+   <section class="kf-stage" aria-labelledby="kf-h3" hidden>
+    <h2 id="kf-h3" tabindex="-1">Was hilft im Alltag?</h2>
+    <fieldset class="kf-field"><legend>In welchen Situationen wird Unterstützung gebraucht? <span class="kf-opt">(freiwillig)</span></legend>
+     <p class="kf-hint">Mehrere Antworten sind möglich.</p>
+     <div class="kf-cards kf-c3">
+      <label class="kf-card"><input type="checkbox" name="need" value="lernen"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></svg></span><span class="kf-card-t">Unterricht oder Gruppe</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="checkbox" name="need" value="pausen"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="kf-card-t">Pausen und Übergänge</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="checkbox" name="need" value="struktur"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="kf-card-t">Orientierung und Struktur</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="checkbox" name="need" value="kommunikation"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span><span class="kf-card-t">Kommunikation und Miteinander</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="checkbox" name="need" value="mobilitaet"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4.5" r="1.8"/><path d="m9 21 2.2-7L14 16v5M8 11l3-3 3 2 3 1M11.2 14 10 9"/></svg></span><span class="kf-card-t">Mobilität</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="checkbox" name="need" value="pflege"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg></span><span class="kf-card-t">Pflege im Alltag</span><span class="kf-tick" aria-hidden="true"></span></label>
+     </div></fieldset>
+    <div class="kf-field"><label for="everyday">Was ist dabei schwierig und was hilft schon? <span class="kf-opt">(freiwillig)</span></label>
+     <p class="kf-hint" id="example-hint">Zum Beispiel „Nach der Pause hilft ein fester Ablauf.“</p>
+     <textarea id="everyday" name="everyday" rows="2" aria-describedby="example-hint"></textarea></div>
+    <div class="kf-row"><div class="kf-field"><label for="start">Ab wann wird die Begleitung gebraucht?</label>
+     <select id="start" name="start" required><option value="">Bitte wählen</option><option value="bald">Möglichst bald</option><option value="eintritt">Zum Schul- oder Kitastart</option><option value="datum">Zum Wunschdatum</option><option value="offen">Noch offen</option></select></div>
+     <div class="kf-field" id="date-field" hidden><label for="desired-date">Welches Datum passt für Sie?</label><input type="date" id="desired-date" name="desired-date" required></div></div>
+    <details class="kf-more"><summary>Zeiten und Schulweg ergänzen <span class="kf-opt">(freiwillig)</span></summary><div class="kf-more-b">
+     <div class="kf-field"><label for="scope">Wie viel Begleitung wird voraussichtlich gebraucht?</label><select id="scope" name="scope"><option value="">Bitte wählen</option><option>Den ganzen Schul- oder Kitatag</option><option>Nur zu bestimmten Zeiten</option><option>Noch unklar</option></select></div>
+     <div class="kf-row"><div class="kf-field"><label for="times">Welche Tage oder Uhrzeiten sind schon bekannt?</label><input id="times" name="times" placeholder="z. B. Mo bis Do, 8 bis 12 Uhr"></div>
+      <div class="kf-field"><label for="route">Wird auch auf dem Weg zur Einrichtung Begleitung gebraucht?</label><select id="route" name="route"><option value="">Bitte wählen</option><option>Ja</option><option>Nein</option><option>Noch unklar</option></select></div></div>
+    </div></details>
+   </section>
+
+   <section class="kf-stage" aria-labelledby="kf-h4" hidden>
+    <h2 id="kf-h4" tabindex="-1">Antrag und Bewilligung</h2>
+    <fieldset class="kf-field"><legend>Was trifft auf den Antrag beim Amt zu?</legend>
+     <p class="kf-hint">Sie können auch vor der Bewilligung anfragen.</p>
+     <div class="kf-cards kf-c4">
+      <label class="kf-card"><input type="radio" name="funding" value="offen" required><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v5M9.5 14.5h5"/></svg></span><span class="kf-card-t">Noch nicht gestellt</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="radio" name="funding" value="gestartet" required><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-9.5 9.5M21 3l-6.5 18-3-8.5L3 9.5z"/></svg></span><span class="kf-card-t">Beim Amt eingereicht</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="radio" name="funding" value="bewilligt" required><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.5L16 9.5"/></svg></span><span class="kf-card-t">Bewilligt</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="radio" name="funding" value="unbekannt" required><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.1-2.4 3.4M12 17h.01"/></svg></span><span class="kf-card-t">Weiß ich noch nicht</span><span class="kf-tick" aria-hidden="true"></span></label>
+     </div></fieldset>
+    <div class="kf-branch" id="award" hidden>
+     <h3>Was steht im Bewilligungsbescheid?</h3>
+     <p class="kf-hint">Wenn Sie die Angaben zur Hand haben, können Sie sie hier eintragen.</p>
+     <div class="kf-row"><div class="kf-field"><label for="qualification">Bewilligte Qualifikation</label><select id="qualification" name="qualification"><option value="">Bitte wählen</option><option value="HK">Hilfskraft (HK)</option><option value="PH">Pädagogische Hilfskraft (PH)</option><option value="FK">Fachkraft (FK)</option></select></div>
+      <div class="kf-field"><label for="hours">Bewilligte Wochenstunden</label><input type="number" id="hours" name="hours" min="0" step="any" inputmode="decimal" placeholder="z. B. 20"></div></div>
+    </div>
+    <details class="kf-more" id="office-details"><summary>Amt und Ansprechperson ergänzen</summary><div class="kf-more-b">
+     <div class="kf-row"><div class="kf-field"><label for="office-name">Name des zuständigen Amts <span class="kf-opt">(falls bekannt)</span></label><input id="office-name" name="office-name" autocomplete="off"></div>
+      <div class="kf-field"><label for="officer">Name der Ansprechperson <span class="kf-opt">(falls bekannt)</span></label><input id="officer" name="officer" autocomplete="off"></div></div>
+     <details class="kf-more kf-sub-more"><summary>E-Mail und Telefon des Amts ergänzen</summary><div class="kf-more-b">
+      <div class="kf-row"><div class="kf-field"><label for="office-email">E-Mail der Ansprechperson <span class="kf-opt">(freiwillig)</span></label><input id="office-email" name="office-email" type="email" autocomplete="off"></div>
+       <div class="kf-field"><label for="office-phone">Telefon der Ansprechperson <span class="kf-opt">(freiwillig)</span></label><input id="office-phone" name="office-phone" type="tel" autocomplete="off"></div></div>
+     </div></details>
+    </div></details>
+   </section>
+
+   <section class="kf-stage" aria-labelledby="kf-h5" hidden>
+    <h2 id="kf-h5" tabindex="-1">Wie erreichen wir Sie?</h2>
+    <fieldset class="kf-field"><legend>Wer soll die Rückmeldung bekommen?</legend>
+     <p class="kf-hint">Wir brauchen E-Mail-Adresse und Handynummer derselben Person.</p>
+     <div class="kf-cards kf-c2">
+      <label class="kf-card"><input type="radio" name="primary-contact" value="guardian" required><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0M16 4.6a3.2 3.2 0 0 1 0 6.2M18 14.5a6 6 0 0 1 3 5.5"/></svg></span><span class="kf-card-t">Erziehungs&shy;berechtigte Person</span><span class="kf-tick" aria-hidden="true"></span></label>
+      <label class="kf-card"><input type="radio" name="primary-contact" value="person" required><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5a7 7 0 0 1 14 0"/></svg></span><span class="kf-card-t">Betreute Person selbst</span><span class="kf-tick" aria-hidden="true"></span></label>
+     </div></fieldset>
+    <div id="contacts" hidden>
+     <div class="kf-branch" id="main-contact"></div>
+     <details class="kf-more" id="contact-extras"><summary>Kontaktwunsch und weitere Personen</summary><div class="kf-more-b">
+      <fieldset class="kf-field"><legend>Wie sollen wir uns zuerst melden? <span class="kf-opt">(freiwillig)</span></legend>
+       <div class="kf-cards kf-c2 kf-small"><label class="kf-card"><input type="radio" name="reach" value="telefon"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="kf-card-t">Per Telefon</span><span class="kf-tick" aria-hidden="true"></span></label><label class="kf-card"><input type="radio" name="reach" value="email"><span class="kf-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="kf-card-t">Per E-Mail</span><span class="kf-tick" aria-hidden="true"></span></label></div></fieldset>
+      <details class="kf-more kf-sub-more" id="alternate-details"><summary id="alternate-label">Weitere Kontaktdaten ergänzen</summary><div class="kf-more-b" id="alternate-contact">
+       <div id="person-contact">
+        <div class="kf-row"><div class="kf-field"><label for="person-email">E-Mail-Adresse der betreuten Person</label><input id="person-email" name="person-email" type="email" autocomplete="section-person email" data-primary-field></div>
+         <div class="kf-field"><label for="person-mobile">Handynummer der betreuten Person</label><input id="person-mobile" name="person-mobile" type="tel" autocomplete="section-person tel" data-primary-field></div></div>
+       </div>
+       <div id="guardian-contact">
+        <div class="kf-row"><div class="kf-field"><label for="guardian-first">Ihr Vorname</label><input id="guardian-first" name="guardian-first" autocomplete="section-guardian given-name" data-primary-field></div>
+         <div class="kf-field"><label for="guardian-last">Ihr Nachname</label><input id="guardian-last" name="guardian-last" autocomplete="section-guardian family-name" data-primary-field></div></div>
+        <div class="kf-row"><div class="kf-field"><label for="guardian-salutation">Anrede <span class="kf-opt">(freiwillig)</span></label><select id="guardian-salutation" name="guardian-salutation"><option value="">Bitte wählen</option><option>Herr</option><option>Frau</option><option>Ohne Anrede</option></select></div>
+         <div class="kf-field"><label for="guardian-mobile">Ihre Handynummer</label><input id="guardian-mobile" name="guardian-mobile" type="tel" autocomplete="section-guardian tel" data-primary-field></div></div>
+        <div class="kf-field"><label for="guardian-email">Ihre E-Mail-Adresse</label><input id="guardian-email" name="guardian-email" type="email" autocomplete="section-guardian email" data-primary-field></div>
+       </div>
+      </div></details>
+      <details class="kf-more kf-sub-more"><summary>Zweite erziehungsberechtigte Person ergänzen</summary><div class="kf-more-b">
+       <div class="kf-row"><div class="kf-field"><label for="second-first">Vorname</label><input id="second-first" name="second-first" autocomplete="section-second given-name"></div>
+        <div class="kf-field"><label for="second-last">Nachname</label><input id="second-last" name="second-last" autocomplete="section-second family-name"></div></div>
+       <div class="kf-row"><div class="kf-field"><label for="second-salutation">Anrede</label><select id="second-salutation" name="second-salutation"><option value="">Bitte wählen</option><option>Herr</option><option>Frau</option><option>Ohne Anrede</option></select></div>
+        <div class="kf-field"><label for="second-mobile">Handynummer</label><input id="second-mobile" name="second-mobile" type="tel" autocomplete="section-second tel"></div></div>
+       <div class="kf-field"><label for="second-email">E-Mail-Adresse</label><input id="second-email" name="second-email" type="email" autocomplete="section-second email"></div>
+      </div></details>
+     </div></details>
+    </div>
+    <div class="kf-privacy">
+     <p>Mit dem Absenden bestätigen Sie Ihr Interesse an einer Vermittlung.</p>
+     <button class="kf-link" type="button" id="open-privacy">Datenschutzhinweise ansehen</button>
+     <div class="kf-field kf-priv-f"><label class="kf-check"><input id="privacy-read" name="privacy-read" type="checkbox" required><span>Ich habe die Datenschutzhinweise gelesen.</span></label></div>
+    </div>
+   </section>
+
+   <div class="kf-actions">
+    <button class="kf-back" type="button" id="kf-back" hidden><span aria-hidden="true">←</span> Zurück</button>
+    <button class="kf-next" type="submit"><span id="kf-action">Weiter</span> <span aria-hidden="true">→</span></button>
+   </div>
+  </form>
+
+  <section class="kf-done" id="kf-done" aria-labelledby="kf-done-h" hidden>
+   <div class="kf-done-ic" aria-hidden="true"><span></span></div>
+   <h2 id="kf-done-h" tabindex="-1">Ihre Anfrage ist angekommen.</h2>
+   <p class="kf-done-p">Vielen Dank. <span id="kf-channel">Wir melden uns bei Ihnen.</span> Gemeinsam besprechen wir, welche Begleitung passt.</p>
+   <div class="kf-done-box"><h3>Das besprechen wir mit Ihnen</h3><p>Den Unterstützungsbedarf, einen möglichen Start und welche Angaben wir für die weitere Planung brauchen.</p></div>
+   <a class="kf-link" href="#anfrage" id="kf-restart"><span aria-hidden="true">←</span> Zur Übersicht</a>
+  </section>
+ </section>
+</div>
+<dialog id="kf-privacy-dialog" aria-labelledby="kf-privacy-h">
+ <h2 id="kf-privacy-h">Datenschutzhinweise</h2>
+ <p>Im veröffentlichten Formular führt dieser Hinweis zur Datenschutzerklärung des Anbieters.</p>
+ <form method="dialog"><button class="kf-next" autofocus>Schließen</button></form>
+</dialog>
+</div>
+</div>
 					</div>
 		</section>
 				<section class="elementor-section elementor-top-section elementor-element elementor-element-e890bb8 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e890bb8" data-element_type="section" data-e-type="section">
@@ -1506,7 +1766,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-b44d71d elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-image" data-id="b44d71d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-																<a href="/">
+																<a href="https://kinderkompass24.de/">
 							<img width="239" height="100" src="wp-content/uploads/2024/06/Kinder-Kompass-24-UI-Logo.svg" class="attachment-full size-full wp-image-184" alt="KinderKompass24 Logo mit stilisiertem Kompass und freundlichem Kindergesicht – Symbol für Orientierung und Unterstützung im schulischen Alltag." />								</a>
 															</div>
 				</div>
@@ -1539,19 +1799,19 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/dienstleistungen/">
+											<a href="https://kinderkompass24.de/dienstleistungen/">
 
 											<span class="elementor-icon-list-text">Dienstleistungen</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/faq/">
+											<a href="https://kinderkompass24.de/faq/">
 
 											<span class="elementor-icon-list-text">FAQ</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/kontakt/">
+											<a href="#anfrage">
 
 											<span class="elementor-icon-list-text">Kontakt</span>
 											</a>
@@ -1571,19 +1831,19 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-widget-container">
 							<ul class="elementor-icon-list-items">
 							<li class="elementor-icon-list-item">
-											<a href="/impressum/">
+											<a href="https://kinderkompass24.de/impressum/">
 
 											<span class="elementor-icon-list-text">Impressum</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/datenschutzerklarung/">
+											<a href="https://kinderkompass24.de/datenschutzerklarung/">
 
 											<span class="elementor-icon-list-text">Datenschutz</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/Barrierefreiheit">
+											<a href="https://kinderkompass24.de/Barrierefreiheit">
 
 											<span class="elementor-icon-list-text">Barrierefreiheit</span>
 											</a>
@@ -2792,5 +3052,79 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 //# sourceURL=wp-includes/js/wp-emoji-loader.min.js
 </script>
 
+
+<script id="kk-funnel-js">
+(function(){
+ const root=document.getElementById('anfrage'); if(!root) return;
+ const form=document.getElementById('kf-form');
+ const panels=[...form.querySelectorAll('.kf-stage')];
+ const side=[...root.querySelectorAll('.kf-s')], bars=[...root.querySelectorAll('.kf-track i')];
+ const back=document.getElementById('kf-back'), act=document.getElementById('kf-action');
+ const lbl=document.getElementById('kf-label'), cnt=document.getElementById('kf-count'), done=document.getElementById('kf-done');
+ const cp={person:document.getElementById('person-contact'),guardian:document.getElementById('guardian-contact')};
+ let step=0;
+ const sel=n=>form.querySelector(`input[name="${n}"]:checked`)?.value;
+ function updFacility(){const o=document.getElementById('facility-open').checked;
+  ['facility-known','facility-extra'].forEach(id=>document.getElementById(id).hidden=o);
+  document.getElementById('facility-open-hint').hidden=!o;
+  form.querySelectorAll('[data-known-facility]').forEach(f=>f.required=!o);
+  form.querySelectorAll('[data-open-facility]').forEach(l=>l.hidden=!o);}
+ function updContact(){const p=sel('primary-contact'),c=document.getElementById('contacts');c.hidden=!p;if(!p)return;
+  const a=p==='person'?'guardian':'person';
+  document.getElementById('main-contact').append(cp[p]);document.getElementById('alternate-contact').append(cp[a]);
+  document.getElementById('alternate-details').open=false;
+  document.getElementById('alternate-label').textContent=a==='person'?'Kontaktdaten der betreuten Person ergänzen':'Erziehungsberechtigte Person ergänzen';
+  for(const [n,el] of Object.entries(cp)) el.querySelectorAll('[data-primary-field]').forEach(f=>f.required=n===p);}
+ function updFunding(open){const s=sel('funding');document.getElementById('award').hidden=s!=='bewilligt';
+  if(open) document.getElementById('office-details').open=s==='gestartet'||s==='bewilligt';}
+ function unit(f){return f.closest(f.type==='radio'?'fieldset':'.kf-field')}
+ function setErr(f,m){const u=unit(f);if(!u)return;const id='err-'+(f.type==='radio'?f.name:f.id);let e=document.getElementById(id);
+  if(m&&!e){e=document.createElement('p');e.id=id;e.className='kf-err';u.append(e);}
+  if(e){e.hidden=!m;e.textContent=m;}u.classList.toggle('has-err',!!m);
+  (f.type==='radio'?[...u.querySelectorAll('input[type=radio]')]:[f]).forEach(x=>m?x.setAttribute('aria-invalid','true'):x.removeAttribute('aria-invalid'));}
+ function problem(f){
+  if(f.required&&(f.type==='text'||f.type==='')&&f.tagName==='INPUT'&&!f.value.trim())return 'Bitte füllen Sie dieses Feld aus.';
+  if(f.validity.valueMissing){if(f.type==='radio'||f.tagName==='SELECT')return 'Bitte treffen Sie eine Auswahl.';if(f.type==='checkbox')return 'Bitte bestätigen Sie den Datenschutzhinweis.';return 'Bitte füllen Sie dieses Feld aus.';}
+  if(f.validity.patternMismatch)return 'Geben Sie eine fünfstellige Postleitzahl ein.';
+  if(f.type==='email'&&f.validity.typeMismatch)return 'Geben Sie eine gültige E-Mail-Adresse ein.';
+  if(f.type==='tel'&&f.value.trim()&&f.value.replace(/\D/g,'').length<5)return 'Geben Sie eine gültige Telefonnummer ein.';
+  if(f.validity.rangeOverflow&&f.id==='person-birth')return 'Das Geburtsdatum darf nicht in der Zukunft liegen.';
+  if(!f.validity.valid)return 'Bitte prüfen Sie diese Angabe.';return '';}
+ function validate(){const seen=new Set();let first;
+  for(const f of panels[step].querySelectorAll('input,select,textarea')){
+   if(f.closest('[hidden]')||f.disabled)continue;
+   if(f.type==='radio'){if(seen.has(f.name))continue;seen.add(f.name);}
+   const m=problem(f);setErr(f,m);if(!m)continue;
+   for(let p=f.parentElement;p&&p!==panels[step];p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+   first??=f;}
+  first?.focus();return !first;}
+ function scrollCard(){const t=root.getBoundingClientRect().top;if(t<0||t>innerHeight/2)root.scrollIntoView({behavior:'smooth',block:'start'});}
+ function show(i,focus=true){step=i;
+  panels.forEach((p,k)=>p.hidden=k!==step);
+  side.forEach((s,k)=>{s.classList.toggle('cur',k===step);s.classList.toggle('done',k<step);});
+  bars.forEach((b,k)=>b.classList.toggle('on',k<=step));
+  back.hidden=step===0;const t=`${step+1} von ${panels.length}`;lbl.textContent=t;cnt.textContent=t;
+  act.textContent=step===panels.length-1?'Anfrage senden':'Weiter';
+  if(focus){scrollCard();panels[step].querySelector('h2').focus({preventScroll:true});}}
+ form.addEventListener('input',e=>{if(e.target.hasAttribute('aria-invalid'))setErr(e.target,'');});
+ form.addEventListener('change',({target:t})=>{
+  if(t.hasAttribute('aria-invalid'))setErr(t,'');
+  if(t.id==='facility-open')updFacility();
+  if(t.id==='start')document.getElementById('date-field').hidden=t.value!=='datum';
+  if(t.name==='funding')updFunding(true);
+  if(t.name==='primary-contact')updContact();});
+ form.addEventListener('submit',e=>{e.preventDefault();if(!validate())return;
+  if(step<panels.length-1){show(step+1);return;}
+  const ph={email:'Wir melden uns per E-Mail bei Ihnen.',telefon:'Wir melden uns telefonisch bei Ihnen.'};
+  document.getElementById('kf-channel').textContent=ph[sel('reach')]??'Wir melden uns bei Ihnen.';
+  form.hidden=true;done.hidden=false;side.forEach(s=>{s.classList.remove('cur');s.classList.add('done');});bars.forEach(b=>b.classList.add('on'));
+  scrollCard();document.getElementById('kf-done-h').focus({preventScroll:true});});
+ back.addEventListener('click',()=>show(step-1));
+ document.getElementById('kf-restart').addEventListener('click',e=>{e.preventDefault();form.reset();form.hidden=false;done.hidden=true;updFacility();updContact();updFunding();document.getElementById('date-field').hidden=true;show(0);});
+ document.getElementById('open-privacy').addEventListener('click',()=>document.getElementById('kf-privacy-dialog').showModal());
+ const b=document.getElementById('person-birth'),d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());b.max=d.toISOString().slice(0,10);
+ updFacility();updContact();updFunding();show(0,false);
+})();
+</script>
 </body>
 <script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl505084'},{'dcenter':'p3'},{'cp_id':'10026190'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script></html>
