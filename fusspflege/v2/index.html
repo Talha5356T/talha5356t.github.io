@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fachfußpflege Baumbach – Ihre Füße in guten Händen | Dieburg</title>
+<meta name="description" content="Fachfußpflege von Martina Baumbach in Dieburg – seit 2003. Medizinische Fußpflege, diabetische Füße, Nagelkorrektur, Spangentechnik, Fußreflexzonenmassage, Paraffin und mobile Fußpflege.">
+<meta name="theme-color" content="#1D1A22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Crect width='72' height='72' rx='16' fill='%231D1A22'/%3E%3Cg fill='%23E8C5BE'%3E%3Cpath d='M37.5 31c6 0 9.5 4 9.5 10 0 5-2.6 7.6-2.8 11.6-.2 5.6-2.4 10.4-7.2 10.4-4.6 0-6.6-4.4-6.6-9.6 0-4 1.4-6.6 1.2-10.6C31.4 36 33 31 37.5 31z'/%3E%3Cellipse cx='33.2' cy='24.6' rx='3' ry='3.4'/%3E%3Ccircle cx='38.6' cy='22.4' r='2.5'/%3E%3Ccircle cx='43' cy='23.4' r='2.1'/%3E%3Ccircle cx='46.6' cy='26' r='1.8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1D1A22;
+  --ink-2:#2A2530;
+  --plum:#3A2A33;
+  --blush:#E8C5BE;
+  --blush-l:#F5E4E0;
+  --rose:#C27C79;
+  --paper:#FAF6F3;
+  --stone:#8D8385;
+  --muted:#6E6670;
+  --line:rgba(29,26,34,.12);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1260px,92%);margin-inline:auto}
+.tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.04}
+h2{font-size:clamp(2.4rem,5vw,4.4rem);margin-top:1rem}
+h2 em,h1 em{font-style:italic;color:var(--rose)}
+.dark h2 em{color:var(--blush)}
+.lead{color:var(--muted);font-size:1.06rem;max-width:520px}
+.sec{padding:140px 0;position:relative}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .lead{color:rgba(250,246,243,.65)}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.9rem;padding:.55rem .55rem .55rem 1.5rem;border-radius:999px;font-weight:500;font-size:.92rem;overflow:hidden;isolation:isolate;white-space:nowrap;transition:color .45s var(--ease),transform .45s var(--ease)}
+.btn .ar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;transition:transform .5s var(--ease),background .4s,color .4s;font-size:1rem}
+.btn::before{content:"";position:absolute;left:calc(100% - 46px);top:50%;width:38px;height:38px;border-radius:50%;transform:translateY(-50%) scale(0);z-index:-1;transition:transform .6s var(--ease)}
+.btn:hover::before{transform:translateY(-50%) scale(14)}
+.btn:hover .ar{transform:rotate(-45deg)}
+.btn-blush{background:var(--blush);color:var(--ink)}
+.btn-blush .ar{background:var(--ink);color:var(--blush)}
+.btn-blush::before{background:var(--ink)}
+.btn-blush:hover{color:var(--paper)}
+.btn-blush:hover .ar{background:var(--blush);color:var(--ink)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink .ar{background:var(--blush);color:var(--ink)}
+.btn-ink::before{background:var(--rose)}
+.btn-ghost{border:1px solid rgba(250,246,243,.3);color:var(--paper)}
+.btn-ghost .ar{background:rgba(250,246,243,.12)}
+.btn-ghost::before{background:var(--paper)}
+.btn-ghost:hover{color:var(--ink)}
+.btn-ghost:hover .ar{background:var(--ink);color:var(--paper)}
+
+/* cursor */
+.cursor{position:fixed;top:0;left:0;z-index:300;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--rose);pointer-events:none;opacity:0;transition:width .3s,height .3s,margin .3s,opacity .3s,background .3s;mix-blend-mode:normal}
+.cursor.on{opacity:1}
+.cursor.big{width:54px;height:54px;margin:-27px 0 0 -27px;background:rgba(194,124,121,.25)}
+@media (hover:none),(pointer:coarse){.cursor{display:none}}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 0;transition:padding .4s var(--ease),transform .5s var(--ease)}
+header.hide{transform:translateY(-110%)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.55rem .55rem .55rem 1.2rem;border-radius:999px;transition:background .4s,box-shadow .4s,border-color .4s;border:1px solid transparent}
+header.solid .bar{background:rgba(29,26,34,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:rgba(250,246,243,.08);box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.logo svg{height:48px;width:auto;display:block}
+.menu{display:flex;gap:.3rem;background:rgba(250,246,243,.06);padding:.3rem;border-radius:999px;border:1px solid rgba(250,246,243,.08)}
+.menu a{padding:.5rem 1rem;border-radius:999px;font-size:.86rem;color:rgba(250,246,243,.8);transition:background .3s,color .3s}
+.menu a:hover{color:var(--paper)}
+.menu a.active{background:var(--blush);color:var(--ink)}
+.bar .btn{padding:.4rem .4rem .4rem 1.2rem;font-size:.85rem}
+.bar .btn .ar{width:34px;height:34px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;background:var(--blush);position:relative;flex:none}
+.burger span{position:absolute;left:14px;right:14px;height:1.6px;background:var(--ink);transition:.4s var(--ease)}
+.burger span:nth-child(1){top:19px}.burger span:nth-child(2){top:26px}
+.burger.open span:nth-child(1){top:22.5px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){top:22.5px;transform:rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:90;background:var(--blush);color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding:0 8vw;clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--ease)}
+.mnav.open{clip-path:inset(0 0 0 0)}
+.mnav a{font-family:var(--serif);font-size:2.6rem}
+.mnav a:nth-child(even){font-style:italic}
+.mnav small{margin-top:2rem;font-size:.9rem;color:var(--plum)}
+
+/* hero – scroll expand */
+.hero{height:230vh;background:var(--ink);color:var(--paper);position:relative}
+.hero-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.hero-pin::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(194,124,121,.28),transparent 62%);left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.h-title{position:relative;z-index:2;text-align:center;pointer-events:none}
+.h-title .tag{color:var(--blush);opacity:0;animation:fade 1s .1s var(--ease) forwards}
+.h-title h1{font-size:clamp(3.4rem,10.5vw,10.5rem);line-height:.92;margin-top:1.4rem}
+.h-title .hrow{display:flex;justify-content:center;align-items:center;gap:.25em;overflow:hidden;padding-bottom:.06em}
+.h-title .hrow>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.h-title .hrow:nth-child(2)>span{animation-delay:.12s}
+.h-title .hrow:nth-child(2)>span:last-child{animation-delay:.2s}
+.h-title .gap{display:inline-block;width:clamp(120px,18vw,280px);height:.78em;border-radius:999px;overflow:hidden;vertical-align:middle;transform:translateY(110%);animation:rise 1.2s .16s var(--ease) forwards;background:var(--plum)}
+.h-title .gap img{width:100%;height:100%;object-fit:cover}
+.h-title h1 .out{color:transparent;-webkit-text-stroke:1.5px var(--blush);font-style:italic}
+@keyframes rise{to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.h-sub{margin-top:2rem;color:rgba(250,246,243,.7);font-size:1.08rem;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.h-sub b{color:var(--paper);font-weight:500}
+.h-ctas{display:flex;gap:.8rem;justify-content:center;margin-top:2rem;pointer-events:auto;opacity:0;animation:fade 1s .7s var(--ease) forwards}
+.h-media{position:absolute;z-index:1;left:50%;top:50%;width:var(--w,26vw);height:var(--h,34vh);transform:translate(-50%,-50%);border-radius:var(--rad,999px);overflow:hidden;opacity:var(--op,0);will-change:width,height}
+.h-media img{width:100%;height:100%;object-fit:cover}
+.h-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,26,34,.2),rgba(29,26,34,.55))}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:.7rem;padding:.7rem 1.1rem .7rem .7rem;border-radius:999px;background:rgba(250,246,243,.08);border:1px solid rgba(250,246,243,.14);backdrop-filter:blur(10px);font-size:.84rem;color:var(--paper);animation:bob 7s ease-in-out infinite;opacity:var(--cop,1);transition:opacity .2s}
+.chip i{width:34px;height:34px;border-radius:50%;background:var(--blush);color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:.9rem}
+.c1{left:6%;top:17%}.c2{right:7%;top:32%;animation-delay:-2s}.c3{left:12%;bottom:16%;animation-delay:-4s}.c4{right:11%;bottom:20%;animation-delay:-5s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:3;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(250,246,243,.55);display:flex;flex-direction:column;align-items:center;gap:.6rem;opacity:var(--cop,1)}
+.scroll-hint i{width:1px;height:40px;background:linear-gradient(var(--blush),transparent);animation:drop 2s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.h-caption{position:absolute;z-index:3;left:50%;bottom:8vh;transform:translateX(-50%);text-align:center;opacity:var(--capop,0);transition:opacity .2s}
+.h-caption b{display:block;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.6rem);font-weight:400;font-style:italic}
+.h-caption span{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blush)}
+
+/* marquee */
+.mq{background:var(--blush);color:var(--ink);padding:1.2rem 0;overflow:hidden}
+.mq .track{display:flex;width:max-content;animation:scroll 38s linear infinite}
+.mq.rev{background:var(--ink);color:var(--blush)}
+.mq.rev .track{animation-direction:reverse;animation-duration:46s}
+.mq span{display:flex;align-items:center;gap:2.2rem;padding-right:2.2rem;font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2.2rem);white-space:nowrap}
+.mq span:nth-child(odd){font-style:italic}
+.mq span::after{content:"";width:12px;height:12px;border-radius:50%;border:1.5px solid currentColor}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.clip{clip-path:inset(100% 0 0 0);transition:clip-path 1.3s var(--ease)}
+.clip.in{clip-path:inset(0 0 0 0)}
+
+/* statement */
+.statement{padding:150px 0 120px}
+.statement .tag{margin-bottom:2rem}
+.say{font-family:var(--serif);font-size:clamp(1.8rem,3.6vw,3.3rem);line-height:1.25;letter-spacing:-.015em;max-width:1100px}
+.say .w{color:rgba(29,26,34,.14);transition:color .3s}
+.say .w.lit{color:var(--ink)}
+.say .w.em.lit{color:var(--rose);font-style:italic}
+.sign{display:flex;align-items:center;gap:1.2rem;margin-top:3rem}
+.sign .av{width:64px;height:64px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--ink)}
+.sign b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:400}
+.sign small{color:var(--muted)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:2.6rem 2rem;border-right:1px solid var(--line);transition:background .5s}
+.stats div:last-child{border-right:0}
+.stats div:hover{background:var(--blush-l)}
+.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5vw,4.4rem);line-height:1}
+.stats b sup{font-size:.4em;color:var(--rose);margin-left:.15em}
+.stats div>span{display:block;margin-top:.8rem;color:var(--muted);font-size:.9rem;line-height:1.45;max-width:220px}
+
+/* about – timeline */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
+.about-side{position:sticky;top:110px}
+.about-side .imgs{position:relative;margin-top:2.6rem;height:440px}
+.about-side .imgs figure{position:absolute;width:52%;border-radius:20px;overflow:hidden;background:#fff;padding:8px;box-shadow:0 40px 60px -35px rgba(29,26,34,.5);transition:transform .7s var(--ease)}
+.about-side .imgs img{border-radius:14px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.about-side .imgs figure:nth-child(1){left:0;top:30px;transform:rotate(-6deg)}
+.about-side .imgs figure:nth-child(2){left:24%;top:0;z-index:2;transform:rotate(3deg)}
+.about-side .imgs figure:nth-child(3){right:0;top:60px;transform:rotate(9deg)}
+.about-side .imgs:hover figure:nth-child(1){transform:rotate(-11deg) translate(-24px,10px)}
+.about-side .imgs:hover figure:nth-child(3){transform:rotate(14deg) translate(24px,10px)}
+.about-side .imgs figure:hover{z-index:5;transform:rotate(0) scale(1.06)!important}
+.tl{position:relative;padding-left:2.6rem}
+.tl::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl .fill{position:absolute;left:8px;top:8px;width:1px;height:0;background:var(--rose)}
+.ev{position:relative;padding:0 0 3rem}
+.ev::before{content:"";position:absolute;left:-2.6rem;top:.45rem;width:17px;height:17px;border-radius:50%;background:var(--paper);border:1.5px solid var(--stone);transition:background .4s,border-color .4s,transform .4s var(--ease)}
+.ev.on::before{background:var(--rose);border-color:var(--rose);transform:scale(1.15)}
+.ev time{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.ev h3{font-size:clamp(1.5rem,2.4vw,2rem);margin:.4rem 0 .6rem}
+.ev p{color:var(--muted)}
+.ev .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.ev .chips span{padding:.4rem .85rem;border-radius:999px;border:1px solid var(--line);font-size:.82rem;transition:background .3s,color .3s,border-color .3s}
+.ev .chips span:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* leistungen – list with hover preview */
+.svc{padding-bottom:110px}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3.6rem}
+.list{border-top:1px solid rgba(250,246,243,.14)}
+.row{position:relative;display:grid;grid-template-columns:90px 1fr auto;gap:2rem;align-items:center;padding:2.1rem .5rem;border-bottom:1px solid rgba(250,246,243,.14);cursor:default;transition:padding .5s var(--ease)}
+.row::before{content:"";position:absolute;inset:0;background:var(--blush);transform:scaleY(0);transform-origin:bottom;transition:transform .5s var(--ease);z-index:0}
+.row:hover::before{transform:scaleY(1);transform-origin:top}
+.row>*{position:relative;z-index:1;transition:color .4s}
+.row .no{font-family:var(--serif);font-style:italic;color:var(--blush);font-size:1.1rem}
+.row h3{font-size:clamp(1.6rem,3vw,2.6rem);transition:transform .5s var(--ease),color .4s}
+.row p{grid-column:2;color:rgba(250,246,243,.55);font-size:.95rem;max-width:620px;margin-top:-.8rem}
+.row .go{width:54px;height:54px;border-radius:50%;border:1px solid rgba(250,246,243,.25);display:grid;place-items:center;transition:transform .5s var(--ease),background .4s,border-color .4s,color .4s}
+.row:hover{padding-left:1.4rem;padding-right:1.4rem}
+.row:hover .no,.row:hover h3{color:var(--ink)}
+.row:hover p{color:var(--plum)}
+.row:hover h3{transform:translateX(10px)}
+.row:hover .go{background:var(--ink);border-color:var(--ink);color:var(--blush);transform:rotate(-45deg)}
+.preview{position:fixed;top:0;left:0;z-index:50;width:300px;height:220px;border-radius:20px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .35s var(--ease),transform .45s var(--ease);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.preview.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.preview img.on{opacity:1}
+@media (hover:none){.preview{display:none}}
+
+/* classic – stacking cards */
+.classic-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:5rem;align-items:start}
+.classic-side{position:sticky;top:120px}
+.classic-side .note{margin-top:2.4rem;padding:1.4rem 1.6rem;border-radius:22px;background:var(--blush-l);display:flex;gap:1rem;align-items:center}
+.classic-side .note img{width:76px;height:76px;border-radius:16px;object-fit:cover;flex:none}
+.classic-side .note p{font-family:var(--serif);font-style:italic;font-size:1.1rem;line-height:1.35}
+.stack{display:grid;gap:1.4rem}
+.sc{position:sticky;top:130px;min-height:260px;border-radius:30px;padding:2.6rem;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 -20px 50px -30px rgba(29,26,34,.35);transition:transform .5s var(--ease)}
+.sc:nth-child(1){background:#fff}
+.sc:nth-child(2){background:var(--blush-l);top:150px}
+.sc:nth-child(3){background:var(--blush);top:170px}
+.sc:nth-child(4){background:var(--ink);color:var(--paper);top:190px}
+.sc:nth-child(5){background:var(--rose);color:var(--paper);top:210px}
+.sc .top{display:flex;justify-content:space-between;align-items:center}
+.sc .top span{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;opacity:.7}
+.sc .top b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:3.4rem;line-height:1;opacity:.25}
+.sc h3{font-size:clamp(1.7rem,3vw,2.5rem);margin-top:1.4rem;max-width:520px}
+
+/* gallery bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.tile{position:relative;border-radius:24px;overflow:hidden;background:var(--blush-l)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.tile:hover img{transform:scale(1.08)}
+.tile figcaption{position:absolute;left:1rem;bottom:1rem;padding:.5rem 1rem;border-radius:999px;background:rgba(29,26,34,.8);color:var(--paper);font-size:.8rem;transform:translateY(12px);opacity:0;transition:.5s var(--ease)}
+.tile:hover figcaption{transform:none;opacity:1}
+.t1{grid-column:span 2;grid-row:span 2}.t2{grid-row:span 2}.t5{grid-column:span 2}
+.tile.txt{background:var(--ink);color:var(--paper);padding:1.8rem;display:flex;flex-direction:column;justify-content:space-between}
+.tile.txt b{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.15}
+.tile.txt b em{color:var(--blush)}
+
+/* mobil band */
+.mobil{background:var(--blush);border-radius:40px;padding:4rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;position:relative;overflow:hidden}
+.mobil::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:1px solid rgba(29,26,34,.15);box-shadow:0 0 0 40px rgba(29,26,34,.03),0 0 0 80px rgba(29,26,34,.02)}
+.mobil h2 em{color:var(--plum)}
+.towns{display:flex;flex-wrap:wrap;gap:.6rem;position:relative;z-index:1}
+.towns span{padding:.85rem 1.3rem;border-radius:999px;background:rgba(250,246,243,.6);font-family:var(--serif);font-size:1.2rem;transition:background .4s,color .4s,transform .4s var(--ease)}
+.towns span:nth-child(odd){font-style:italic}
+.towns span:hover{background:var(--ink);color:var(--blush);transform:translateY(-4px) rotate(-2deg)}
+.towns span.home{background:var(--ink);color:var(--blush)}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.post{display:grid;grid-template-columns:240px 1fr auto;gap:2.2rem;align-items:center;padding:1.2rem;border-radius:28px;background:#fff;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.post:hover{transform:translateX(10px);box-shadow:0 30px 60px -35px rgba(29,26,34,.45)}
+.post .pi{height:170px;border-radius:20px;overflow:hidden}
+.post .pi img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.post:hover .pi img{transform:scale(1.08)}
+.post time{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.post h3{font-size:1.7rem;margin:.4rem 0 .5rem}
+.post p{color:var(--muted);font-size:.93rem;max-width:620px}
+.post .go{width:56px;height:56px;border-radius:50%;background:var(--blush-l);display:grid;place-items:center;margin-right:1rem;transition:transform .5s var(--ease),background .4s}
+.post:hover .go{background:var(--blush);transform:rotate(-45deg)}
+
+/* funnel */
+.book{border-radius:48px 48px 0 0;overflow:hidden}
+.book-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5rem;align-items:start}
+.book h2{color:var(--paper)}
+.book .tag{color:var(--blush)}
+.ring{display:flex;align-items:center;gap:1.4rem;margin-top:2.6rem}
+.ring svg{width:96px;height:96px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:6}
+.ring .bg{stroke:rgba(250,246,243,.1)}
+.ring .fg{stroke:var(--blush);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:207;transition:stroke-dashoffset .7s var(--ease)}
+.ring b{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:400}
+.ring small{color:rgba(250,246,243,.6)}
+.slist{list-style:none;margin-top:2rem;display:grid;gap:.4rem}
+.slist li{display:flex;align-items:center;gap:1rem;padding:.8rem 1rem;border-radius:16px;color:rgba(250,246,243,.5);transition:background .4s,color .4s}
+.slist li i{width:30px;height:30px;border-radius:50%;border:1px solid rgba(250,246,243,.25);display:grid;place-items:center;font-style:normal;font-size:.8rem;transition:.4s}
+.slist li.cur{background:rgba(250,246,243,.07);color:var(--paper)}
+.slist li.cur i{background:var(--blush);color:var(--ink);border-color:var(--blush)}
+.slist li.done{color:rgba(250,246,243,.8)}
+.slist li.done i{background:rgba(250,246,243,.15);border-color:transparent}
+.direct{margin-top:2.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.direct a{padding:1.1rem 1.2rem;border-radius:20px;border:1px solid rgba(250,246,243,.12);transition:background .4s,border-color .4s}
+.direct a:hover{background:var(--blush);border-color:var(--blush);color:var(--ink)}
+.direct small{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;opacity:.6}
+.direct b{font-weight:500;font-size:.95rem;word-break:break-word}
+.fbox{background:var(--paper);color:var(--ink);border-radius:32px;padding:2.8rem}
+.step{display:none}
+.step.active{display:block;animation:sIn .6s var(--ease)}
+@keyframes sIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.step h3{font-size:clamp(1.8rem,3vw,2.4rem)}
+.step>p{color:var(--muted);margin:.5rem 0 1.8rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:100%;padding:1.1rem 1.2rem;border-radius:18px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:500;font-size:.95rem;transition:background .35s,color .35s,border-color .35s,transform .35s var(--ease)}
+.opt label::after{content:"";width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line);flex:none;transition:.35s}
+.opt label:hover{transform:translateY(-3px);border-color:var(--rose)}
+.opt input:checked+label{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.opt input:checked+label::after{background:var(--blush);border-color:var(--blush);box-shadow:inset 0 0 0 4px var(--ink)}
+.opt input:focus-visible+label{outline:2px solid var(--rose);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fields .full{grid-column:1/-1}
+.field{position:relative}
+.field input,.field textarea,.field select{width:100%;padding:1.3rem 1rem .5rem;border:0;border-bottom:1.5px solid var(--line);background:transparent;font:inherit;font-size:1rem;color:var(--ink);border-radius:0;transition:border-color .3s}
+.field select{padding-top:1.4rem}
+.field textarea{min-height:90px;resize:vertical}
+.field label{position:absolute;left:1rem;top:1rem;color:var(--stone);font-size:.95rem;pointer-events:none;transition:.25s var(--ease)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--rose)}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label,.field select+label{top:.2rem;font-size:.72rem;color:var(--rose);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.field.err input{border-color:#c0564b}
+.consent{display:flex;gap:.7rem;align-items:flex-start;font-size:.82rem;color:var(--muted);margin-top:1.2rem}
+.consent input{margin-top:.3rem;accent-color:var(--rose)}
+.f-nav{display:flex;justify-content:space-between;align-items:center;margin-top:2.2rem}
+.f-back{color:var(--muted);font-weight:500}
+.f-back:hover{color:var(--ink)}
+.f-back[hidden]{visibility:hidden;display:block}
+.f-note{color:#c0564b;font-size:.85rem;min-height:1.2em;margin-top:.8rem}
+.done{text-align:center;padding:1.5rem 0}
+.done .tick{width:90px;height:90px;border-radius:50%;background:var(--blush);display:grid;place-items:center;margin:0 auto 1.4rem;animation:pop .7s var(--ease)}
+.done .tick svg{width:40px;height:40px;stroke:var(--ink);fill:none;stroke-width:2.2}
+@keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.done p{color:var(--muted);max-width:420px;margin:.7rem auto 0}
+
+/* footer */
+footer{background:var(--ink);color:rgba(250,246,243,.7);padding:60px 0 30px}
+.f-cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.5rem;padding-top:3rem;border-top:1px solid rgba(250,246,243,.1)}
+.f-cols h5{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blush);margin-bottom:1rem;font-weight:600}
+.f-cols ul{list-style:none;display:grid;gap:.55rem;font-size:.92rem}
+.f-cols a:hover{color:var(--blush)}
+.f-cols p{font-size:.9rem;margin-top:1rem;max-width:300px}
+.f-word{font-family:var(--serif);font-style:italic;font-size:clamp(5rem,20vw,19rem);line-height:.9;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(232,197,190,.35);margin-top:3rem;user-select:none;transition:color .8s}
+.f-word:hover{color:rgba(232,197,190,.12)}
+.f-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(250,246,243,.1);font-size:.82rem}
+
+/* responsive */
+@media (max-width:1080px){
+  .menu,.bar>.btn{display:none}
+  .burger{display:block}
+  .about-grid,.classic-grid,.book-grid,.mobil{grid-template-columns:1fr;gap:3.5rem}
+  .about-side,.classic-side{position:relative;top:0}
+  .about-side .imgs{max-width:520px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .t1,.t5{grid-column:span 2}
+  .post{grid-template-columns:180px 1fr}
+  .post .go{display:none}
+  .f-cols{grid-template-columns:1fr 1fr}
+  .c1{left:3%}.c2{right:3%}
+}
+@media (max-width:680px){
+  .sec{padding:96px 0}
+  header{padding:10px 0}
+  .logo svg{height:40px}
+  .hero{height:200vh}
+  .h-title h1{font-size:clamp(2.7rem,13vw,4rem)}
+  .h-title .hrow{flex-wrap:wrap}
+  .h-sub{font-size:.95rem;padding:0 1rem}
+  .h-ctas{flex-direction:column;align-items:center}
+  .chip{font-size:.72rem;padding:.45rem .8rem .45rem .45rem}
+  .chip i{width:26px;height:26px}
+  .c1{top:14%;left:4%}.c2{top:19%;right:4%}.c3{bottom:12%;left:4%}.c4{display:none}
+  .stats{grid-template-columns:1fr}
+  .stats div{border-right:0;border-bottom:1px solid var(--line)}
+  .row{grid-template-columns:44px 1fr;gap:1rem;padding:1.6rem .2rem}
+  .row .go{display:none}
+  .row p{margin-top:0}
+  .sc{padding:1.8rem;min-height:220px}
+  .bento{grid-auto-rows:170px}
+  .t2{grid-row:span 1}
+  .mobil{padding:2.4rem 1.6rem;border-radius:28px}
+  .post{grid-template-columns:1fr;gap:1rem}
+  .post .pi{height:200px}
+  .opts,.fields,.direct,.f-cols{grid-template-columns:1fr}
+  .fbox{padding:1.7rem}
+  .book{border-radius:30px 30px 0 0}
+  .about-side .imgs{height:360px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}.clip{clip-path:none}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cur"></div>
+<div class="preview" id="preview">
+  <img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130805.jpg?w=600" alt="">
+  <img src="https://fusspflegebaumbach.com/wp-content/uploads/2021/01/instrumente.png" alt="">
+  <img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130749.jpg?w=600" alt="">
+  <img src="https://fusspflegebaumbach.com/wp-content/uploads/2024/12/regal-startseite.jpg?w=800" alt="">
+  <img src="https://fusspflegebaumbach.com/wp-content/uploads/2021/01/zertifikat-fussreflex-2.jpg" alt="">
+  <img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130841-1.jpg?w=800" alt="">
+</div>
+
+<!-- LOGO -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 76 80">
+    <path d="M10 74 V38 a28 28 0 0 1 56 0 V74 Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <g style="fill:var(--foot,#E8C5BE)" transform="translate(2,4)">
+      <path d="M37.5 31c6 0 9.5 4 9.5 10 0 5-2.6 7.6-2.8 11.6-.2 5.6-2.4 10.4-7.2 10.4-4.6 0-6.6-4.4-6.6-9.6 0-4 1.4-6.6 1.2-10.6C31.4 36 33 31 37.5 31z"/>
+      <ellipse cx="33.2" cy="24.6" rx="3" ry="3.4"/><circle cx="38.6" cy="22.4" r="2.5"/><circle cx="43" cy="23.4" r="2.1"/><circle cx="46.6" cy="26" r="1.8"/><circle cx="48.8" cy="29.6" r="1.5"/>
+    </g>
+    <path d="M21 70c1-9 4-15 10-19" fill="none" style="stroke:var(--leaf,#C27C79)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M22.5 59c-4-1-7-4-7-9 5 0 8 3 7 9z" style="fill:var(--leaf,#C27C79)"/>
+  </symbol>
+</svg>
+
+<header id="header">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="Fachfußpflege Baumbach – Startseite">
+      <svg viewBox="0 0 330 80" role="img" aria-label="Fachfußpflege Baumbach">
+        <use href="#mark" width="76" height="80" style="color:#FAF6F3"/>
+        <text x="90" y="44" font-family="Playfair Display, Georgia, serif" font-size="32" font-style="italic" fill="#FAF6F3">Baumbach</text>
+        <text x="92" y="64" font-family="Inter, Arial, sans-serif" font-size="9.8" letter-spacing="3.2" fill="#E8C5BE" font-weight="600">FACHFUSSPFLEGE · DIEBURG</text>
+      </svg>
+    </a>
+    <nav class="menu" aria-label="Hauptnavigation">
+      <a href="#ueber-mich">Über mich</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#einblick">Einblick</a>
+      <a href="#aktuelles">Aktuelles</a>
+      <a href="#termin">Kontakt</a>
+    </nav>
+    <a href="#termin" class="btn btn-blush">Termin anfragen <span class="ar">→</span></a>
+    <button class="burger" id="burger" aria-label="Menü öffnen"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <a href="#ueber-mich">Über mich</a>
+  <a href="#leistungen">Leistungen</a>
+  <a href="#einblick">Einblick</a>
+  <a href="#aktuelles">Aktuelles</a>
+  <a href="#termin">Termin anfragen</a>
+  <small>06071 / 9229998 · info@fusspflegebaumbach.com</small>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-pin">
+    <div class="h-media" id="hMedia"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2024/12/regal-startseite.jpg?w=1800" alt="Behandlungsraum der Fachfußpflege Baumbach"></div>
+    <div class="h-title" id="hTitle">
+      <span class="tag">Fachfußpflege Martina Baumbach · Dieburg</span>
+      <h1>
+        <span class="hrow"><span>Ihre</span><span class="gap"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130905-1.jpg?w=600" alt=""></span><span>Füße</span></span>
+        <span class="hrow"><span>in <span class="out">guten</span></span><span><em>Händen</em></span></span>
+      </h1>
+      <p class="h-sub">Herzlich Willkommen bei der Fachfußpflege von <b>Martina Baumbach</b> – seit 2003.</p>
+      <div class="h-ctas">
+        <a href="#termin" class="btn btn-blush mag">Ich benötige einen Termin… <span class="ar">→</span></a>
+        <a href="#leistungen" class="btn btn-ghost mag">Leistungen <span class="ar">↓</span></a>
+      </div>
+    </div>
+    <div class="chip c1"><i>✓</i>Medizinische Fachfußpflege</div>
+    <div class="chip c2"><i>♿</i>Barrierefreier Zutritt</div>
+    <div class="chip c3"><i>↗</i>Mobil in Dieburg &amp; Umgebung</div>
+    <div class="chip c4"><i>20</i>Jahre Praxis-Jubiläum</div>
+    <div class="h-caption"><span>Praxis · Lise-Meitner-Str. 10 · Dieburg</span><b>Eine große Farbauswahl wartet auf Sie.</b></div>
+    <div class="scroll-hint"><i></i>Scrollen</div>
+  </div>
+</section>
+
+<!-- MARQUEES -->
+<div class="mq" aria-hidden="true"><div class="track">
+  <span>Klassische Fußpflege</span><span>Diabetische Füße</span><span>3 TO Nagelkorrektur</span><span>Spangentechnik</span><span>Fußreflexzonenmassage</span><span>Paraffinbehandlung</span>
+  <span>Klassische Fußpflege</span><span>Diabetische Füße</span><span>3 TO Nagelkorrektur</span><span>Spangentechnik</span><span>Fußreflexzonenmassage</span><span>Paraffinbehandlung</span>
+</div></div>
+<div class="mq rev" aria-hidden="true"><div class="track">
+  <span>Dieburg</span><span>Münster</span><span>Altheim</span><span>Eppertshausen</span><span>Groß-Zimmern</span><span>Klein-Zimmern</span>
+  <span>Dieburg</span><span>Münster</span><span>Altheim</span><span>Eppertshausen</span><span>Groß-Zimmern</span><span>Klein-Zimmern</span>
+</div></div>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <span class="tag">Willkommen</span>
+    <p class="say" id="say">Willkommen auf meiner Homepage, mein Name ist <em>Martina Baumbach.</em> Seit dem 21.03.2003 arbeite ich in meiner eigenen <em>Fachfußpflegepraxis</em> in Dieburg mit barrierefreien Zutritt und biete zudem <em>mobile Fachfußpflegebehandlungen</em> in Dieburg und Umgebung an.</p>
+    <div class="sign rv"><span class="av">MB</span><div><b>Martina Baumbach</b><small>Medizinische Fachfußpflege · examinierte Krankenschwester</small></div></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="rv"><b><span class="count" data-to="2003" data-from="1960">2003</span></b><span>eigene Fachfußpflegepraxis in Dieburg</span></div>
+    <div class="rv d1"><b><span class="count" data-to="42">42</span><sup>J.</sup></b><span>Berufserfahrung als examinierte Krankenschwester</span></div>
+    <div class="rv d2"><b><span class="count" data-to="26">26</span><sup>J.</sup></b><span>in der ambulanten Krankenpflege tätig</span></div>
+    <div class="rv d3"><b><span class="count" data-to="20">20</span><sup>+</sup></b><span>Jahre Fachfußpflege Baumbach</span></div>
+  </div>
+</div>
+
+<!-- ÜBER MICH -->
+<section class="sec" id="ueber-mich">
+  <div class="wrap about-grid">
+    <div class="about-side">
+      <span class="tag">Über mich</span>
+      <h2 class="rv">Erfahrung, der Sie <em>vertrauen</em> können.</h2>
+      <div class="imgs rv d1">
+        <figure><img src="https://fusspflegebaumbach.com/wp-content/uploads/2021/01/zertifikat-manikuere-2.jpg" alt="Zertifikat Maniküre" loading="lazy"></figure>
+        <figure><img src="https://fusspflegebaumbach.com/wp-content/uploads/2021/01/zertifikat-2.jpg" alt="Zertifikat Medizinische Fußpflege" loading="lazy"></figure>
+        <figure><img src="https://fusspflegebaumbach.com/wp-content/uploads/2021/01/zertifikat-fussreflex-2.jpg" alt="Zertifikat Fußreflexzonenmassage" loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="tl" id="tl">
+      <span class="fill" id="tlFill"></span>
+      <div class="ev rv"><time>2003</time><h3>Ausbildung zur medizinischen Fachfußpflege</h3><p>Die Ausbildung zur medizinischen Fachfußpflege absolvierte ich im Jahr 2003 in der Fachfußpflegeschule Schöllhorn in Groß-Gerau.</p></div>
+      <div class="ev rv"><time>21.03.2003</time><h3>Eigene Fachfußpflegepraxis in Dieburg</h3><p>Seit dem 21.03.2003 arbeite ich in meiner eigenen Fachfußpflegepraxis in Dieburg mit barrierefreien Zutritt.</p></div>
+      <div class="ev rv"><time>Mobil</time><h3>Mobile Fachfußpflegebehandlungen</h3><p>Ich biete zudem mobile Fachfußpflegebehandlungen in Dieburg und Umgebung an.</p><div class="chips"><span>Münster</span><span>Altheim</span><span>Eppertshausen</span><span>Groß-Zimmern</span><span>Klein-Zimmern</span></div></div>
+      <div class="ev rv"><time>42 Jahre</time><h3>Examinierte Krankenschwester</h3><p>Zu meiner Tätigkeit als Fachfußpflege kommen nun schon 42 Jahre Berufserfahrung als examinierte Krankenschwester und Fachausbildung zur Intensivpflege hinzu.</p></div>
+      <div class="ev rv"><time>26 Jahre</time><h3>Ambulante Krankenpflege &amp; §37</h3><p>Seit 26 Jahren bin ich in der ambulanten Krankenpflege und als Beratungsfachkraft des §37 (Pflegegradbeurteilung) tätig.</p></div>
+      <div class="ev rv"><time>21. März 2023</time><h3>20 Jahre Fachfußpflege Baumbach</h3><p>Diese 20 Jahre waren zwar sehr arbeitsreich, zugleich bereitet mir die Tätigkeit weiterhin sehr große Freude.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section class="sec dark svc" id="leistungen">
+  <div class="wrap">
+    <div class="svc-head">
+      <div>
+        <span class="tag" style="color:var(--blush)">Leistungen</span>
+        <h2 class="rv">Folgende Leistungen biete ich im Rahmen der <em>Fachfußpflege</em> an</h2>
+      </div>
+      <a href="#termin" class="btn btn-blush mag rv d1">Termin anfragen <span class="ar">→</span></a>
+    </div>
+    <div class="list" id="list">
+      <div class="row" data-img="0"><span class="no">01</span><h3>Behandlung von diabetischen Füßen</h3><span class="go">→</span><p>Fachgerechte, schonende Behandlung mit langjähriger Erfahrung aus der Krankenpflege.</p></div>
+      <div class="row" data-img="1"><span class="no">02</span><h3>Antikoagulans- &amp; Dialyse-Patienten</h3><span class="go">→</span><p>Behandlung von Antikoagulans-Patienten, Dialyse-Patienten, Patienten mit Wundverbänden, Hühneraugen, Hornhaut, Druckulzera.</p></div>
+      <div class="row" data-img="2"><span class="no">03</span><h3>3 TO Nagelkorrekturtechnik</h3><span class="go">→</span><p>Sanfte Korrektur bei Problemen mit dem Nagelwachstum.</p></div>
+      <div class="row" data-img="3"><span class="no">04</span><h3>Spangentechnik bei eingewachsenem Nagel</h3><span class="go">→</span><p>Schonende Entlastung des eingewachsenen Nagels.</p></div>
+      <div class="row" data-img="4"><span class="no">05</span><h3>Fußreflexzonenmassage</h3><span class="go">→</span><p>Wohltuende Massage für Entspannung und Wohlbefinden.</p></div>
+      <div class="row" data-img="5"><span class="no">06</span><h3>Paraffinbehandlung</h3><span class="go">→</span><p>Warme Paraffinpflege für geschmeidige Haut.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- KLASSISCHE FUSSPFLEGE -->
+<section class="sec">
+  <div class="wrap classic-grid">
+    <div class="classic-side">
+      <span class="tag">Klassische Fußpflege</span>
+      <h2 class="rv">Meine klassische Fußpflege <em>beinhaltet</em></h2>
+      <p class="lead rv d1" style="margin-top:1.2rem">Schritt für Schritt – gründlich, hygienisch und mit viel Ruhe für Ihre Füße.</p>
+      <div class="note rv d2"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/beitrag-sommer-1.jpg?w=300" alt="Nagellacke" loading="lazy"><p>Auf Wunsch lackieren der Nägel anhand einer großen Farbauswahl.</p></div>
+    </div>
+    <div class="stack">
+      <article class="sc"><div class="top"><span>Schritt 01</span><b>01</b></div><h3>Eine genaue Anamnese</h3></article>
+      <article class="sc"><div class="top"><span>Schritt 02</span><b>02</b></div><h3>Ein reinigendes Fußbad</h3></article>
+      <article class="sc"><div class="top"><span>Schritt 03</span><b>03</b></div><h3>Das Kürzen, Schneiden und Fräsen der Fußnägel</h3></article>
+      <article class="sc"><div class="top"><span>Schritt 04</span><b>04</b></div><h3>Behandlung der Fußsohle (u.a. Hornhaut, Hühneraugen, Druckstellen entfernen)</h3></article>
+      <article class="sc"><div class="top"><span>Auf Wunsch</span><b>✿</b></div><h3>Lackieren der Nägel anhand einer großen Farbauswahl</h3></article>
+    </div>
+  </div>
+</section>
+
+<!-- EINBLICK -->
+<section class="sec" id="einblick" style="padding-top:40px">
+  <div class="wrap">
+    <span class="tag">Einblick</span>
+    <h2 class="rv" style="margin-bottom:3rem">Ein kleiner Einblick in das <em>Behandlungsequipment</em></h2>
+    <div class="bento">
+      <figure class="tile t1 clip"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2024/12/regal-startseite.jpg?w=1200" alt="Die Praxis" loading="lazy"><figcaption>Die Praxis</figcaption></figure>
+      <figure class="tile t2 clip"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2021/01/instrumente.png" alt="Behandlungsequipment" loading="lazy"><figcaption>Behandlungsequipment</figcaption></figure>
+      <figure class="tile clip"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130749.jpg?w=700" alt="Behandlungscremen" loading="lazy"><figcaption>Behandlungscremen</figcaption></figure>
+      <div class="tile txt rv"><span class="tag" style="color:var(--blush)">Gut zu wissen</span><b>Bei einem Besuch können Sie wieder <em>gestrickte Socken</em> erwerben.</b></div>
+      <figure class="tile t5 clip"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130841-1.jpg?w=1200" alt="Große Farbauswahl" loading="lazy"><figcaption>Große Farbauswahl</figcaption></figure>
+      <figure class="tile clip"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/20220323_130805.jpg?w=700" alt="Pflegeprodukte" loading="lazy"><figcaption>Pflegeprodukte</figcaption></figure>
+      <figure class="tile clip"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2024/12/weihnachtsbild.jpg?w=700" alt="Gestrickte Socken" loading="lazy"><figcaption>Gestrickte Socken</figcaption></figure>
+    </div>
+
+    <div class="mobil rv" style="margin-top:5rem">
+      <div>
+        <span class="tag" style="color:var(--plum)">Mobile Fachfußpflege</span>
+        <h2>Auch bei Ihnen <em>zu Hause.</em></h2>
+        <p style="margin-top:1rem;max-width:440px">Mobile Fachfußpflegebehandlungen in Dieburg und Umgebung – für alle, die nicht in die Praxis kommen können.</p>
+      </div>
+      <div class="towns"><span class="home">Dieburg</span><span>Münster</span><span>Altheim</span><span>Eppertshausen</span><span>Groß-Zimmern</span><span>Klein-Zimmern</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- AKTUELLES -->
+<section class="sec" id="aktuelles" style="padding-top:20px;background:linear-gradient(180deg,var(--paper),var(--blush-l))">
+  <div class="wrap">
+    <span class="tag">Aktuelles</span>
+    <h2 class="rv" style="margin-bottom:3rem">Neues aus der <em>Praxis</em></h2>
+    <div class="news-list">
+      <article class="post rv"><div class="pi"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2024/12/weihnachtsbild.jpg?w=600" alt="Weihnachtsdekoration" loading="lazy"></div><div><time>2. Dezember 2024</time><h3>Weihnachtsgrüße 🎄</h3><p>Eine besinnliche Adventszeit und ein frohes Weihnachtsfest sowie ein gesundes und glückliches neues Jahr 2025 wünsche ich allen meinen Kunden und bedanke mich für Ihr Vertrauen.</p></div><span class="go">→</span></article>
+      <article class="post rv d1"><div class="pi"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2023/03/jubilaeum-20.jpg" alt="20 Jahre Jubiläum" loading="lazy"></div><div><time>21. März 2023</time><h3>20 Jahre Fachfußpflege Baumbach</h3><p>Anlässlich dieses Jubiläums möchte ich mich bei Ihnen, meinen treuen Kundinnen und Kunden, ganz herzlich bedanken und freue mich, Sie weiterhin bei mir begrüßen zu dürfen.</p></div><span class="go">→</span></article>
+      <article class="post rv d2"><div class="pi"><img src="https://fusspflegebaumbach.com/wp-content/uploads/2022/03/beitrag-sommer-1.jpg?w=600" alt="Sommerliche Nagellacke" loading="lazy"></div><div><time>22. März 2022</time><h3>Sommergrüße</h3><p>Der Sommer ist nicht mehr weit entfernt, daher noch schnell Termine buchen, um auch für den Sommer schöne Füße zu haben und sie stolz präsentieren zu können.</p></div><span class="go">→</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- TERMIN-FUNNEL -->
+<section class="sec dark book" id="termin">
+  <div class="wrap book-grid">
+    <div>
+      <span class="tag">Kontakt</span>
+      <h2>Ich benötige einen <em>Termin…</em></h2>
+      <p class="lead" style="margin-top:1.2rem">Vier kurze Fragen – danach melde ich mich persönlich bei Ihnen.</p>
+      <div class="ring"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="44"/><circle class="fg" id="ringFg" cx="50" cy="50" r="44"/></svg><div><b id="ringTxt">Schritt 1 / 4</b><small id="ringName">Ihre Behandlung</small></div></div>
+      <ol class="slist" id="slist"><li class="cur"><i>1</i>Behandlung</li><li><i>2</i>Ort</li><li><i>3</i>Wunschzeit</li><li><i>4</i>Kontaktdaten</li></ol>
+      <div class="direct">
+        <a href="tel:+4960719229998"><small>Telefon</small><b>06071 / 9229998</b></a>
+        <a href="mailto:info@fusspflegebaumbach.com"><small>E-Mail</small><b>info@fusspflegebaumbach.com</b></a>
+      </div>
+    </div>
+
+    <form class="fbox rv" id="funnel" novalidate>
+      <div class="step active" data-step="1">
+        <h3>Welche Behandlung wünschen Sie?</h3>
+        <p>Wählen Sie die passende Leistung.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="leistung" id="l1" value="Klassische Fußpflege"><label for="l1">Klassische Fußpflege</label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l2" value="Diabetischer Fuß / Risikopatient"><label for="l2">Diabetischer Fuß / Risikopatient</label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l3" value="Nagelkorrektur / Spangentechnik"><label for="l3">Nagelkorrektur / Spange</label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l4" value="Fußreflexzonenmassage"><label for="l4">Fußreflexzonenmassage</label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l5" value="Paraffinbehandlung"><label for="l5">Paraffinbehandlung</label></div>
+          <div class="opt"><input type="radio" name="leistung" id="l6" value="Beratung / Sonstiges"><label for="l6">Beratung / Sonstiges</label></div>
+        </div>
+      </div>
+      <div class="step" data-step="2">
+        <h3>Praxis oder Hausbesuch?</h3>
+        <p>Barrierefreie Praxis in Dieburg oder mobile Behandlung bei Ihnen.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="ort" id="o1" value="In der Praxis in Dieburg"><label for="o1">In der Praxis</label></div>
+          <div class="opt"><input type="radio" name="ort" id="o2" value="Mobiler Hausbesuch"><label for="o2">Mobiler Hausbesuch</label></div>
+        </div>
+        <div class="fields" style="margin-top:1.2rem">
+          <div class="field full"><select id="town" name="wohnort"><option value=""></option><option>Dieburg</option><option>Münster</option><option>Altheim</option><option>Eppertshausen</option><option>Groß-Zimmern</option><option>Klein-Zimmern</option><option>Anderer Ort</option></select><label for="town">Ihr Wohnort (bei Hausbesuch)</label></div>
+        </div>
+      </div>
+      <div class="step" data-step="3">
+        <h3>Wann passt es Ihnen?</h3>
+        <p>Ihre Wunschzeit – ich melde mich mit einem konkreten Termin.</p>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="zeit" id="z1" value="Vormittags"><label for="z1">Vormittags</label></div>
+          <div class="opt"><input type="radio" name="zeit" id="z2" value="Nachmittags"><label for="z2">Nachmittags</label></div>
+          <div class="opt"><input type="radio" name="zeit" id="z3" value="So schnell wie möglich"><label for="z3">So schnell wie möglich</label></div>
+          <div class="opt"><input type="radio" name="zeit" id="z4" value="Flexibel"><label for="z4">Ich bin flexibel</label></div>
+        </div>
+      </div>
+      <div class="step" data-step="4">
+        <h3>Wie erreiche ich Sie?</h3>
+        <p>Fast geschafft.</p>
+        <div class="fields">
+          <div class="field"><input id="fn" name="name" placeholder=" " autocomplete="name"><label for="fn">Name *</label></div>
+          <div class="field"><input id="ft" name="telefon" type="tel" placeholder=" " autocomplete="tel"><label for="ft">Telefon *</label></div>
+          <div class="field full"><input id="fe" name="email" type="email" placeholder=" " autocomplete="email"><label for="fe">E-Mail</label></div>
+          <div class="field full"><textarea id="fm" name="nachricht" placeholder=" "></textarea><label for="fm">Nachricht (optional)</label></div>
+        </div>
+        <label class="consent"><input type="checkbox" id="ok"> Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. <a href="https://fusspflegebaumbach.com/datenschutzerklaerung/" target="_blank" rel="noopener" style="text-decoration:underline">Datenschutz</a></label>
+      </div>
+      <div class="step" data-step="5">
+        <div class="done"><div class="tick"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Vielen Dank!</h3><p>Ihre Anfrage wurde vorbereitet. Ich melde mich schnellstmöglich persönlich bei Ihnen.</p></div>
+      </div>
+      <div class="f-note" id="fNote" role="alert"></div>
+      <div class="f-nav" id="fNav">
+        <button type="button" class="f-back" id="fBack" hidden>← Zurück</button>
+        <button type="button" class="btn btn-ink" id="fNext">Weiter <span class="ar">→</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-cols">
+      <div>
+        <svg viewBox="0 0 330 80" style="height:56px;width:auto" role="img" aria-label="Fachfußpflege Baumbach">
+          <use href="#mark" width="76" height="80" style="color:#FAF6F3"/>
+          <text x="90" y="44" font-family="Playfair Display, Georgia, serif" font-size="32" font-style="italic" fill="#FAF6F3">Baumbach</text>
+          <text x="92" y="64" font-family="Inter, Arial, sans-serif" font-size="9.8" letter-spacing="3.2" fill="#E8C5BE" font-weight="600">FACHFUSSPFLEGE · DIEBURG</text>
+        </svg>
+        <p>„Ihre Füße in guten Händen“ – Fachfußpflege von Martina Baumbach seit 2003.</p>
+      </div>
+      <div><h5>Seiten</h5><ul><li><a href="#ueber-mich">Über mich</a></li><li><a href="#leistungen">Leistungen</a></li><li><a href="#einblick">Einblick</a></li><li><a href="#aktuelles">Aktuelles</a></li></ul></div>
+      <div><h5>Kontakt</h5><ul><li><a href="tel:+4960719229998">06071 / 9229998</a></li><li><a href="mailto:info@fusspflegebaumbach.com">info@fusspflegebaumbach.com</a></li><li>Lise-Meitner-Str. 10</li><li>64807 Dieburg</li></ul></div>
+      <div><h5>Rechtliches</h5><ul><li><a href="https://fusspflegebaumbach.com/impressum/">Impressum</a></li><li><a href="https://fusspflegebaumbach.com/datenschutzerklaerung/">Datenschutzerklärung</a></li></ul></div>
+    </div>
+    <div class="f-word" aria-hidden="true">Baumbach</div>
+    <div class="f-bottom"><span>© <span id="yr"></span> Fachfußpflege Martina Baumbach</span><span>Dieburg · Münster · Altheim · Eppertshausen · Groß-Zimmern · Klein-Zimmern</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  $('#yr').textContent = new Date().getFullYear();
+
+  /* statement: split words */
+  const say = $('#say'); const words = [];
+  [...say.childNodes].forEach(n => {
+    const isEm = n.nodeType === 1;
+    const txt = n.textContent; const f = document.createDocumentFragment();
+    txt.split(/(\s+)/).forEach(p => {
+      if (!p) return;
+      if (/^\s+$/.test(p)) return f.appendChild(document.createTextNode(p));
+      const s = document.createElement('span'); s.className = 'w' + (isEm ? ' em' : ''); s.textContent = p; f.appendChild(s); words.push(s);
+    });
+    n.replaceWith(f);
+  });
+
+  /* scroll */
+  const header = $('#header'), hero = $('#hero'), media = $('#hMedia'), title = $('#hTitle');
+  const tl = $('#tl'), tlFill = $('#tlFill'), evs = $$('.ev');
+  let lastY = 0;
+  const clamp = (v, a, b) => Math.min(Math.max(v, a), b);
+  const onScroll = () => {
+    const y = scrollY;
+    header.classList.toggle('solid', y > 40);
+    header.classList.toggle('hide', y > lastY && y > innerHeight * 2.4 && !$('#mnav').classList.contains('open'));
+    lastY = y;
+    /* hero expand */
+    const r = hero.getBoundingClientRect(), total = hero.offsetHeight - innerHeight;
+    const p = clamp(-r.top / total, 0, 1), e = reduce ? (p > .5 ? 1 : 0) : 1 - Math.pow(1 - p, 2);
+    const vw = innerWidth, vh = innerHeight, mob = vw < 680;
+    const w0 = mob ? vw * .6 : vw * .26, h0 = mob ? vh * .28 : vh * .34;
+    media.style.setProperty('--w', (w0 + (vw - w0) * e) + 'px');
+    media.style.setProperty('--h', (h0 + (vh - h0) * e) + 'px');
+    media.style.setProperty('--rad', (999 - 999 * clamp(e * 1.4, 0, 1) + 0) + 'px');
+    media.style.setProperty('--op', clamp(p * 6, 0, 1));
+    title.style.opacity = 1 - clamp(p * 2.4, 0, 1);
+    title.style.transform = `translateY(${-p * 80}px) scale(${1 - p * .1})`;
+    title.style.pointerEvents = p > .3 ? 'none' : '';
+    hero.style.setProperty('--cop', 1 - clamp(p * 3, 0, 1));
+    $$('.chip,.scroll-hint').forEach(c => c.style.opacity = 1 - clamp(p * 3, 0, 1));
+    $('.h-caption').style.opacity = clamp((p - .6) * 3, 0, 1);
+    /* statement words */
+    const sr = say.getBoundingClientRect();
+    const sp = clamp((vh * .82 - sr.top) / (sr.height + vh * .35), 0, 1);
+    const lit = Math.floor(sp * words.length * 1.05);
+    words.forEach((w, i) => w.classList.toggle('lit', i < lit));
+    /* timeline */
+    const tr = tl.getBoundingClientRect(), mid = vh * .6;
+    tlFill.style.height = clamp(mid - tr.top, 0, tr.height - 16) + 'px';
+    evs.forEach(ev => ev.classList.toggle('on', ev.getBoundingClientRect().top + 10 < mid));
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+
+  /* active menu */
+  const links = $$('.menu a');
+  const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  ['ueber-mich','leistungen','einblick','aktuelles','termin'].forEach(id => so.observe(document.getElementById(id)));
+
+  /* mobile menu */
+  const burger = $('#burger'), mnav = $('#mnav');
+  burger.addEventListener('click', () => { const o = burger.classList.toggle('open'); mnav.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; });
+  $$('#mnav a').forEach(a => a.addEventListener('click', () => { burger.classList.remove('open'); mnav.classList.remove('open'); document.body.style.overflow = ''; }));
+
+  /* reveal + counters */
+  const count = el => { const to = +el.dataset.to, from = +(el.dataset.from || 0), t0 = performance.now(), d = 1800;
+    const tick = t => { const q = Math.min((t - t0) / d, 1); el.textContent = Math.round(from + (to - from) * (1 - Math.pow(1 - q, 4))); if (q < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); };
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add('in'); e.target.querySelectorAll('.count').forEach(count); io.unobserve(e.target); }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+  $$('.rv, .clip').forEach(el => io.observe(el));
+
+  if (fine && !reduce) {
+    /* cursor */
+    const cur = $('#cur'); let mx = -50, my = -50, cx = -50, cy = -50;
+    addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cur.classList.add('on'); });
+    (function loop() { cx += (mx - cx) * .2; cy += (my - cy) * .2; cur.style.transform = `translate(${cx}px,${cy}px)`; requestAnimationFrame(loop); })();
+    document.addEventListener('mouseover', e => cur.classList.toggle('big', !!e.target.closest('a,button,label,.row,.tile')));
+    /* magnetic */
+    $$('.mag').forEach(b => {
+      b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .22}px,${(e.clientY - r.top - r.height / 2) * .32}px)`; });
+      b.addEventListener('mouseleave', () => b.style.transform = '');
+    });
+    /* service preview */
+    const pv = $('#preview'), imgs = $$('#preview img'); let px = 0, py = 0, tx = 0, ty = 0;
+    $$('.row').forEach(row => {
+      row.addEventListener('mouseenter', () => { imgs.forEach((im, i) => im.classList.toggle('on', i === +row.dataset.img)); pv.classList.add('on'); });
+      row.addEventListener('mouseleave', () => pv.classList.remove('on'));
+    });
+    addEventListener('mousemove', e => { tx = e.clientX + 180; ty = e.clientY; });
+    (function loop2() { px += (tx - px) * .14; py += (ty - py) * .14; pv.style.left = px + 'px'; pv.style.top = py + 'px'; requestAnimationFrame(loop2); })();
+  }
+
+  /* funnel */
+  const form = $('#funnel'), steps = $$('.step'), lis = $$('#slist li');
+  const next = $('#fNext'), back = $('#fBack'), note = $('#fNote');
+  const names = ['Ihre Behandlung', 'Praxis oder Hausbesuch', 'Ihre Wunschzeit', 'Ihre Kontaktdaten'];
+  let step = 1; const last = 4;
+  const val = n => (form.querySelector(`[name="${n}"]:checked`) || {}).value || '';
+  const show = n => {
+    steps.forEach(s => s.classList.toggle('active', +s.dataset.step === n));
+    lis.forEach((l, i) => { l.classList.toggle('cur', i === n - 1); l.classList.toggle('done', i < n - 1); });
+    const k = Math.min(n, last);
+    $('#ringFg').style.strokeDashoffset = 276.5 - 276.5 * (n > last ? 1 : k / last);
+    $('#ringTxt').textContent = n > last ? 'Fertig ✓' : `Schritt ${k} / ${last}`;
+    $('#ringName').textContent = n > last ? 'Anfrage vorbereitet' : names[k - 1];
+    back.hidden = n === 1 || n > last;
+    next.innerHTML = n === last ? 'Anfrage senden <span class="ar">→</span>' : 'Weiter <span class="ar">→</span>';
+    $('#fNav').style.display = n > last ? 'none' : 'flex';
+    note.textContent = '';
+  };
+  const valid = n => {
+    if (n === 1 && !val('leistung')) return 'Bitte wählen Sie eine Behandlung aus.';
+    if (n === 2 && !val('ort')) return 'Bitte wählen Sie Praxis oder Hausbesuch.';
+    if (n === 2 && val('ort') === 'Mobiler Hausbesuch' && !$('#town').value) return 'Bitte wählen Sie Ihren Wohnort.';
+    if (n === 3 && !val('zeit')) return 'Bitte wählen Sie eine Wunschzeit.';
+    if (n === 4) {
+      let bad = false;
+      [['#fn', v => v.trim().length > 1], ['#ft', v => v.replace(/\D/g, '').length >= 6]].forEach(([s, ok]) => { const f = $(s), b = !ok(f.value); f.parentElement.classList.toggle('err', b); if (b) bad = true; });
+      if (bad) return 'Bitte geben Sie Ihren Namen und Ihre Telefonnummer an.';
+      if (!$('#ok').checked) return 'Bitte stimmen Sie der Datenverarbeitung zu.';
+    }
+    return '';
+  };
+  $$('input[name="leistung"], input[name="zeit"]').forEach(r => r.addEventListener('change', () => setTimeout(() => { if (!valid(step)) { step++; show(step); } }, 350)));
+  $$('input[name="ort"]').forEach(r => r.addEventListener('change', () => { if (r.value === 'In der Praxis in Dieburg') setTimeout(() => { step = 3; show(step); }, 350); }));
+  next.addEventListener('click', () => { const e = valid(step); if (e) { note.textContent = e; return; } if (step === last) return submit(); step++; show(step); });
+  back.addEventListener('click', () => { if (step > 1) { step--; show(step); } });
+  function submit() {
+    const d = Object.fromEntries(new FormData(form));
+    /* Ohne Server: öffnet eine vorausgefüllte E-Mail. Für den Live-Betrieb an ein Formular-Backend anbinden. */
+    const body = `Behandlung: ${d.leistung}\nOrt: ${d.ort}${d.wohnort ? ' (' + d.wohnort + ')' : ''}\nWunschzeit: ${d.zeit}\n\nName: ${d.name}\nTelefon: ${d.telefon}\nE-Mail: ${d.email || '-'}\n\nNachricht:\n${d.nachricht || '-'}`;
+    step = 5; show(step);
+    setTimeout(() => { location.href = `mailto:info@fusspflegebaumbach.com?subject=${encodeURIComponent('Terminanfrage: ' + d.leistung)}&body=${encodeURIComponent(body)}`; }, 700);
+  }
+
+  onScroll();
+})();
+</script>
+</body>
+</html>
