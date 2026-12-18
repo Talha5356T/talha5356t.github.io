@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media Agentur Schweiz für Unternehmen | Heart Impulse</title>
+<meta name="description" content="Heart Impulse – Social-Media gezielt für Kundengewinnung und Recruiting nutzen. Strategie, Content, Kampagnen, Social Recruiting und Employer Branding für Schweizer Unternehmen.">
+<link rel="icon" href="https://heart-impulse.ch/wp-content/uploads/2026/02/cropped-68783371295b7_LogoHeartImpulserund-1-270x270.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- One brand typeface only: Manrope (the font used on heart-impulse.ch) -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Heart Impulse brand palette – unverändert aus v1 */
+  --blue:#1b149b;
+  --blue-d:#120d6e;
+  --blue-l:#5a52ff;
+  --ink:#111014;
+  --ink-2:#1c1a24;
+  --night:#0c0a2c;
+  --light:#f6f6f6;
+  --sage:#b5bbb2;
+  --muted:#777;
+  --line:rgba(17,16,20,.1);
+  --white:#fff;
+  --radius:26px;
+  --sans:'Manrope',system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-synthesis:none}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--white);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:min(1280px,92%);margin:0 auto}
+h1,h2,h3,h4{font-weight:800;letter-spacing:-.035em;line-height:1.04}
+h2{font-size:clamp(2.1rem,4.2vw,3.6rem)}
+em.it{font-style:normal;font-weight:300;letter-spacing:-.04em;color:var(--blue)}
+.dark em.it{color:var(--blue-l)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--blue);background:rgba(27,20,155,.07);padding:.45rem .9rem .45rem .7rem;border-radius:100px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.dark .eyebrow{color:var(--sage);background:rgba(255,255,255,.07)}
+.lead{font-size:1.08rem;color:var(--muted);max-width:560px}
+.dark .lead{color:#b9b8c8}
+section{position:relative}
+.pad{padding:120px 0}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--blue-l));z-index:200}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.7rem;padding:.95rem 1.5rem .95rem 1.6rem;border-radius:100px;font-weight:700;font-size:.94rem;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease),color .4s,background .4s;isolation:isolate;white-space:nowrap}
+.btn .arr{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .45s var(--ease)}
+.btn:hover .arr{transform:rotate(-45deg)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 14px 30px -12px rgba(27,20,155,.7)}
+.btn-primary::after{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .5s var(--ease);z-index:-1;border-radius:inherit}
+.btn-primary:hover::after{transform:none}
+.btn-primary:hover{transform:translateY(-2px)}
+.dark .btn-primary::after,.on-blue .btn-primary::after{background:#fff}
+.dark .btn-primary:hover,.on-blue .btn-primary:hover{color:var(--blue)}
+.btn-white{background:#fff;color:var(--blue)}
+.btn-white .arr{background:rgba(27,20,155,.1)}
+.btn-white::after{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .5s var(--ease);z-index:-1}
+.btn-white:hover{color:#fff}
+.btn-white:hover::after{transform:none}
+.btn-white:hover .arr{background:rgba(255,255,255,.18)}
+.btn-ghost{border:1.5px solid currentColor}
+.btn-ghost .arr{background:var(--line)}
+.btn-ghost::after{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease);z-index:-1}
+.btn-ghost:hover{color:#fff;border-color:var(--ink)}
+.btn-ghost:hover::after{transform:scaleX(1)}
+.on-blue .btn-ghost,.dark .btn-ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+.on-blue .btn-ghost .arr,.dark .btn-ghost .arr{background:rgba(255,255,255,.14)}
+.on-blue .btn-ghost::after,.dark .btn-ghost::after{background:#fff}
+.on-blue .btn-ghost:hover,.dark .btn-ghost:hover{color:var(--blue);border-color:#fff}
+
+/* TOPBAR + NAV */
+.topbar{background:var(--ink);color:#fff;font-size:.84rem;font-weight:500}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;height:42px;gap:1rem}
+.topbar .l{display:flex;gap:2rem}
+.topbar .mid{color:var(--sage);font-weight:600;letter-spacing:.02em}
+.topbar a{display:flex;align-items:center;gap:.5rem;opacity:.9;transition:opacity .3s}
+.topbar a:hover{opacity:1}
+.topbar .r{display:flex;gap:1.1rem}
+.topbar svg{width:15px;height:15px;fill:currentColor}
+.nav-wrap{position:sticky;top:0;z-index:100;padding:12px 0;transition:padding .4s var(--ease)}
+.nav{width:min(1280px,92%);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.55rem .6rem .55rem 1.2rem;border-radius:100px;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);transition:box-shadow .4s,transform .5s var(--ease)}
+.nav-wrap.scrolled .nav{box-shadow:0 18px 40px -20px rgba(17,16,20,.3)}
+.nav-wrap.hide .nav{transform:translateY(-140%)}
+.nav .logo img{height:50px;width:auto}
+.nav ul{display:flex;gap:.3rem;list-style:none;background:var(--light);padding:.3rem;border-radius:100px}
+.nav ul a{display:block;font-size:.84rem;font-weight:700;padding:.55rem 1.05rem;border-radius:100px;transition:background .3s,color .3s}
+.nav ul a:hover{color:var(--blue)}
+.nav ul a.active{background:#fff;color:var(--blue);box-shadow:0 4px 12px -6px rgba(17,16,20,.25)}
+.nav .btn{padding:.7rem 1rem .7rem 1.3rem;font-size:.86rem}
+.burger{display:none;width:48px;height:48px;border-radius:50%;background:var(--blue);position:relative;flex:none}
+.burger span{position:absolute;left:15px;right:15px;height:2px;background:#fff;transition:.4s var(--ease)}
+.burger span:nth-child(1){top:19px}.burger span:nth-child(2){top:27px}
+.burger.open span:nth-child(1){top:23px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){top:23px;transform:rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;background:var(--blue);color:#fff;z-index:90;display:flex;flex-direction:column;justify-content:center;padding:0 8%;gap:1rem;clip-path:circle(0% at 90% 6%);transition:clip-path .8s var(--ease)}
+.mobile-menu.open{clip-path:circle(150% at 90% 6%)}
+.mobile-menu a{font-size:2.4rem;font-weight:800;letter-spacing:-.03em}
+
+/* HERO */
+.hero{padding:8px 0 0}
+.hero-panel{position:relative;background:var(--blue);color:#fff;border-radius:40px;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.18fr .82fr;min-height:min(720px,calc(100vh - 150px))}
+.hero-panel::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(90,82,255,.55),transparent 65%);left:-200px;top:-260px;z-index:-1}
+.hero-panel .grid-lines{position:absolute;inset:0;z-index:-1;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(circle at 30% 40%,#000,transparent 70%);-webkit-mask-image:radial-gradient(circle at 30% 40%,#000,transparent 70%)}
+.hero-copy{padding:clamp(2.5rem,5vw,4.6rem);display:flex;flex-direction:column;justify-content:center}
+.hero-copy .eyebrow{letter-spacing:.12em;align-self:flex-start;color:#fff;background:rgba(255,255,255,.12);opacity:0;animation:fade 1s .1s var(--ease) forwards}
+.hero-copy .eyebrow::before{background:var(--sage)}
+.hero h1{font-size:clamp(2.4rem,4.4vw,4.2rem);margin:1.5rem 0 1.5rem}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line > span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2) > span{animation-delay:.12s}
+.hero h1 .line:nth-child(3) > span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.rotator,.hero h1 .line > span.rotator{display:inline-grid;vertical-align:bottom;overflow:hidden;height:1.2em;justify-items:start}
+.rotator span{grid-area:1/1;font-weight:300;color:var(--sage);transform:translateY(110%);transition:transform .9s var(--ease),opacity .9s;opacity:0;white-space:nowrap}
+.rotator span.on{transform:none;opacity:1}
+.rotator span.out{transform:translateY(-110%);opacity:0}
+.hero .lead{color:#d4d2ff;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2.2rem;opacity:0;animation:fade 1s .7s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero-media{position:relative;overflow:hidden}
+.hero-media .arch{position:absolute;left:8%;right:-6%;top:12%;bottom:-2px;border-radius:400px 400px 0 0;background:radial-gradient(circle at 50% 30%,#2d25c9,var(--blue-d) 70%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.hero-media .arch::before{content:"";position:absolute;inset:-26px -26px 0;border-radius:inherit;border:1px dashed rgba(255,255,255,.22)}
+.hero-media .people{position:absolute;bottom:0;left:52%;transform:translateX(-50%);height:96%;width:auto;max-width:none;object-fit:contain;object-position:bottom;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4));opacity:0;animation:fadeIn 1.3s .3s var(--ease) forwards}
+@keyframes fadeIn{to{opacity:1}}
+.chip{position:absolute;z-index:2;background:#fff;color:var(--ink);border-radius:18px;padding:.8rem 1rem;display:flex;align-items:center;gap:.75rem;font-size:.82rem;box-shadow:0 24px 50px -18px rgba(0,0,0,.55);animation:bob 6s ease-in-out infinite}
+.chip .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:#e8e7fb;color:var(--blue);font-weight:800}
+.chip b{display:block;font-size:.9rem;line-height:1.25}
+.chip small{color:var(--muted)}
+.chip.c1{top:20%;left:2%}
+.chip.c2{bottom:16%;right:4%;animation-delay:-3s;background:var(--ink);color:#fff}
+.chip.c2 .ic{background:rgba(255,255,255,.12);color:var(--sage)}
+.chip.c2 small{color:#b9b8c8}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+/* bento under hero */
+.bento{display:grid;grid-template-columns:1.25fr repeat(4,1fr);gap:12px;margin-top:12px}
+.tile{border-radius:28px;padding:1.6rem 1.6rem 1.5rem;background:var(--light);display:flex;flex-direction:column;justify-content:space-between;min-height:170px;transition:transform .5s var(--ease),background .4s,color .4s}
+.tile:hover{transform:translateY(-6px)}
+.tile .num{font-size:clamp(2.4rem,3.6vw,3.4rem);font-weight:800;letter-spacing:-.05em;line-height:1}
+.tile .num sup{font-size:.45em;color:var(--blue);vertical-align:top;margin-left:2px}
+.tile p{color:var(--muted);font-size:.88rem;line-height:1.4;margin-top:.8rem}
+.tile.dark-t{background:var(--ink);color:#fff}
+.tile.dark-t .num sup{color:var(--blue-l)}
+.tile.dark-t p{color:#b9b8c8}
+.tile.sage-t{background:var(--sage)}
+.tile.sage-t p{color:#3c3f3b}
+.tile.sage-t .num sup{color:var(--blue)}
+.tile.trust{background:#fff;border:1px solid var(--line)}
+.avatars{display:flex}
+.avatars img{width:46px;height:46px;border-radius:50%;border:3px solid #fff;object-fit:cover;margin-left:-12px;background:#ddd}
+.avatars img:first-child{margin-left:0}
+.stars{color:#f5b623;letter-spacing:2px;font-size:.85rem}
+.tile.trust strong{display:block;font-size:1rem;line-height:1.3;margin-top:.3rem}
+.tile.trust .row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+
+/* PARTNERS */
+.partners{padding:70px 0 20px}
+.partners .container{display:grid;grid-template-columns:220px 1fr;gap:2rem;align-items:center}
+.partners p{color:var(--muted);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;line-height:1.5}
+.logos{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.logo-track{display:flex;width:max-content;animation:scroll 30s linear infinite;align-items:center}
+.logo-track img{height:58px;width:auto;margin:0 2.8rem;filter:grayscale(1);opacity:.55;transition:.4s}
+.logo-track img:hover{filter:none;opacity:1}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(46px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* GROWTH – bento */
+.head-row{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.2rem;flex-wrap:wrap}
+.head-row h2{margin-top:1.1rem;max-width:700px}
+.g-bento{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:auto auto;gap:16px}
+.g-card{position:relative;border-radius:32px;overflow:hidden;background:var(--light);display:grid;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.g-card:hover{transform:translateY(-8px);box-shadow:0 40px 70px -35px rgba(27,20,155,.45)}
+.g-card.big{grid-row:1/3;grid-template-rows:1fr auto}
+.g-card.side{grid-template-columns:.9fr 1.1fr}
+.g-img{position:relative;overflow:hidden;background:#fff;min-height:220px}
+.g-card.big .g-img{min-height:360px}
+.g-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
+.g-card:hover .g-img img{transform:scale(1.07)}
+.g-img .n{position:absolute;top:1rem;left:1rem;background:var(--blue);color:#fff;font-weight:800;font-size:.8rem;padding:.4rem .85rem;border-radius:100px}
+.g-body{padding:1.9rem 2rem 2rem;display:flex;flex-direction:column}
+.g-card.big .g-body{padding:2.2rem 2.4rem 2.4rem}
+.g-body h3{font-size:clamp(1.3rem,1.9vw,1.7rem);margin-bottom:.7rem}
+.g-card.big .g-body h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}
+.g-body p{color:var(--muted);font-size:.94rem;flex:1}
+.g-body a{margin-top:1.2rem;font-weight:700;color:var(--blue);display:inline-flex;gap:.5rem;align-items:center}
+.g-body a span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(27,20,155,.08);transition:transform .4s var(--ease),background .4s,color .4s}
+.g-body a:hover span{transform:rotate(-45deg);background:var(--blue);color:#fff}
+
+/* MARQUEE */
+.marquee{background:var(--ink);color:#fff;padding:1.3rem 0;overflow:hidden;border-radius:100px;width:min(1280px,92%);margin:0 auto}
+.track{display:flex;width:max-content;animation:scroll 36s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font-size:clamp(1.3rem,2.4vw,2.1rem);white-space:nowrap;padding:0 1.4rem;display:flex;align-items:center;gap:2.8rem;font-weight:800;text-transform:uppercase;letter-spacing:-.02em}
+.track span::after{content:"♥";font-size:.55em;color:var(--blue-l)}
+.track span:nth-child(even){font-weight:200}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-media{position:relative}
+.about-media .main{border-radius:300px 300px 32px 32px;overflow:hidden;aspect-ratio:4/4.6;background:var(--light)}
+.about-media .main img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.about-media:hover .main img{transform:scale(1.05)}
+.about-media .tag{position:absolute;bottom:28px;right:-28px;background:var(--blue);color:#fff;padding:1.5rem 1.6rem;border-radius:24px;width:240px;box-shadow:0 30px 60px -25px rgba(27,20,155,.8);animation:bob 7s ease-in-out infinite}
+.about-media .tag b{font-size:1.4rem;display:block;line-height:1.2;font-weight:800;letter-spacing:-.02em}
+.about-media .tag small{opacity:.85;font-size:.82rem}
+.about-media .badge{position:absolute;top:8%;left:-34px;width:118px;height:118px}
+.about-media .badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.about-media .badge .h{position:absolute;inset:0;display:grid;place-items:center;font-size:1.6rem;color:var(--blue)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.about h2{margin:1.2rem 0 1.4rem}
+.about p{color:var(--muted);margin-bottom:1rem}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:2rem 0 2.4rem}
+.checks div{display:flex;gap:.7rem;align-items:center;font-weight:700;font-size:.93rem;background:var(--light);padding:.85rem 1rem;border-radius:100px;transition:background .4s,color .4s}
+.checks div:hover{background:var(--blue);color:#fff}
+.checks div::before{content:"✓";width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:.75rem;flex:none;transition:.4s}
+.checks div:hover::before{background:#fff;color:var(--blue)}
+.about-ctas{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+.about-ctas .tel{font-weight:700;color:var(--blue);display:flex;align-items:center;gap:.5rem}
+
+/* SERVICES – grid */
+.services{background:var(--night);color:#fff;border-radius:48px;margin:0 12px;overflow:hidden}
+.services::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(27,20,155,.9),transparent 65%);top:-300px;right:-200px;pointer-events:none}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}
+.svc-card{position:relative;background:#16134a;border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:2.2rem;min-height:340px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .4s,transform .6s var(--ease),background .5s}
+.svc-card::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(90,82,255,.55),transparent 70%);top:var(--my,-200px);left:var(--mx,-200px);transform:translate(-50%,-50%);opacity:0;transition:opacity .4s;pointer-events:none}
+.svc-card:hover::before{opacity:1}
+.svc-card:hover{border-color:rgba(181,187,178,.4);transform:translateY(-8px)}
+.svc-card.feat{background:var(--blue);border-color:var(--blue)}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-start;position:relative}
+.svc-ic{width:58px;height:58px;border-radius:18px;background:var(--blue);display:grid;place-items:center}
+.svc-card.feat .svc-ic{background:rgba(255,255,255,.15)}
+.svc-ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.6}
+.svc-no{font-weight:700;color:var(--sage);font-size:1rem}
+.svc-card h3{font-size:clamp(1.35rem,1.8vw,1.6rem);margin:1.5rem 0 .7rem;position:relative}
+.svc-card p{color:#b9b8c8;font-size:.93rem;position:relative;flex:1}
+.svc-card.feat p{color:#d4d2ff}
+.svc-foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:1.6rem;position:relative;gap:1rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chips span{font-size:.72rem;padding:.35rem .75rem;border-radius:100px;border:1px solid rgba(255,255,255,.16);color:#d9d8e4}
+.svc-link{flex:none;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:800;transition:transform .5s var(--ease),background .4s,color .4s}
+.svc-card:hover .svc-link{transform:rotate(-45deg);background:var(--blue-l);color:#fff}
+.s-foot{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:2.4rem;padding:1.6rem 1.6rem 1.6rem 2rem;border-radius:100px;border:1px solid rgba(255,255,255,.12);position:relative}
+.s-foot p{color:#d9d8e4;font-weight:600}
+
+/* PROCESS – vertical timeline */
+.process-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5rem}
+.process-side{position:sticky;top:130px;align-self:start}
+.process-side h2{margin:1.2rem 0 1.4rem}
+.process-side .btn{margin-top:2rem}
+.tl{position:relative;display:grid;gap:14px}
+.tl::before{content:"";position:absolute;left:35px;top:20px;bottom:20px;width:2px;background:var(--line)}
+.tl .fill{position:absolute;left:35px;top:20px;width:2px;height:0;background:var(--blue);transition:height .2s linear}
+.step{position:relative;display:grid;grid-template-columns:72px 1fr;gap:1.4rem;align-items:start;padding:1.4rem 1.6rem 1.6rem 0;border-radius:26px;transition:background .5s}
+.step .dot{width:72px;height:72px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:1.15rem;color:var(--muted);position:relative;z-index:1;transition:.5s var(--ease)}
+.step.on .dot{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 0 0 8px rgba(27,20,155,.1)}
+.step .s-lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--blue)}
+.step h3{font-size:clamp(1.4rem,2vw,1.8rem);margin:.4rem 0 .6rem}
+.step p{color:var(--muted);max-width:520px}
+.step.on{background:var(--light)}
+
+/* CTA band */
+.cta-band{padding:0 0 120px}
+.cta-card{position:relative;overflow:hidden;background:var(--blue);color:#fff;border-radius:40px;padding:clamp(2.4rem,5vw,4.2rem);display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;isolation:isolate}
+.cta-card h2{font-size:clamp(2rem,3.6vw,3rem)}
+.cta-card p{color:#d4d2ff;margin-top:.9rem;font-size:1.08rem}
+.cta-card .btns{display:flex;gap:.8rem;justify-content:flex-end;flex-wrap:wrap}
+.cta-card .bg-txt{position:absolute;right:-1%;bottom:-.25em;font-size:clamp(6rem,14vw,12rem);line-height:1;font-weight:800;letter-spacing:-.05em;opacity:.07;white-space:nowrap;pointer-events:none;z-index:-1}
+.cta-card .heart{position:absolute;left:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:1px dashed rgba(255,255,255,.25);z-index:-1}
+
+/* TEAM */
+.team{background:var(--light);border-radius:48px;margin:0 12px}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.member{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/4.2;background:#e6e7e5;cursor:pointer}
+.member img{width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform 1.2s var(--ease)}
+.member:hover img{transform:scale(1.06)}
+.member .info{position:absolute;left:1rem;right:1rem;bottom:1rem;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:22px;padding:1.1rem 1.3rem;display:flex;justify-content:space-between;align-items:center;transition:background .5s,color .5s}
+.member:hover .info{background:var(--blue);color:#fff}
+.member .info h3{font-size:1.45rem}
+.member .info small{color:var(--muted);font-weight:600;transition:color .5s}
+.member:hover .info small{color:#d4d2ff}
+.member .info .in{width:46px;height:46px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;transition:.5s var(--ease)}
+.member:hover .info .in{background:#fff;color:var(--blue);transform:rotate(-12deg)}
+.member .info .in svg{width:18px;height:18px;fill:currentColor}
+.team-intro{display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+
+/* TESTIMONIALS */
+.t-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:stretch}
+.t-card{background:var(--light);border-radius:30px;padding:2.3rem;display:flex;flex-direction:column;justify-content:space-between;gap:2rem;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.t-card:hover{transform:translateY(-8px);box-shadow:0 40px 70px -35px rgba(27,20,155,.4)}
+.t-card:first-child{background:var(--blue);color:#fff}
+.t-card:first-child blockquote{font-size:1.22rem}
+.t-card:first-child .q{color:var(--sage)}
+.t-card:first-child .t-person{border-color:rgba(255,255,255,.18)}
+.t-card:first-child small{color:#d4d2ff}
+.t-card .q{font-size:4rem;line-height:.5;color:var(--blue);height:30px;font-weight:800}
+.t-card blockquote{font-size:1.04rem;line-height:1.6;font-weight:500;letter-spacing:-.01em}
+.t-person{display:flex;align-items:center;gap:.9rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.t-person img{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#ddd}
+.t-person b{display:block}
+.t-person small{color:var(--muted)}
+.t-person .stars{margin-left:auto}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:5rem}
+.faq-side{position:sticky;top:130px;align-self:start}
+.faq-side h2{margin:1.2rem 0 1.4rem}
+.faq-side .card{margin-top:2.2rem;background:var(--ink);color:#fff;border-radius:30px;overflow:hidden;display:grid;grid-template-columns:130px 1fr}
+.faq-side .card img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.faq-side .card .in{padding:1.6rem 1.6rem 1.7rem}
+.faq-side .card h4{font-size:1.25rem;margin-bottom:.4rem}
+.faq-side .card p{color:#b9b8c8;font-size:.88rem;margin-bottom:1.1rem}
+.faq-side .card .btn{padding:.7rem 1rem .7rem 1.2rem;font-size:.86rem}
+.faq-side .card a.tel{display:block;font-weight:700;margin-top:.9rem;color:var(--sage);font-size:.9rem}
+.acc{border-radius:24px;background:var(--light);margin-bottom:10px;padding:0 1.6rem;transition:background .4s}
+.acc.open{background:#fff;box-shadow:0 20px 50px -30px rgba(27,20,155,.4);outline:1px solid rgba(27,20,155,.12)}
+.acc button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:2rem;padding:1.45rem 0;text-align:left;font-size:clamp(1.05rem,1.6vw,1.25rem);font-weight:700;letter-spacing:-.02em;transition:color .3s}
+.acc button:hover{color:var(--blue)}
+.acc .pm{flex:none;width:42px;height:42px;border-radius:50%;background:#fff;position:relative;transition:.5s var(--ease)}
+.acc .pm::before,.acc .pm::after{content:"";position:absolute;top:50%;left:50%;width:14px;height:1.8px;background:currentColor;transform:translate(-50%,-50%);transition:.5s var(--ease)}
+.acc .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc.open .pm{background:var(--blue);color:#fff;transform:rotate(180deg)}
+.acc.open .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.acc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.acc.open .body{grid-template-rows:1fr}
+.acc .body > div{overflow:hidden}
+.acc .body p{color:var(--muted);padding-bottom:1.5rem;max-width:640px}
+
+/* FUNNEL */
+.funnel{background:var(--night);color:#fff;overflow:hidden;border-radius:48px 48px 0 0;margin:0 12px}
+.funnel::before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(27,20,155,.9),transparent 65%);top:-260px;left:-220px;pointer-events:none}
+.funnel-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5rem;align-items:start;position:relative}
+.funnel h2{margin:1.2rem 0 1.4rem}
+.perks{list-style:none;margin-top:2rem;display:grid;gap:.8rem}
+.perks li{display:flex;gap:.9rem;align-items:center;color:#e3e2ee;font-weight:600}
+.perks li::before{content:"✓";width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:.8rem;flex:none}
+.contact-mini{margin-top:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-mini a{display:block;padding:1rem 1.2rem;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:.4s var(--ease)}
+.contact-mini a:hover{background:var(--blue);border-color:var(--blue)}
+.contact-mini small{display:block;color:var(--sage);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.contact-mini b{display:block;font-size:.92rem;margin-top:.2rem;word-break:break-all}
+.fbox{background:#fff;color:var(--ink);border-radius:34px;padding:2.6rem;box-shadow:0 50px 100px -40px rgba(0,0,0,.7);position:relative;overflow:hidden}
+.f-steps{display:flex;gap:.5rem;margin-bottom:2.2rem}
+.f-steps i{flex:1;height:6px;border-radius:6px;background:#ebebf3;position:relative;overflow:hidden}
+.f-steps i::after{content:"";position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.f-steps i.done::after{transform:scaleX(1)}
+.f-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:.7rem;font-weight:700}
+.f-meta #fPct{background:rgba(27,20,155,.08);color:var(--blue);padding:.25rem .7rem;border-radius:100px}
+.f-panel{display:none}
+.f-panel.active{display:block;animation:slideIn .6s var(--ease)}
+@keyframes slideIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+.f-panel h3{font-size:1.85rem;margin-bottom:.5rem}
+.f-panel > p{color:var(--muted);margin-bottom:1.8rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;gap:.9rem;padding:1rem 1.1rem;border:1.5px solid var(--line);border-radius:18px;cursor:pointer;background:#fff;transition:.35s var(--ease);font-weight:700;font-size:.93rem;height:100%}
+.opt label .e{font-size:1.2rem;width:42px;height:42px;border-radius:50%;background:var(--light);display:grid;place-items:center;flex:none;transition:.35s}
+.opt label:hover{border-color:var(--blue);transform:translateY(-2px)}
+.opt input:checked + label{border-color:var(--blue);background:#f3f2ff;box-shadow:0 0 0 4px rgba(27,20,155,.1)}
+.opt input:checked + label .e{background:var(--blue)}
+.opt input:focus-visible + label{outline:2px solid var(--blue);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fields .full{grid-column:1/-1}
+.field label{display:block;font-size:.8rem;font-weight:700;margin-bottom:.4rem}
+.field input,.field textarea{width:100%;padding:.95rem 1.1rem;border-radius:16px;border:1.5px solid var(--line);background:var(--light);font:inherit;transition:.3s;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(27,20,155,.1)}
+.field.err input{border-color:#d12b2b}
+.consent{display:flex;gap:.7rem;align-items:flex-start;font-size:.82rem;color:var(--muted);margin-top:1rem}
+.consent input{margin-top:.25rem;accent-color:var(--blue)}
+.consent a{text-decoration:underline}
+.f-nav{display:flex;justify-content:space-between;align-items:center;margin-top:2rem}
+.f-back{font-weight:700;color:var(--muted);transition:color .3s}
+.f-back:hover{color:var(--ink)}
+.f-back[hidden]{visibility:hidden;display:block}
+.f-note{font-size:.84rem;color:#d12b2b;margin-top:1rem;min-height:1.2em}
+.success{text-align:center;padding:2rem 0}
+.success .tick{width:90px;height:90px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;margin:0 auto 1.6rem;font-size:2.4rem;animation:pop .7s var(--ease)}
+@keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.success h3{font-size:2rem;margin-bottom:.8rem}
+.success p{color:var(--muted);max-width:420px;margin:0 auto 1.6rem}
+
+/* FOOTER */
+footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;border-radius:0 0 48px 48px}
+.f-big{font-size:clamp(3rem,11vw,10rem);line-height:1;text-align:center;padding:5rem 0 4rem;font-weight:800;letter-spacing:-.06em}
+.f-big em{color:var(--blue-l);font-style:normal;font-weight:200}
+.f-big a{display:inline-block;transition:transform .6s var(--ease)}
+.f-big a:hover{transform:skewX(-6deg)}
+.f-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:3rem;padding:3rem 0;border-top:1px solid rgba(255,255,255,.1)}
+.f-logo{display:inline-block;background:#fff;border-radius:20px;padding:.5rem 1rem}
+.f-logo img{height:64px;width:auto}
+.f-cols p{color:#9c9ba8;font-size:.92rem;margin-top:1.2rem;max-width:300px}
+.f-cols h5{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:1.2rem;font-weight:700}
+.f-cols ul{list-style:none;display:grid;gap:.7rem}
+.f-cols ul a{color:#e3e2ee;font-size:.94rem;transition:color .3s,padding .4s var(--ease)}
+.f-cols ul a:hover{color:var(--blue-l);padding-left:6px}
+.socials{display:flex;gap:.6rem;margin-top:1.6rem}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;transition:.4s var(--ease)}
+.socials a:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-4px)}
+.socials svg{width:18px;height:18px;fill:currentColor}
+.f-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.1);font-size:.84rem;color:#8a8996}
+.f-bottom div{display:flex;gap:1.4rem;flex-wrap:wrap}
+.f-bottom a:hover{color:#fff}
+
+/* floating CTA */
+.fab{position:fixed;right:24px;bottom:24px;z-index:80;display:flex;align-items:center;gap:.6rem;background:var(--blue);color:#fff;padding:.9rem 1.3rem;border-radius:100px;font-weight:700;font-size:.9rem;box-shadow:0 20px 40px -15px rgba(27,20,155,.8);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab .pulse{width:10px;height:10px;border-radius:50%;background:#fff;position:relative}
+.fab .pulse::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #fff;animation:ping 1.6s infinite}
+@keyframes ping{from{transform:scale(.6);opacity:1}to{transform:scale(1.8);opacity:0}}
+
+/* RESPONSIVE */
+@media (max-width:1150px){
+  .nav ul a{padding:.55rem .75rem}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .bento .trust{grid-column:1/-1}
+  .s-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:1024px){
+  .nav ul,.nav .btn{display:none}
+  .burger{display:block}
+  .topbar .mid{display:none}
+  .hero-panel{grid-template-columns:1fr;min-height:0}
+  .hero-media{height:480px}
+  .about-grid,.process-grid,.faq-grid,.funnel-grid,.cta-card,.partners .container{grid-template-columns:1fr;gap:3rem}
+  .partners .container{gap:1.2rem}
+  .partners p{text-align:center}
+  .process-side,.faq-side{position:relative;top:0}
+  .g-bento{grid-template-columns:1fr}
+  .g-card.big{grid-row:auto}
+  .t-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .f-cols{grid-template-columns:1fr 1fr}
+  .about-media{max-width:560px}
+  .about-media .tag{right:10px}
+  .about-media .badge{left:6px}
+  .cta-card .btns{justify-content:flex-start}
+}
+@media (max-width:640px){
+  .pad{padding:84px 0}
+  .topbar .l{gap:1rem}.topbar .l a span{display:none}
+  .nav .logo img{height:42px}
+  .hero-panel{border-radius:30px}
+  .hero-copy{padding:2.2rem 1.4rem 1rem}
+  .hero h1{font-size:clamp(2.1rem,9.6vw,2.7rem)}
+  .hero-media{height:380px}
+  .chip{font-size:.74rem;padding:.6rem .75rem}
+  .chip .ic{width:32px;height:32px}
+  .chip.c1{top:10%;left:3%}.chip.c2{right:3%;bottom:10%}
+  .bento{grid-template-columns:1fr 1fr;gap:10px}
+  .tile{min-height:140px;padding:1.2rem;border-radius:22px}
+  .g-card.side{grid-template-columns:1fr}
+  .opts,.fields,.checks,.team-grid,.s-grid,.contact-mini{grid-template-columns:1fr}
+  .fbox{padding:1.7rem}
+  .svc-card{padding:1.8rem;min-height:auto}
+  .services,.team,.funnel,footer{margin-left:6px;margin-right:6px;border-radius:32px}
+  .funnel{border-radius:32px 32px 0 0}
+  footer{border-radius:0 0 32px 32px}
+  .f-cols{grid-template-columns:1fr}
+  .s-foot{border-radius:26px}
+  .step{grid-template-columns:56px 1fr;gap:1rem;padding-right:1rem}
+  .step .dot{width:56px;height:56px;font-size:1rem}
+  .tl::before,.tl .fill{left:27px}
+  .faq-side .card{grid-template-columns:1fr}
+  .faq-side .card img{height:170px}
+  .acc{padding:0 1.1rem}
+  .marquee{border-radius:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ============ TOP BAR ============ -->
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container">
+    <div class="l">
+      <a href="mailto:recruiting@heart-impulse.ch"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.4-8-5.4zM5.2 7l6.8 4.6L18.8 7H5.2z"/></svg><span>recruiting@heart-impulse.ch</span></a>
+      <a href="tel:+41796394882"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>+41 (0) 79 639 48 82</span></a>
+    </div>
+    <span class="mid">Social Media &amp; Recruiting Agentur · Schweiz</span>
+    <div class="r">
+      <a href="https://www.instagram.com/heart_impulse_ra_25" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C3.6 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61572715700240" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6c0-.8.2-1.3 1.4-1.3H17V1.2C16.7 1.1 15.6 1 14.4 1 11.8 1 10 2.6 10 5.5V8H7v3.6h3V23h4V11.6h3.1l.5-3.6H14z"/></svg></a>
+      <a href="https://www.linkedin.com/in/fabian-sifringer-jasmin-falk-a3abb2361" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<div class="nav-wrap" id="navWrap">
+<nav class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="Heart Impulse Startseite">
+    <img src="https://heart-impulse.ch/wp-content/uploads/2023/04/HeartImpulse-logo.webp" alt="Heart Impulse Logo">
+  </a>
+  <ul>
+    <li><a href="#top">Startseite</a></li>
+    <li><a href="#ueber-uns">Über uns</a></li>
+    <li><a href="#leistungen">Leistungen</a></li>
+    <li><a href="#ablauf">Ablauf</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#kontakt" class="btn btn-primary">Erstgespräch vereinbaren <span class="arr">→</span></a>
+  <button class="burger" id="burger" aria-label="Menü öffnen"><span></span><span></span></button>
+</nav>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#top">Startseite</a>
+  <a href="#ueber-uns">Über uns</a>
+  <a href="#leistungen">Leistungen</a>
+  <a href="#ablauf">Ablauf</a>
+  <a href="#team">Team</a>
+  <a href="#faq">FAQ</a>
+  <a href="#kontakt" style="color:var(--sage)">Kontakt →</a>
+</div>
+
+<!-- ============ 1. HERO ============ -->
+<header class="hero" id="top">
+  <div class="container">
+    <div class="hero-panel on-blue">
+      <div class="grid-lines"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">Neue Kunden. Starke Marke. Qualifizierte Mitarbeitende.</span>
+        <h1>
+          <span class="line"><span>Social-Media gezielt</span></span>
+          <span class="line"><span>nutzen für</span></span>
+          <span class="line"><span class="rotator" id="rotator">
+            <span class="on">Kundengewinnung.</span>
+            <span>Recruiting.</span>
+            <span>Employer Branding.</span>
+            <span>Ihre Marke.</span>
+          </span></span>
+        </h1>
+        <p class="lead">Wir entwickeln individuelle Social-Media-Strategien, die Vertrauen schaffen, Ihre Marke stärken und qualifizierte Anfragen generieren. Strukturiert, transparent und konsequent auf Ihre Ziele ausgerichtet.</p>
+        <div class="hero-ctas">
+          <a href="#kontakt" class="btn btn-white magnetic">Kostenlose Beratung anfragen <span class="arr">→</span></a>
+          <a href="#leistungen" class="btn btn-ghost magnetic">Unsere Leistungen <span class="arr">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="arch"></div>
+        <img class="people" id="heroPeople" src="https://heart-impulse.ch/wp-content/uploads/2026/05/Croped-1536x1337.webp" alt="Fabian Sifringer und Jasmin Falk – Geschäftsführung Heart Impulse">
+        <div class="chip c1"><span class="ic">♥</span><div><b>Mit Herzblut</b><small>Persönlich betreut</small></div></div>
+        <div class="chip c2"><span class="ic">↗</span><div><b>Messbare Resultate</b><small>Strategie statt Zufall</small></div></div>
+      </div>
+    </div>
+
+    <!-- NOTE: Replace these placeholder numbers with your client's real figures (data-to). -->
+    <div class="bento">
+      <div class="tile trust reveal">
+        <div class="row"><div class="avatars">
+          <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/2-1.png" alt="Natalie Rohrer">
+          <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/3-1.png" alt="Dominik Küng">
+          <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/1-1.png" alt="Jonathan Chavannes">
+        </div><span class="stars">★★★★★</span></div>
+        <div><strong>Zufriedene Kunden in der ganzen Schweiz</strong><p style="margin-top:.3rem">Kompetenz, Engagement &amp; Herzblut</p></div>
+      </div>
+      <div class="tile dark-t reveal d1"><div class="num"><span class="count" data-to="48">0</span><sup>h</sup></div><p>Stunden bis zur ersten Bewerbung</p></div>
+      <div class="tile reveal d2"><div class="num"><span class="count" data-to="3">0</span><sup>×</sup></div><p>effektiver als eine Stellenanzeige</p></div>
+      <div class="tile sage-t reveal d3"><div class="num"><span class="count" data-to="60">0</span><sup>%</sup></div><p>günstiger als ein Headhunter</p></div>
+      <div class="tile reveal d3"><div class="num"><span class="count" data-to="98">0</span><sup>%</sup></div><p>Kundenzufriedenheit</p></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PARTNERS ============ -->
+<div class="partners">
+  <div class="container">
+    <p>Unsere vertrauens&shy;würdigen Partner</p>
+    <div class="logos">
+      <div class="logo-track">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/52.webp" alt="Partner">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/54.webp" alt="Partner">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/53.webp" alt="Partner">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/cropped-cropped-Chavannes-Consulting-Logo-600-_-150-px-1-removebg-preview-1.webp" alt="Chavannes Consulting">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/dreamlife-logo.webp" alt="Dreamlife">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/52.webp" alt="" aria-hidden="true">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/54.webp" alt="" aria-hidden="true">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/53.webp" alt="" aria-hidden="true">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/cropped-cropped-Chavannes-Consulting-Logo-600-_-150-px-1-removebg-preview-1.webp" alt="" aria-hidden="true">
+      <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/dreamlife-logo.webp" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 2. GROWTH ============ -->
+<section class="pad" id="wachstum">
+  <div class="container">
+    <div class="head-row">
+      <div>
+        <span class="eyebrow reveal">Das übernehmen wir für Sie</span>
+        <h2 class="reveal d1">Social-Media als <em class="it">Wachstumsmotor</em></h2>
+      </div>
+      <p class="lead reveal d2">Drei Säulen, die zusammen aus Reichweite messbare Ergebnisse machen: neue Kunden und passende Mitarbeitende.</p>
+    </div>
+    <div class="g-bento">
+<article class="g-card big reveal">
+        <div class="g-img"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/1heartt.webp" alt="Team bei der Strategieentwicklung"><span class="n">01</span></div>
+        <div class="g-body">
+          <h3>Social-Media-Strategie &amp; Positionierung</h3>
+          <p>Wir entwickeln eine klare Social-Media-Strategie, die zu Ihrem Unternehmen passt. Sie umfasst die Positionierung, die Zielgruppenansprache sowie die inhaltliche Ausrichtung und ist strukturiert, nachvollziehbar und mit klarem Fokus auf Wirkung aufgebaut.</p>
+          <a href="https://heart-impulse.ch/strategie-positionierung/">Mehr erfahren <span>→</span></a>
+        </div>
+      </article>
+<article class="g-card side reveal d1">
+        <div class="g-img"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/2.webp" alt="Team bei der Content-Planung"><span class="n">02</span></div>
+        <div class="g-body">
+          <h3>Social-Media-Betreuung &amp; Content</h3>
+          <p>Wir übernehmen die laufende Betreuung Ihrer Social-Media-Kanäle. Dazu gehören die Redaktionsplanung, die Content-Erstellung sowie die Veröffentlichung. Alle Massnahmen sind professionell und strategisch auf Ihre Unternehmensziele abgestimmt.</p>
+          <a href="https://heart-impulse.ch/social-media-betreuung-management/">Mehr erfahren <span>→</span></a>
+        </div>
+      </article>
+<article class="g-card side reveal d2">
+        <div class="g-img"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/3.webp" alt="Team im Recruiting-Gespräch"><span class="n">03</span></div>
+        <div class="g-body">
+          <h3>Recruiting &amp; Neukundengewinnung über Social-Media</h3>
+          <p>Wir setzen Social-Media gezielt ein und unterstützen Sie bei der Gewinnung qualifizierter Mitarbeitender sowie neuer Kunden durch klare Botschaften, strukturierte Prozesse und messbare Ergebnisse.</p>
+          <a href="https://heart-impulse.ch/social-recruiting/">Mehr erfahren <span>→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Strategie &amp; Positionierung</span><span>Social Recruiting</span><span>Content &amp; Kampagnen</span><span>Employer Branding</span><span>Talent-Sourcing</span><span>Lead-Generierung</span>
+    <span>Strategie &amp; Positionierung</span><span>Social Recruiting</span><span>Content &amp; Kampagnen</span><span>Employer Branding</span><span>Talent-Sourcing</span><span>Lead-Generierung</span>
+  </div>
+</div>
+
+<!-- ============ 3. ABOUT ============ -->
+<section class="about pad" id="ueber-uns">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="main"><img src="https://heart-impulse.ch/wp-content/uploads/2026/06/Nummer-4-2048x1365-1-1536x966.png" alt="Fabian Sifringer und Jasmin Falk"></div>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#fff"/><defs><path id="bc" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs><text fill="#1b149b" font-family="Manrope, sans-serif" font-size="10.5" font-weight="800" letter-spacing="3.2"><textPath href="#bc">HEART IMPULSE · MIT HERZBLUT · </textPath></text></svg>
+        <span class="h">♥</span>
+      </div>
+      <div class="tag"><b>Mit System statt Zufall.</b><small>Ihr Partner für Social-Media in der Schweiz</small></div>
+    </div>
+    <div>
+        <span class="eyebrow reveal">Willkommen bei der Heart Impulse RA</span>
+        <h2 class="reveal d1">Social-Media mit <em class="it">System</em> statt Zufall!</h2>
+        <p class="reveal d2">Erfolgreiche Social-Media-Präsenz entsteht nicht durch sporadische Beiträge, sondern durch klare Prozesse, konsistente Inhalte und eine saubere Strategie.</p>
+        <p class="reveal d2">Nur durch strukturierte Planung, regelmässige Optimierung und gezielte Massnahmen entstehen nachhaltige Sichtbarkeit, Vertrauen und kontinuierliche Anfragen. So wird Social-Media zu einem echten Wachstumskanal für Ihr Unternehmen.</p>
+        <div class="checks reveal d3">
+          <div>Klare Markenpositionierung</div>
+          <div>Zielgerichtete Content-Strategie</div>
+          <div>Planbare Neukundengewinnung</div>
+          <div>Nachhaltige Sichtbarkeit</div>
+        </div>
+        <div class="about-ctas reveal d3">
+          <a href="#kontakt" class="btn btn-primary magnetic">Erstgespräch vereinbaren <span class="arr">→</span></a>
+          <a href="tel:+41796394882" class="tel">☎ +41 (0) 79 639 48 82</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. SERVICES ============ -->
+<section class="services pad dark" id="leistungen">
+  <div class="container">
+    <div class="head-row">
+      <div>
+        <span class="eyebrow">Unsere Leistungen</span>
+        <h2>Social-Media <em class="it">professionell</em> geführt.</h2>
+      </div>
+      <p class="lead">Wir führen Ihre Social-Media-Kanäle professionell und sorgen dafür, dass Ihre Online-Präsenz messbare Resultate erzielt.</p>
+    </div>
+    <div class="s-grid">
+<article class="svc-card reveal" data-i="01">
+        <div>
+          <div class="svc-top"><div class="svc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><span class="svc-no">01</span></div>
+          <h3>Strategie &amp; Positionierung</h3>
+          <p>Klare Planung für mehr Sichtbarkeit, passende Zielgruppen und nachhaltiges Wachstum. Wir definieren Positionierung, Zielgruppenansprache und die inhaltliche Richtung Ihrer Kanäle.</p>
+        </div>
+        <div class="svc-foot"><div class="chips"><span>Analyse</span><span>Zielgruppen</span><span>Content-Richtung</span></div><a href="https://heart-impulse.ch/strategie-positionierung/" class="svc-link" aria-label="Mehr erfahren">→</a></div>
+      </article>
+<article class="svc-card reveal d1" data-i="02">
+        <div>
+          <div class="svc-top"><div class="svc-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><span class="svc-no">02</span></div>
+          <h3>Social-Media-Betreuung &amp; Management</h3>
+          <p>Regelmässige Inhalte und strukturierte Veröffentlichung für einen starken Auftritt. Redaktionsplanung, Content-Erstellung und Publishing aus einer Hand – damit Sie sich aufs Kerngeschäft konzentrieren.</p>
+        </div>
+        <div class="svc-foot"><div class="chips"><span>Redaktionsplan</span><span>Publishing</span><span>Community</span></div><a href="https://heart-impulse.ch/social-media-betreuung-management/" class="svc-link" aria-label="Mehr erfahren">→</a></div>
+      </article>
+<article class="svc-card reveal d2" data-i="03">
+        <div>
+          <div class="svc-top"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/></svg></div><span class="svc-no">03</span></div>
+          <h3>Content &amp; Kampagnen</h3>
+          <p>Gezielte Inhalte und Kampagnen zur Steigerung von Reichweite und zum Aufbau von Vertrauen. Von Reels über Bildserien bis zu bezahlten Anzeigen – abgestimmt auf Ihre Ziele.</p>
+        </div>
+        <div class="svc-foot"><div class="chips"><span>Reels</span><span>Ads</span><span>Storytelling</span></div><a href="https://heart-impulse.ch/content-kampagnen/" class="svc-link" aria-label="Mehr erfahren">→</a></div>
+      </article>
+<article class="svc-card reveal feat" data-i="04">
+        <div>
+          <div class="svc-top"><div class="svc-ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7"/><path d="M17 11l2 2 4-4"/></svg></div><span class="svc-no">04</span></div>
+          <h3>Social Recruiting</h3>
+          <p>Effiziente Mitarbeitergewinnung über soziale Netzwerke mit messbaren Ergebnissen und Performance. Wir erreichen aktiv Suchende und Fachkräfte, die offen für neue Perspektiven sind.</p>
+        </div>
+        <div class="svc-foot"><div class="chips"><span>Instagram</span><span>Facebook</span><span>Fachkräfte</span></div><a href="https://heart-impulse.ch/social-recruiting/" class="svc-link" aria-label="Mehr erfahren">→</a></div>
+      </article>
+<article class="svc-card reveal d1" data-i="05">
+        <div>
+          <div class="svc-top"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></div><span class="svc-no">05</span></div>
+          <h3>Talent-Sourcing &amp; Lead-Generierung</h3>
+          <p>Wir gewinnen Bewerber über Social-Media und liefern qualifizierte Leads an Ihr Team – vorab gefiltert durch gezielte Qualifikationsfragen.</p>
+        </div>
+        <div class="svc-foot"><div class="chips"><span>Vorqualifizierung</span><span>Leads</span><span>Übergabe</span></div><a href="https://heart-impulse.ch/talent-sourcing-lead-generierung/" class="svc-link" aria-label="Mehr erfahren">→</a></div>
+      </article>
+<article class="svc-card reveal d2" data-i="06">
+        <div>
+          <div class="svc-top"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div><span class="svc-no">06</span></div>
+          <h3>Employer Branding</h3>
+          <p>Stärkung Ihrer Marke für eine attraktive und professionelle Positionierung am Arbeitsmarkt – damit die besten Talente Sie finden und bleiben wollen.</p>
+        </div>
+        <div class="svc-foot"><div class="chips"><span>Arbeitgebermarke</span><span>Kultur</span><span>Vertrauen</span></div><a href="https://heart-impulse.ch/employer-branding/" class="svc-link" aria-label="Mehr erfahren">→</a></div>
+      </article>
+    </div>
+    <div class="s-foot">
+      <p>Nicht sicher, welche Leistung passt? Wir beraten Sie kostenlos.</p>
+      <a href="#kontakt" class="btn btn-primary magnetic">Kostenlose Beratung anfragen <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. PROCESS ============ -->
+<section class="pad" id="ablauf">
+  <div class="container process-grid">
+    <div class="process-side">
+      <span class="eyebrow">So arbeiten wir</span>
+      <h2>Vom Erstgespräch zur <em class="it">ersten Bewerbung.</em></h2>
+      <p class="lead">Ein klarer, transparenter Ablauf – Sie liefern die Basis, wir kümmern uns um den Rest.</p>
+      <a href="#kontakt" class="btn btn-primary magnetic">Erstgespräch vereinbaren <span class="arr">→</span></a>
+    </div>
+    <div class="tl" id="tl">
+      <span class="fill" id="tlFill"></span>
+        <div class="step reveal"><span class="dot">01</span><div><span class="s-lab">Schritt 01</span><h3>Strategiegespräch</h3><p>Im kostenlosen Erstgespräch lernen wir Ihr Unternehmen, Ihre Ziele und Ihre Zielgruppe kennen – und zeigen, was möglich ist.</p></div></div>
+        <div class="step reveal"><span class="dot">02</span><div><span class="s-lab">Schritt 02</span><h3>Basis liefern</h3><p>Sie stellen uns lediglich grundlegende Informationen zur Verfügung: Logo, Fotos und Stellenanforderungen. Mehr braucht es nicht.</p></div></div>
+        <div class="step reveal"><span class="dot">03</span><div><span class="s-lab">Schritt 03</span><h3>Kampagne &amp; Content</h3><p>Wir übernehmen den gesamten technischen und kreativen Aufbau Ihrer Kampagne auf Instagram und Facebook.</p></div></div>
+        <div class="step reveal"><span class="dot">04</span><div><span class="s-lab">Schritt 04</span><h3>Qualifizieren</h3><p>Mit gezielten Qualifikationsfragen erhalten Sie ausschliesslich Bewerbungen, die fachlich und menschlich zu Ihrem Profil passen.</p></div></div>
+        <div class="step reveal"><span class="dot">05</span><div><span class="s-lab">Schritt 05</span><h3>Laufende Optimierung</h3><p>Von der Kampagnenstruktur bis zur laufenden Optimierung – wir messen, verbessern und halten Sie transparent auf dem Laufenden.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-card on-blue">
+      <span class="heart"></span>
+      <div class="bg-txt">Heart Impulse</div>
+      <div>
+        <h2 class="reveal">Bereit für den nächsten Schritt?</h2>
+        <p class="reveal d1">Starten Sie jetzt mit einer professionellen Social-Media-Präsenz.</p>
+      </div>
+      <div class="btns reveal d2">
+        <a href="#kontakt" class="btn btn-white magnetic">Erstgespräch vereinbaren <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. TEAM ============ -->
+<section class="team pad" id="team">
+  <div class="container">
+    <div class="head-row">
+      <div>
+        <span class="eyebrow reveal">Das sind wir</span>
+        <h2 class="reveal d1">Unser erfahrenes Team für Ihren <em class="it">Erfolg</em></h2>
+      </div>
+      <p class="lead reveal d2">Jeder bringt individuell seine Stärken auf ausgewählten Feldern ein, damit Sie den bestmöglichen Erfolg erzielen können.</p>
+    </div>
+    <div class="team-grid">
+      <a class="member reveal" href="https://www.linkedin.com/in/fabian-sifringer-jasmin-falk-a3abb2361" target="_blank" rel="noopener">
+        <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/ff-1536x1024.webp" alt="Fabian Sifringer">
+        <div class="info"><div><h3>Fabian Sifringer</h3><small>Geschäftsführer</small></div><span class="in"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></span></div>
+      </a>
+      <a class="member reveal d1" href="https://www.linkedin.com/in/fabian-sifringer-jasmin-falk-a3abb2361" target="_blank" rel="noopener">
+        <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/gg.webp" alt="Jasmin Falk">
+        <div class="info"><div><h3>Jasmin Falk</h3><small>Geschäftsführerin</small></div><span class="in"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. TESTIMONIALS ============ -->
+<section class="pad" id="stimmen">
+  <div class="container">
+    <div class="head-row">
+      <div>
+        <span class="eyebrow reveal">Erfahrungen aus der Zusammenarbeit</span>
+        <h2 class="reveal d1">Warum sich Unternehmen für die Zusammenarbeit mit uns <em class="it">entscheiden</em></h2>
+      </div>
+      <a href="#kontakt" class="btn btn-ghost reveal d2 magnetic">Jetzt Teil davon werden <span class="arr">→</span></a>
+    </div>
+    <div class="t-grid">
+      <div class="t-card reveal">
+        <div><div class="q">“</div><blockquote>Die Heart Impulse Recruiting Agentur überzeugt nicht nur durch Kompetenz, sondern vor allem durch echtes Engagement und Herzblut im Recruiting-Prozess. Wir haben uns jederzeit bestens betreut gefühlt und schätzen die transparente, partnerschaftliche Zusammenarbeit sehr. Eine klare Empfehlung für alle, die Wert auf Qualität und Persönlichkeit legen.</blockquote></div>
+        <div class="t-person"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/3-1.png" alt="Dominik Küng"><div><b>Dominik Küng</b><small>Böller AG</small></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="t-card reveal d1">
+        <div><div class="q">“</div><blockquote>Die Zusammenarbeit mit Fabian und Jasmin war von Anfang an super angenehm und professionell. Man merkt sofort, dass hier echte Recruiting-Kompetenz dahintersteckt. Die Kommunikation ist klar, schnell und lösungsorientiert. Ich kann die Zusammenarbeit jederzeit weiterempfehlen.</blockquote></div>
+        <div class="t-person"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/1-1.png" alt="Jonathan Chavannes"><div><b>Jonathan Chavannes</b><small>Chavannes Consulting</small></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="t-card reveal d2">
+        <div><div class="q">“</div><blockquote>Das hohe Mass an Engagement, der motivierte und angenehme Umgang sowie die verlässliche Einhaltung der Deadlines wurden von unserer Seite sehr positiv wahrgenommen.</blockquote></div>
+        <div class="t-person"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/2-1.png" alt="Natalie Rohrer"><div><b>Natalie Rohrer</b><small>Alpnach Schränke AG</small></div><span class="stars">★★★★★</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. FAQ ============ -->
+<section class="pad" id="faq" style="padding-top:0">
+  <div class="container faq-grid">
+    <div class="faq-side">
+      <span class="eyebrow">Häufige Fragen</span>
+      <h2>Antworten auf Ihre wichtigsten <em class="it">Fragen</em></h2>
+      <div class="card">
+        <img src="https://heart-impulse.ch/wp-content/uploads/2026/05/WhatsApp-Bild-2025-09-04-um-06.40.24_4d9267ca-Fabian-Sifringer1.webp" alt="Fabian Sifringer">
+        <div class="in">
+          <h4>Noch Fragen offen?</h4>
+          <p>Sprechen Sie direkt mit Fabian oder Jasmin – unverbindlich und kostenlos.</p>
+          <a href="https://calendly.com/recruiting-heart-impulse/recruiting-marketing-erstgespraech" target="_blank" rel="noopener" class="btn btn-primary">Termin buchen <span class="arr">→</span></a>
+          <a href="tel:+41796394882" class="tel">+41 (0) 79 639 48 82</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="acc open">
+        <button aria-expanded="true">Wie schnell bekomme ich Bewerbungen durch Ihre Methode?<span class="pm"></span></button>
+        <div class="body"><div><p>Bereits innerhalb kürzester Zeit generieren wir in der Regel die ersten qualifizierten Bewerbungen. Unsere Social-Recruiting-Kampagnen sind darauf ausgelegt, schnell Reichweite aufzubauen und gezielt passende Fachkräfte dort anzusprechen, wo sie sich täglich aufhalten: auf Social Media.</p></div></div>
+      </div>
+      <div class="acc">
+        <button aria-expanded="false">Wie unterscheidet sich Ihre Strategie von klassischen Stellenportalen oder Personalvermittlern?<span class="pm"></span></button>
+        <div class="body"><div><p>Wir sprechen nicht nur aktiv suchende Fachkräfte an, sondern auch qualifizierte Fachkräfte, die aktuell beschäftigt und offen für neue Perspektiven sind. Durch gezielte Kampagnen auf Instagram und Facebook platzieren wir Ihre Arbeitgebermarke direkt im Alltag Ihrer Zielgruppe, schneller, messbarer und effizienter als traditionelle Methoden.</p></div></div>
+      </div>
+      <div class="acc">
+        <button aria-expanded="false">Was kostet die Zusammenarbeit und gibt es eine Erfolgsgarantie?<span class="pm"></span></button>
+        <div class="body"><div><p>Unsere Leistungen werden individuell auf Ihr Unternehmen abgestimmt. Sie erhalten ein transparentes Preismodell ohne versteckte Kosten. Unser Ansatz ist performanceorientiert. Sie investieren in messbare Ergebnisse und nicht in leere Versprechen.</p></div></div>
+      </div>
+      <div class="acc">
+        <button aria-expanded="false">Wie stellen Sie sicher, dass die Bewerber zu meinem Unternehmen passen?<span class="pm"></span></button>
+        <div class="body"><div><p>Bereits im Bewerbungsprozess arbeiten wir mit gezielten Qualifikationsfragen. So erhalten Sie ausschliesslich Bewerbungen, die fachlich und menschlich zu Ihrem Anforderungsprofil passen.</p></div></div>
+      </div>
+      <div class="acc">
+        <button aria-expanded="false">Wie läuft die Zusammenarbeit konkret ab?<span class="pm"></span></button>
+        <div class="body"><div><p>Nach einem kurzen Strategiegespräch übernehmen wir den gesamten technischen und kreativen Aufbau Ihrer Kampagne. Sie stellen uns lediglich grundlegende Informationen zur Verfügung (Logo, Fotos, Stellenanforderungen). Wir kümmern uns um den Rest, von der Kampagnenstruktur bis zur laufenden Optimierung.</p></div></div>
+      </div>
+      <div class="acc">
+        <button aria-expanded="false">Auf welchen Plattformen sind Sie aktiv?<span class="pm"></span></button>
+        <div class="body"><div><p>Unser Fokus liegt auf Instagram und Facebook, wo wir Reichweite besonders effizient aufbauen. Je nach Zielgruppe und Ziel ergänzen wir die Strategie mit LinkedIn – etwa für B2B-Kundengewinnung oder spezialisierte Fachkräfte.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. FUNNEL ============ -->
+<section class="funnel pad dark" id="kontakt">
+  <div class="container funnel-grid">
+    <div>
+      <span class="eyebrow">Bereit für Ihren nächsten Wachstumsschritt?</span>
+      <h2>Lassen Sie uns gemeinsam <em class="it">durchstarten.</em></h2>
+      <p class="lead">Lassen Sie uns gemeinsam Ihre Social-Media-Präsenz auf das nächste Level bringen. Vier kurze Fragen – wir melden uns persönlich bei Ihnen.</p>
+      <ul class="perks">
+        <li>Kostenlos &amp; unverbindlich</li>
+        <li>Transparentes Preismodell ohne versteckte Kosten</li>
+        <li>Persönlicher Kontakt mit den Geschäftsführern</li>
+      </ul>
+      <div class="contact-mini">
+        <a href="mailto:recruiting@heart-impulse.ch"><small>E-Mail</small><b>recruiting@heart-impulse.ch</b></a>
+        <a href="tel:+41796394882"><small>Telefon</small><b>+41 (0) 79 639 48 82</b></a>
+      </div>
+    </div>
+    <div class="fbox reveal">
+      <form id="funnel" novalidate>
+        <div class="f-meta"><span id="fLabel">Schritt 1 von 4</span><span id="fPct">25%</span></div>
+        <div class="f-steps"><i class="done"></i><i></i><i></i><i></i></div>
+
+        <div class="f-panel active" data-step="1">
+          <h3>Was ist Ihr Ziel?</h3>
+          <p>Wählen Sie, wobei wir Sie unterstützen dürfen.</p>
+          <div class="opts">
+            <div class="opt"><input type="radio" name="ziel" id="z1" value="Mitarbeitende gewinnen"><label for="z1"><span class="e">👥</span>Mitarbeitende gewinnen</label></div>
+            <div class="opt"><input type="radio" name="ziel" id="z2" value="Neukunden gewinnen"><label for="z2"><span class="e">🎯</span>Neukunden gewinnen</label></div>
+            <div class="opt"><input type="radio" name="ziel" id="z3" value="Social-Media-Betreuung"><label for="z3"><span class="e">📱</span>Social-Media-Betreuung</label></div>
+            <div class="opt"><input type="radio" name="ziel" id="z4" value="Employer Branding"><label for="z4"><span class="e">💙</span>Employer Branding</label></div>
+          </div>
+        </div>
+
+        <div class="f-panel" data-step="2">
+          <h3>Wie gross ist Ihr Unternehmen?</h3>
+          <p>So können wir die passende Strategie vorbereiten.</p>
+          <div class="opts">
+            <div class="opt"><input type="radio" name="groesse" id="g1" value="1–10 Mitarbeitende"><label for="g1"><span class="e">🌱</span>1–10 Mitarbeitende</label></div>
+            <div class="opt"><input type="radio" name="groesse" id="g2" value="11–50 Mitarbeitende"><label for="g2"><span class="e">🏠</span>11–50 Mitarbeitende</label></div>
+            <div class="opt"><input type="radio" name="groesse" id="g3" value="51–200 Mitarbeitende"><label for="g3"><span class="e">🏢</span>51–200 Mitarbeitende</label></div>
+            <div class="opt"><input type="radio" name="groesse" id="g4" value="Über 200 Mitarbeitende"><label for="g4"><span class="e">🏙️</span>Über 200</label></div>
+          </div>
+        </div>
+
+        <div class="f-panel" data-step="3">
+          <h3>Wann möchten Sie starten?</h3>
+          <p>Damit wir Ihre Anfrage richtig priorisieren können.</p>
+          <div class="opts">
+            <div class="opt"><input type="radio" name="start" id="s1" value="So schnell wie möglich"><label for="s1"><span class="e">⚡</span>So schnell wie möglich</label></div>
+            <div class="opt"><input type="radio" name="start" id="s2" value="In den nächsten 4 Wochen"><label for="s2"><span class="e">📅</span>In 4 Wochen</label></div>
+            <div class="opt"><input type="radio" name="start" id="s3" value="In 1–3 Monaten"><label for="s3"><span class="e">🗓️</span>In 1–3 Monaten</label></div>
+            <div class="opt"><input type="radio" name="start" id="s4" value="Ich informiere mich erst"><label for="s4"><span class="e">💡</span>Erst informieren</label></div>
+          </div>
+        </div>
+
+        <div class="f-panel" data-step="4">
+          <h3>Fast geschafft!</h3>
+          <p>Wohin dürfen wir Ihre persönliche Einschätzung senden?</p>
+          <div class="fields">
+            <div class="field"><label for="vn">Vorname *</label><input id="vn" name="vorname" type="text" autocomplete="given-name" required></div>
+            <div class="field"><label for="fa">Firma</label><input id="fa" name="firma" type="text" autocomplete="organization"></div>
+            <div class="field"><label for="em">E-Mail-Adresse *</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="te">Telefon</label><input id="te" name="telefon" type="tel" autocomplete="tel"></div>
+            <div class="field full"><label for="na">Nachricht (optional)</label><textarea id="na" name="nachricht" rows="3" placeholder="Erzählen Sie uns kurz von Ihrem Vorhaben …"></textarea></div>
+          </div>
+          <label class="consent"><input type="checkbox" id="ok" required> Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. <a href="https://heart-impulse.ch/datenschutzerklarung/" target="_blank" rel="noopener">Datenschutz</a></label>
+        </div>
+
+        <div class="f-panel" data-step="5">
+          <div class="success">
+            <div class="tick">✓</div>
+            <h3>Vielen Dank!</h3>
+            <p>Ihre Anfrage ist bei uns angekommen. Wir melden uns schnellstmöglich persönlich bei Ihnen.</p>
+            <a href="https://calendly.com/recruiting-heart-impulse/recruiting-marketing-erstgespraech" target="_blank" rel="noopener" class="btn btn-primary">Direkt Termin wählen <span class="arr">→</span></a>
+          </div>
+        </div>
+
+        <div class="f-note" id="fNote"></div>
+        <div class="f-nav" id="fNav">
+          <button type="button" class="f-back" id="fBack" hidden>← Zurück</button>
+          <button type="button" class="btn btn-primary" id="fNext">Weiter <span class="arr">→</span></button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="f-big"><a href="#kontakt">Let’s <em>talk.</em></a></div>
+    <div class="f-cols">
+      <div>
+        <a href="#top" class="f-logo"><img src="https://heart-impulse.ch/wp-content/uploads/2023/04/HeartImpulse-logo.webp" alt="Heart Impulse Logo"></a>
+        <p>Die Heart Impulse RA – Ihre Social Media &amp; Recruiting Agentur in der Schweiz für Kundengewinnung, Recruiting und Employer Branding.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/heart_impulse_ra_25" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C3.6 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=61572715700240" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6c0-.8.2-1.3 1.4-1.3H17V1.2C16.7 1.1 15.6 1 14.4 1 11.8 1 10 2.6 10 5.5V8H7v3.6h3V23h4V11.6h3.1l.5-3.6H14z"/></svg></a>
+          <a href="https://www.linkedin.com/in/fabian-sifringer-jasmin-falk-a3abb2361" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Leistungen</h5>
+        <ul>
+          <li><a href="https://heart-impulse.ch/strategie-positionierung/">Strategie &amp; Positionierung</a></li>
+          <li><a href="https://heart-impulse.ch/social-media-betreuung-management/">Social-Media-Betreuung</a></li>
+          <li><a href="https://heart-impulse.ch/content-kampagnen/">Content &amp; Kampagnen</a></li>
+          <li><a href="https://heart-impulse.ch/social-recruiting/">Social Recruiting</a></li>
+          <li><a href="https://heart-impulse.ch/talent-sourcing-lead-generierung/">Talent-Sourcing &amp; Leads</a></li>
+          <li><a href="https://heart-impulse.ch/employer-branding/">Employer Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Nützliche Links</h5>
+        <ul>
+          <li><a href="https://heart-impulse.ch/">Startseite</a></li>
+          <li><a href="https://heart-impulse.ch/ueber-uns/">Über uns</a></li>
+          <li><a href="https://heart-impulse.ch/leistungen/">Leistungen</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Kontaktieren Sie uns</h5>
+        <ul>
+          <li><a href="mailto:recruiting@heart-impulse.ch">recruiting@heart-impulse.ch</a></li>
+          <li><a href="tel:+41796394882">+41 (0) 79 639 48 82</a></li>
+          <li><a href="https://calendly.com/recruiting-heart-impulse/recruiting-marketing-erstgespraech" target="_blank" rel="noopener">Erstgespräch buchen</a></li>
+          <li><a href="#kontakt">24/7 Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> Die Heart Impulse RA. Alle Rechte vorbehalten.</span>
+      <div>
+        <a href="https://heart-impulse.ch/impressum/">Impressum</a>
+        <a href="https://heart-impulse.ch/datenschutzerklarung/">Datenschutzerklärung</a>
+        <a href="https://heart-impulse.ch/cookie-richtlinie-eu/">Cookie-Richtlinie</a>
+        <a href="https://heart-impulse.ch/agbs/">AGB</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="#kontakt" class="fab" id="fab"><span class="pulse"></span>Kostenloses Erstgespräch</a>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+  const wrap = $('#navWrap'), fab = $('#fab'), prog = $('#progress'), mm = $('#mobileMenu');
+  let lastY = 0;
+  const tl = $('#tl'), fill = $('#tlFill'), steps = $$('.step');
+  const onScroll = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    prog.style.width = (y / h * 100) + '%';
+    wrap.classList.toggle('scrolled', y > 40);
+    wrap.classList.toggle('hide', y > lastY && y > 700 && !mm.classList.contains('open'));
+    lastY = y;
+    const k = $('#kontakt').getBoundingClientRect();
+    fab.classList.toggle('show', y > 700 && (k.top > innerHeight || k.bottom < 0));
+    /* timeline progress */
+    const r = tl.getBoundingClientRect(), mid = innerHeight * .55;
+    const p = Math.min(Math.max((mid - r.top) / (r.height - 40), 0), 1);
+    fill.style.height = (p * (r.height - 40)) + 'px';
+    steps.forEach(s => { const b = s.getBoundingClientRect(); s.classList.toggle('on', b.top + 36 < mid); });
+  };
+
+  /* active nav link */
+  const links = $$('.nav ul a');
+  const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  ['top','ueber-uns','leistungen','ablauf','team','faq'].forEach(id => { const el = document.getElementById(id); el && so.observe(el); });
+
+  /* mobile menu */
+  const burger = $('#burger');
+  burger.addEventListener('click', () => { burger.classList.toggle('open'); mm.classList.toggle('open'); document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : ''; });
+  $$('#mobileMenu a').forEach(a => a.addEventListener('click', () => { burger.classList.remove('open'); mm.classList.remove('open'); document.body.style.overflow = ''; }));
+
+  /* rotating headline */
+  const words = $$('#rotator span'); let wi = 0;
+  setInterval(() => {
+    const cur = words[wi]; cur.classList.remove('on'); cur.classList.add('out');
+    setTimeout(() => cur.classList.remove('out'), 900);
+    wi = (wi + 1) % words.length; words[wi].classList.add('on');
+  }, 2600);
+
+  /* reveal */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  $$('.reveal').forEach(el => io.observe(el));
+
+  /* counters */
+  const co = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, to = +el.dataset.to, t0 = performance.now(), d = 1800;
+    const tick = t => { const p = Math.min((t - t0) / d, 1); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick); co.unobserve(el);
+  }), { threshold: .6 });
+  $$('.count').forEach(el => co.observe(el));
+
+  /* service card spotlight */
+  $$('.svc-card').forEach(c => c.addEventListener('mousemove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
+
+  /* FAQ */
+  $$('.acc button').forEach(b => b.addEventListener('click', () => {
+    const a = b.parentElement, open = a.classList.contains('open');
+    $$('.acc').forEach(x => { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+    if (!open) { a.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+  }));
+
+  /* magnetic buttons (desktop) */
+  if (matchMedia('(pointer:fine)').matches) {
+    $$('.magnetic').forEach(b => {
+      b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .2}px,${(e.clientY - r.top - r.height / 2) * .3}px)`; });
+      b.addEventListener('mouseleave', () => b.style.transform = '');
+    });
+  }
+  /* STEP FUNNEL */
+  const form = $('#funnel'), panels = $$('.f-panel'), bars = $$('.f-steps i');
+  const next = $('#fNext'), back = $('#fBack'), note = $('#fNote');
+  let step = 1; const last = 4;
+  const show = n => {
+    panels.forEach(p => p.classList.toggle('active', +p.dataset.step === n));
+    bars.forEach((b, i) => b.classList.toggle('done', i < n));
+    $('#fLabel').textContent = n <= last ? `Schritt ${n} von ${last}` : 'Abgeschlossen';
+    $('#fPct').textContent = Math.min(n / last * 100, 100) + '%';
+    back.hidden = n === 1 || n > last;
+    next.innerHTML = n === last ? 'Anfrage abschicken <span class="arr">→</span>' : 'Weiter <span class="arr">→</span>';
+    $('#fNav').style.display = n > last ? 'none' : 'flex';
+    note.textContent = '';
+  };
+  const valid = n => {
+    if (n < last) {
+      if (!panels[n - 1].querySelector('input:checked')) { note.textContent = 'Bitte wählen Sie eine Option aus.'; return false; }
+      return true;
+    }
+    let ok = true;
+    ['#vn', '#em'].forEach(s => { const f = $(s); const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value)); f.parentElement.classList.toggle('err', bad); if (bad) ok = false; });
+    if (!ok) { note.textContent = 'Bitte füllen Sie Vorname und eine gültige E-Mail-Adresse aus.'; return false; }
+    if (!$('#ok').checked) { note.textContent = 'Bitte bestätigen Sie die Datenschutzhinweise.'; return false; }
+    return true;
+  };
+  $$('.opt input').forEach(i => i.addEventListener('change', () => setTimeout(() => { if (step < last && valid(step)) { step++; show(step); } }, 350)));
+  next.addEventListener('click', () => { if (!valid(step)) return; if (step === last) { submit(); return; } step++; show(step); });
+  back.addEventListener('click', () => { if (step > 1) { step--; show(step); } });
+
+  function submit() {
+    const d = Object.fromEntries(new FormData(form));
+    /* Connect to your backend / form service here (WordPress, Formspree, Make, Zapier …).
+       Fallback: opens the visitor's e-mail app with a prefilled message. */
+    const body = `Ziel: ${d.ziel}\nUnternehmensgrösse: ${d.groesse}\nStart: ${d.start}\n\nVorname: ${d.vorname}\nFirma: ${d.firma || '-'}\nE-Mail: ${d.email}\nTelefon: ${d.telefon || '-'}\n\nNachricht:\n${d.nachricht || '-'}`;
+    window.location.href = `mailto:recruiting@heart-impulse.ch?subject=${encodeURIComponent('Anfrage Erstgespräch – ' + d.ziel)}&body=${encodeURIComponent(body)}`;
+    step = 5; show(step);
+  }
+
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>
