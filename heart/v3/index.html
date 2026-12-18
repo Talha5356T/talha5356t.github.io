@@ -104,7 +104,7 @@ section{position:relative}
 
 /* HERO */
 .hero{padding:8px 0 0}
-.hero-panel{position:relative;background:var(--blue);color:#fff;border-radius:40px;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.18fr .82fr;min-height:min(720px,calc(100vh - 150px))}
+.hero-panel{position:relative;background:var(--blue);color:#fff;border-radius:40px;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.08fr .92fr;min-height:min(720px,calc(100vh - 150px))}
 .hero-panel::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(90,82,255,.55),transparent 65%);left:-200px;top:-260px;z-index:-1}
 .hero-panel .grid-lines{position:absolute;inset:0;z-index:-1;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(circle at 30% 40%,#000,transparent 70%);-webkit-mask-image:radial-gradient(circle at 30% 40%,#000,transparent 70%)}
 .hero-copy{padding:clamp(2.5rem,5vw,4.6rem);display:flex;flex-direction:column;justify-content:center}
@@ -126,7 +126,7 @@ section{position:relative}
 .hero-media{position:relative;overflow:hidden}
 .hero-media .arch{position:absolute;left:8%;right:-6%;top:12%;bottom:-2px;border-radius:400px 400px 0 0;background:radial-gradient(circle at 50% 30%,#2d25c9,var(--blue-d) 70%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .hero-media .arch::before{content:"";position:absolute;inset:-26px -26px 0;border-radius:inherit;border:1px dashed rgba(255,255,255,.22)}
-.hero-media .people{position:absolute;bottom:0;left:52%;transform:translateX(-50%);height:96%;width:auto;max-width:none;object-fit:contain;object-position:bottom;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4));opacity:0;animation:fadeIn 1.3s .3s var(--ease) forwards}
+.hero-media .people{position:absolute;bottom:0;left:0;width:100%;height:94%;max-width:none;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4));opacity:0;animation:fadeIn 1.3s .3s var(--ease) forwards}
 @keyframes fadeIn{to{opacity:1}}
 .chip{position:absolute;z-index:2;background:#fff;color:var(--ink);border-radius:18px;padding:.8rem 1rem;display:flex;align-items:center;gap:.75rem;font-size:.82rem;box-shadow:0 24px 50px -18px rgba(0,0,0,.55);animation:bob 6s ease-in-out infinite}
 .chip .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:#e8e7fb;color:var(--blue);font-weight:800}
@@ -177,20 +177,15 @@ section{position:relative}
 /* GROWTH – bento */
 .head-row{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.2rem;flex-wrap:wrap}
 .head-row h2{margin-top:1.1rem;max-width:700px}
-.g-bento{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:auto auto;gap:16px}
-.g-card{position:relative;border-radius:32px;overflow:hidden;background:var(--light);display:grid;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.g-bento{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.g-card{position:relative;border-radius:32px;overflow:hidden;background:var(--light);display:flex;flex-direction:column;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
 .g-card:hover{transform:translateY(-8px);box-shadow:0 40px 70px -35px rgba(27,20,155,.45)}
-.g-card.big{grid-row:1/3;grid-template-rows:1fr auto}
-.g-card.side{grid-template-columns:.9fr 1.1fr}
-.g-img{position:relative;overflow:hidden;background:#fff;min-height:220px}
-.g-card.big .g-img{min-height:360px}
+.g-img{position:relative;overflow:hidden;background:#fff;aspect-ratio:16/11}
 .g-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
 .g-card:hover .g-img img{transform:scale(1.07)}
 .g-img .n{position:absolute;top:1rem;left:1rem;background:var(--blue);color:#fff;font-weight:800;font-size:.8rem;padding:.4rem .85rem;border-radius:100px}
-.g-body{padding:1.9rem 2rem 2rem;display:flex;flex-direction:column}
-.g-card.big .g-body{padding:2.2rem 2.4rem 2.4rem}
-.g-body h3{font-size:clamp(1.3rem,1.9vw,1.7rem);margin-bottom:.7rem}
-.g-card.big .g-body h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}
+.g-body{padding:1.9rem 2rem 2.1rem;display:flex;flex-direction:column;flex:1}
+.g-body h3{font-size:clamp(1.3rem,1.8vw,1.55rem);margin-bottom:.7rem}
 .g-body p{color:var(--muted);font-size:.94rem;flex:1}
 .g-body a{margin-top:1.2rem;font-weight:700;color:var(--blue);display:inline-flex;gap:.5rem;align-items:center}
 .g-body a span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(27,20,155,.08);transition:transform .4s var(--ease),background .4s,color .4s}
@@ -435,8 +430,7 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;bord
   .partners .container{gap:1.2rem}
   .partners p{text-align:center}
   .process-side,.faq-side{position:relative;top:0}
-  .g-bento{grid-template-columns:1fr}
-  .g-card.big{grid-row:auto}
+  .g-bento{grid-template-columns:1fr;max-width:620px}
   .t-grid{grid-template-columns:1fr}
   .team-grid{grid-template-columns:1fr 1fr}
   .f-cols{grid-template-columns:1fr 1fr}
@@ -458,7 +452,6 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;bord
   .chip.c1{top:10%;left:3%}.chip.c2{right:3%;bottom:10%}
   .bento{grid-template-columns:1fr 1fr;gap:10px}
   .tile{min-height:140px;padding:1.2rem;border-radius:22px}
-  .g-card.side{grid-template-columns:1fr}
   .opts,.fields,.checks,.team-grid,.s-grid,.contact-mini{grid-template-columns:1fr}
   .fbox{padding:1.7rem}
   .svc-card{padding:1.8rem;min-height:auto}
@@ -556,8 +549,6 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;bord
       <div class="hero-media">
         <div class="arch"></div>
         <img class="people" id="heroPeople" src="https://heart-impulse.ch/wp-content/uploads/2026/05/Croped-1536x1337.webp" alt="Fabian Sifringer und Jasmin Falk – Geschäftsführung Heart Impulse">
-        <div class="chip c1"><span class="ic">♥</span><div><b>Mit Herzblut</b><small>Persönlich betreut</small></div></div>
-        <div class="chip c2"><span class="ic">↗</span><div><b>Messbare Resultate</b><small>Strategie statt Zufall</small></div></div>
       </div>
     </div>
 
@@ -611,7 +602,7 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;bord
       <p class="lead reveal d2">Drei Säulen, die zusammen aus Reichweite messbare Ergebnisse machen: neue Kunden und passende Mitarbeitende.</p>
     </div>
     <div class="g-bento">
-<article class="g-card big reveal">
+<article class="g-card  reveal">
         <div class="g-img"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/1heartt.webp" alt="Team bei der Strategieentwicklung"><span class="n">01</span></div>
         <div class="g-body">
           <h3>Social-Media-Strategie &amp; Positionierung</h3>
@@ -619,7 +610,7 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;bord
           <a href="https://heart-impulse.ch/strategie-positionierung/">Mehr erfahren <span>→</span></a>
         </div>
       </article>
-<article class="g-card side reveal d1">
+<article class="g-card  reveal d1">
         <div class="g-img"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/2.webp" alt="Team bei der Content-Planung"><span class="n">02</span></div>
         <div class="g-body">
           <h3>Social-Media-Betreuung &amp; Content</h3>
@@ -627,7 +618,7 @@ footer{background:var(--ink);color:#fff;padding:0 0 2rem;margin:0 12px 12px;bord
           <a href="https://heart-impulse.ch/social-media-betreuung-management/">Mehr erfahren <span>→</span></a>
         </div>
       </article>
-<article class="g-card side reveal d2">
+<article class="g-card  reveal d2">
         <div class="g-img"><img src="https://heart-impulse.ch/wp-content/uploads/2026/05/3.webp" alt="Team im Recruiting-Gespräch"><span class="n">03</span></div>
         <div class="g-body">
           <h3>Recruiting &amp; Neukundengewinnung über Social-Media</h3>
